@@ -53,8 +53,8 @@ public class NavigationViewHelper {
         MenuItem menuItem = navigationView.getMenu().findItem(R.id.navigation_view_wallpapers);
         if (menuItem == null) return;
 
-        if (WallpaperHelper.getWallpaperType(context) == WallpaperHelper.UNKNOWN)
-            menuItem.setVisible(false);
+        // Layzeecon/Layzeemon: pure icon pack, no wallpapers section.
+        menuItem.setVisible(false);
     }
 
     public static void initPresets(NavigationView navigationView) {

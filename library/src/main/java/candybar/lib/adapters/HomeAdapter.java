@@ -125,10 +125,8 @@ public class HomeAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> {
         mImageStyle = ViewHelper.getHomeImageViewStyle(viewStyle);
 
         mItemsCount = 1;
-        if (WallpaperHelper.getWallpaperType(mContext) == WallpaperHelper.CLOUD_WALLPAPERS) {
-            mItemsCount += 1;
-            mShowWallpapers = true;
-        }
+        // Layzeecon/Layzeemon: pure icon pack, the wallpapers card is removed.
+        mShowWallpapers = false;
 
         if (mContext.getResources().getBoolean(R.bool.enable_icon_request) ||
                 mContext.getResources().getBoolean(R.bool.enable_premium_request)) {

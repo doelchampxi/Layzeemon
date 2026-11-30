@@ -4,11 +4,10 @@
     <string name="changelog_date">December 1, 2026</string>
 
     <string-array name="changelog">
-        <item>Version 2.5</item>
-        <item>Simpler About page in one brand color</item>
-        <item>FAQs section removed</item>
-        <item>Home cards aligned</item>
-        <item>Offline wallpapers page fixed</item>
+        <item>Version 2.6</item>
+        <item>Wallpapers removed: pure icon pack now</item>
+        <item>660+ icons, monochrome edition</item>
+        <item>Fully offline: all network permissions removed</item>
     </string-array>
 
 </resources>
