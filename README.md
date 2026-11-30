@@ -21,5 +21,5 @@ Requires JDK 17 and Android SDK 36.
 
 ## Credits
 
-Dashboard based on the CandyBar library (Apache License 2.0).
+Dashboard: vendored fork of the CandyBar library (Apache License 2.0), trimmed to this pack's needs.
 Icon artwork © 2026 Abdul Kamsi.

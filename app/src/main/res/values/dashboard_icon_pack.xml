@@ -27,4 +27,5 @@
 
     <string name="iconpack">com.layzee.iconpack.mono</string>
 
+    <string name="home_loud_wallpapers">%d offline wallpapers</string>
 </resources>

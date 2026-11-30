@@ -16,7 +16,7 @@
     -->
     <string name="default_theme">auto</string>
     <!-- Whether the Material You theme should be applied by default in supported devices -->
-    <bool name="material_you_by_default">true</bool>
+    <bool name="material_you_by_default">false</bool>
 
     <!--
         CONFIG: MUZEI
@@ -208,7 +208,7 @@
     <!-- Hide missing app count
         In home page there is a card that shows information about how many icons are missing and covered by your icon pack app.
         If you want to hide the information then you should enable this -->
-    <bool name="hide_missing_app_count">false</bool>
+    <bool name="hide_missing_app_count">true</bool>
 
     <!-- Method to use for icon request. Value can be "email" or "arctic".
         `email` -> Sends icon requests using email
@@ -253,11 +253,11 @@
     <!-- Enable wallpaper downloading
         If disabled, your users will only be able to apply wallpapers from the dashboard.
         They will not be able to to download wallpapers.  -->
-    <bool name="enable_wallpaper_download">true</bool>
+    <bool name="enable_wallpaper_download">false</bool>
 
     <!-- Show name and author below wallpapers
         If you don't want to show name and author below wallpapers, just disable it (set it to `false`) -->
-    <bool name="wallpaper_show_name_author">true</bool>
+    <bool name="wallpaper_show_name_author">false</bool>
 
     <!-- Wallpapers grid preview style
         Available choices:
@@ -287,14 +287,14 @@
     <string name="about_profile_image">profile_picture</string>
 
     <!-- The BIG text which is shown above the description and below the about profile image -->
-    <string name="about_title">Bang Kamsi</string>
+    <string name="about_title"></string>
 
     <!-- The description which is shown below the about title.
         Put your markup/text inside of `<![CDATA[` and `]]>`
         ex: `<![CDATA[ There are - <b>Bold</b> <i>Italic</i> <u>Underline</u> <a href="url">Link</a> ]]>` -->
     <string name="about_desc">
         <![CDATA[
-            Monochrome edition of Layzeecon: all 660+ icons on a uniform dark slate tile with a clean white glyph. Made by Abdul Kamsi.
+            Monochrome edition of Layzeecon: all 660+ icons on a uniform dark slate tile with a clean white glyph.
         ]]>
     </string>
 
@@ -347,6 +347,6 @@
     <string name="config_json"></string>
 
     <!-- Show intro guides on first run -->
-    <bool name="show_intro">true</bool>
+    <bool name="show_intro">false</bool>
 
 </resources>

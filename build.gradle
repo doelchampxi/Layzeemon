@@ -21,6 +21,7 @@ allprojects {
         MinSdk = 21
         TargetSdk = 36
         CompileSdk = 36
+        VersionName = '3.23.0'
     }
 }
 
