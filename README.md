@@ -1,6 +1,6 @@
-# Layzee Mono
+# Layzeemon
 
-Monochrome edition of Layzee Icon. Every icon is rendered as a clean white
+Monochrome edition of Layzeecon. Every icon is rendered as a clean white
 glyph on a uniform dark slate tile (#2E3138), drawn at 512 px and shipped as
 adaptive icons (background, foreground and monochrome layers), so any
 launcher shape works and themed icons are supported.

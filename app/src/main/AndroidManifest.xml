@@ -11,7 +11,7 @@
         android:xlargeScreens="true" />
 
 
-    <!-- Layzee Icon is fully offline: strip every permission the dashboard library declares. -->
+    <!-- Layzeemon is fully offline: strip every permission the dashboard library declares. -->
     <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" tools:node="remove" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
