@@ -4,8 +4,8 @@
     <string name="changelog_date">December 1, 2026</string>
 
     <string-array name="changelog">
-        <item>Version 2.7</item>
-        <item>Clock widget removed: pure icon pack, nothing else</item>
+        <item>Version 2.8</item>
+        <item>New splash screen in brand colors</item>
         <item>660+ icons, monochrome edition</item>
         <item>Fully offline: all network permissions removed</item>
     </string-array>
