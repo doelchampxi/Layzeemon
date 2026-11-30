@@ -14,43 +14,41 @@
     app:strokeColor="?cb_cardStroke">
 
     <LinearLayout
+        android:id="@+id/container"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        android:padding="@dimen/content_margin"
+        android:background="?attr/selectableItemBackground"
+        android:theme="@style/RippleStyle">
 
         <TextView
             android:id="@+id/title"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:padding="@dimen/content_margin"
             android:drawablePadding="@dimen/button_margin"
             android:gravity="center_vertical"
+            android:textSize="@dimen/text_max_size"
             android:textColor="?android:attr/textColorPrimary"
-            android:textSize="@dimen/text_content_title"
-            android:background="?attr/selectableItemBackground"
-            android:theme="@style/RippleStyle"
-            app:fontFamily="@font/medium" />
+            app:autoSizeMaxTextSize="@dimen/text_max_size"
+            app:autoSizeMinTextSize="@dimen/text_content_title" />
 
-        <View
+        <TextView
+            android:id="@+id/subtitle"
             android:layout_width="match_parent"
-            android:layout_height="1dp"
-            android:background="?android:attr/listDivider"
-            android:visibility="gone" />
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="?android:attr/textColorSecondary"
+            android:textSize="@dimen/text_content"
+            android:visibility="gone"
+            app:fontFamily="@font/regular" />
 
         <TextView
             android:id="@+id/muzei"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="?attr/selectableItemBackground"
-            android:drawablePadding="@dimen/button_margin"
-            android:gravity="center_vertical"
-            android:padding="@dimen/content_margin"
             android:text="@string/home_muzei"
-            android:textColor="?android:attr/textColorPrimary"
-            android:textSize="@dimen/text_content_title"
-            android:theme="@style/RippleStyle"
-            android:visibility="gone"
-            app:fontFamily="@font/regular" />
+            android:visibility="gone" />
 
     </LinearLayout>
 

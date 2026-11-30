@@ -66,4 +66,12 @@ public class NavigationViewHelper {
         // Layzeecon/Layzeemon: Kustom presets are not part of this dashboard.
         menuItem.setVisible(false);
     }
+
+    public static void initFaqs(NavigationView navigationView) {
+        MenuItem menuItem = navigationView.getMenu().findItem(R.id.navigation_view_faqs);
+        if (menuItem == null) return;
+
+        // Layzeecon/Layzeemon: no FAQ section in this dashboard.
+        menuItem.setVisible(false);
+    }
 }

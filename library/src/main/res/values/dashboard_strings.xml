@@ -384,4 +384,5 @@
     <string name="icon_search_list_content_description">The list of icons that match the search term</string>
     <string name="about_item_social_content_description">A link to an online profile of the author of the icon pack: </string>
     <string name="share_icon_pack_button_content_description">Share this app with someone</string>
+    <string name="home_offline_wallpapers_label">Offline wallpapers</string>
 </resources>

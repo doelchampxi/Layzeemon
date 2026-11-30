@@ -4,56 +4,43 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="vertical"
-    android:background="?cb_cardBackground">
+    android:paddingTop="56dp">
 
-    <candybar.lib.utils.views.HeaderView
-        android:id="@+id/image"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:scaleType="centerCrop"
-        app:heightRatio="7"
-        app:widthRatio="16" />
-
-    <com.google.android.material.imageview.ShapeableImageView
+    <ImageView
         android:id="@+id/profile"
-        android:layout_width="@dimen/about_profile"
-        android:layout_height="@dimen/about_profile"
+        android:layout_width="210dp"
+        android:layout_height="210dp"
         android:layout_gravity="center_horizontal"
-        android:layout_marginTop="@dimen/about_profile_margin_top"
-        android:background="?cb_cardBackground"
-        android:elevation="4dp"
-        app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full" />
+        android:scaleType="fitCenter" />
 
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="@dimen/content_padding"
+        android:layout_marginTop="18dp"
         android:layout_marginLeft="@dimen/content_margin"
         android:layout_marginStart="@dimen/content_margin"
         android:layout_marginRight="@dimen/content_margin"
         android:layout_marginEnd="@dimen/content_margin"
         android:gravity="center_horizontal"
         android:text="@string/about_title"
-        android:textColor="?android:attr/textColorPrimary"
-        android:textSize="@dimen/text_title"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
         app:fontFamily="@font/medium" />
 
     <TextView
         android:id="@+id/subtitle"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="@dimen/content_padding"
-        android:layout_marginLeft="@dimen/content_margin"
-        android:layout_marginStart="@dimen/content_margin"
-        android:layout_marginRight="@dimen/content_margin"
-        android:layout_marginEnd="@dimen/content_margin"
-        android:paddingTop="@dimen/content_padding"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="36dp"
+        android:layout_marginStart="36dp"
+        android:layout_marginRight="36dp"
+        android:layout_marginEnd="36dp"
         android:gravity="center_horizontal"
-        android:textColor="?android:attr/textColorSecondary"
+        android:textColor="#BEC4CD"
         android:textSize="@dimen/text_content"
-        app:fontFamily="@font/regular"
-        android:theme="@style/AccentChange" />
-    
+        app:fontFamily="@font/regular" />
+
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerview"
         android:layout_width="match_parent"
@@ -61,8 +48,4 @@
         android:padding="@dimen/content_margin"
         android:clipToPadding="false" />
 
-    <View
-        android:layout_width="match_parent"
-        android:layout_height="@dimen/content_divider_size"
-        android:background="?android:attr/listDivider" />
 </LinearLayout>

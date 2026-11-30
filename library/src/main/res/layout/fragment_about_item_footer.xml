@@ -4,24 +4,34 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="vertical"
-    android:background="?cb_cardBackground">
+    android:paddingTop="30dp"
+    android:paddingBottom="44dp">
 
     <TextView
         android:id="@+id/about_dashboard_licenses"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:paddingTop="@dimen/content_margin"
-        android:paddingBottom="@dimen/content_margin"
-        android:paddingLeft="@dimen/content_item_list_padding_start"
-        android:paddingStart="@dimen/content_item_list_padding_start"
-        android:paddingEnd="@dimen/content_margin"
-        android:paddingRight="@dimen/content_margin"
-        android:gravity="center_vertical"
+        android:layout_marginLeft="36dp"
+        android:layout_marginStart="36dp"
+        android:layout_marginRight="36dp"
+        android:layout_marginEnd="36dp"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:gravity="center"
+        android:background="@drawable/about_licenses_button"
         android:text="@string/about_open_source_licenses"
         android:textSize="@dimen/text_content_title"
-        android:textColor="?android:attr/textColorPrimary"
-        android:background="?attr/selectableItemBackground"
-        android:theme="@style/RippleStyle"
+        android:textColor="#1A1A1A"
+        app:fontFamily="@font/medium" />
+
+    <TextView
+        android:id="@+id/about_version"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="26dp"
+        android:gravity="center_horizontal"
+        android:textColor="#BEC4CD"
+        android:textSize="13sp"
         app:fontFamily="@font/regular" />
 
 </LinearLayout>

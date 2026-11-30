@@ -517,6 +517,7 @@ public abstract class CandyBarMainActivity extends AppCompatActivity implements
         NavigationViewHelper.initIconRequest(mNavigationView);
         NavigationViewHelper.initWallpapers(mNavigationView);
         NavigationViewHelper.initPresets(mNavigationView);
+        NavigationViewHelper.initFaqs(mNavigationView);
 
         ColorStateList itemStateList = ContextCompat.getColorStateList(this,
                 R.color.navigation_view_item_highlight);

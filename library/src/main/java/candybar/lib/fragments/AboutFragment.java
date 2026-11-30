@@ -1,6 +1,7 @@
 package candybar.lib.fragments;
 
 import android.content.res.Configuration;
+import android.graphics.Color;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -13,6 +14,7 @@ import androidx.recyclerview.widget.DefaultItemAnimator;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.StaggeredGridLayoutManager;
 
+import com.danimahardhika.android.helpers.core.ColorHelper;
 import com.danimahardhika.android.helpers.core.ViewHelper;
 
 import java.util.HashMap;
@@ -49,6 +51,13 @@ public class AboutFragment extends Fragment {
     public View onCreateView(LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
         View view = inflater.inflate(R.layout.fragment_about, container, false);
         mRecyclerView = view.findViewById(R.id.recyclerview);
+
+        // Layzeecon/Layzeemon: one flat brand color for the whole About page.
+        String aboutColor = requireActivity().getString(R.string.about_image);
+        if (ColorHelper.isValidColor(aboutColor)) {
+            view.setBackgroundColor(Color.parseColor(aboutColor));
+            mRecyclerView.setBackgroundColor(Color.parseColor(aboutColor));
+        }
 
         if (!Preferences.get(requireActivity()).isToolbarShadowEnabled()) {
             View shadow = view.findViewById(R.id.shadow);

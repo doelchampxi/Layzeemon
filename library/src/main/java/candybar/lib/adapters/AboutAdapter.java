@@ -84,10 +84,7 @@ public class AboutAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> 
         mContext = context;
 
         mItemCount = 2;
-        boolean cardMode = (spanCount > 1);
-        if (!cardMode) {
-            mItemCount += 1;
-        }
+        // Layzeecon/Layzeemon: no bottom shadow item on the simplified About page.
 
         mShowContributors = mContext.getResources().getBoolean(R.bool.show_contributors_dialog);
 
@@ -135,27 +132,6 @@ public class AboutAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> 
         if (holder.getItemViewType() == TYPE_HEADER) {
             HeaderViewHolder headerViewHolder = (HeaderViewHolder) holder;
 
-            String imageUri = mContext.getString(R.string.about_image);
-
-            if (ColorHelper.isValidColor(imageUri)) {
-                headerViewHolder.image.setBackgroundColor(Color.parseColor(imageUri));
-            } else {
-                if (!URLUtil.isValidUrl(imageUri)) {
-                    imageUri = "drawable://" + getDrawableId(imageUri);
-                }
-
-                if (CandyBarGlideModule.isValidContextForGlide(mContext)) {
-                    Glide.with(mContext)
-                            .load(imageUri)
-                            .transition(DrawableTransitionOptions.withCrossFade(300))
-                            .skipMemoryCache(true)
-                            .diskCacheStrategy(imageUri.contains("drawable://")
-                                    ? DiskCacheStrategy.NONE
-                                    : DiskCacheStrategy.RESOURCE)
-                            .into(headerViewHolder.image);
-                }
-            }
-
             String profileUri = mContext.getResources().getString(R.string.about_profile_image);
             if (!URLUtil.isValidUrl(profileUri)) {
                 profileUri = "drawable://" + getDrawableId(profileUri);
@@ -192,12 +168,10 @@ public class AboutAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> 
 
     private class HeaderViewHolder extends RecyclerView.ViewHolder {
 
-        private final ImageView image;
         private final ImageView profile;
 
         HeaderViewHolder(View itemView) {
             super(itemView);
-            image = itemView.findViewById(R.id.image);
             profile = itemView.findViewById(R.id.profile);
             TextView subtitle = itemView.findViewById(R.id.subtitle);
             RecyclerView recyclerView = itemView.findViewById(R.id.recyclerview);
@@ -374,6 +348,15 @@ public class AboutAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> 
         FooterViewHolder(View itemView) {
             super(itemView);
             TextView licenses = itemView.findViewById(R.id.about_dashboard_licenses);
+            TextView version = itemView.findViewById(R.id.about_version);
+            if (version != null) {
+                try {
+                    version.setText("Version " + mContext.getPackageManager()
+                            .getPackageInfo(mContext.getPackageName(), 0).versionName);
+                } catch (Exception e) {
+                    version.setVisibility(View.GONE);
+                }
+            }
 
             MaterialCardView card = itemView.findViewById(R.id.card);
             if (CandyBarApplication.getConfiguration().getAboutStyle() == CandyBarApplication.Style.PORTRAIT_FLAT_LANDSCAPE_FLAT &&

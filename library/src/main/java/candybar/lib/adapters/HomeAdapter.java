@@ -348,8 +348,19 @@ public class HomeAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> {
         } else if (holder.getItemViewType() == TYPE_WALLPAPERS) {
             WallpapersViewHolder wallpapersViewHolder = (WallpapersViewHolder) holder;
 
-            wallpapersViewHolder.title.setText(mContext.getResources().getString(
-                    R.string.home_loud_wallpapers, Preferences.get(mContext).getAvailableWallpapersCount()));
+            // Layzeecon/Layzeemon: mirror the icons count card (big number, label under, right aligned).
+            int wallpapersCount = Preferences.get(mContext).getAvailableWallpapersCount();
+            wallpapersViewHolder.title.setLines(1);
+            wallpapersViewHolder.title.setTextSize(TypedValue.COMPLEX_UNIT_PX,
+                    mContext.getResources().getDimension(R.dimen.text_max_size));
+            wallpapersViewHolder.title.setGravity(Gravity.END | Gravity.CENTER_VERTICAL);
+            wallpapersViewHolder.title.setIncludeFontPadding(false);
+            TextViewCompat.setAutoSizeTextTypeWithDefaults(wallpapersViewHolder.title, TextViewCompat.AUTO_SIZE_TEXT_TYPE_UNIFORM);
+            wallpapersViewHolder.title.setTypeface(TypefaceHelper.getMedium(mContext));
+            wallpapersViewHolder.title.setText(String.valueOf(wallpapersCount));
+            wallpapersViewHolder.subtitle.setGravity(Gravity.END | Gravity.CENTER_VERTICAL);
+            wallpapersViewHolder.subtitle.setText(R.string.home_offline_wallpapers_label);
+            wallpapersViewHolder.subtitle.setVisibility(View.VISIBLE);
         }
     }
 
@@ -832,10 +843,12 @@ public class HomeAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> {
     private class WallpapersViewHolder extends RecyclerView.ViewHolder implements View.OnClickListener {
 
         private final TextView title;
+        private final TextView subtitle;
 
         WallpapersViewHolder(View itemView) {
             super(itemView);
             title = itemView.findViewById(R.id.title);
+            subtitle = itemView.findViewById(R.id.subtitle);
             TextView muzei = itemView.findViewById(R.id.muzei);
 
             MaterialCardView card = itemView.findViewById(R.id.card);
@@ -865,14 +878,11 @@ public class HomeAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> {
                 card.setCardElevation(0);
             }
 
-            int color = ColorHelper.getAttributeColor(mContext, android.R.attr.textColorPrimary);
-            title.setCompoundDrawablesWithIntrinsicBounds(DrawableHelper.getTintedDrawable(
-                    mContext, R.drawable.ic_toolbar_wallpapers, color), null, null, null);
-
             muzei.setCompoundDrawablesWithIntrinsicBounds(DrawableHelper.get(
                     mContext, R.drawable.ic_home_app_muzei), null, null, null);
 
             title.setOnClickListener(this);
+            itemView.setOnClickListener(this);
             muzei.setOnClickListener(this);
         }
 

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="changelog_date">November 30, 2026</string>
+    <string name="changelog_date">December 1, 2026</string>
 
     <string-array name="changelog">
-        <item>Version 2.4</item>
-        <item>Dashboard cleaned up: unused features removed</item>
-        <item>Offline wallpapers only</item>
-        <item>660+ icons, monochrome edition</item>
-        <item>Fully offline: all network permissions removed</item>
+        <item>Version 2.5</item>
+        <item>Simpler About page in one brand color</item>
+        <item>FAQs section removed</item>
+        <item>Home cards aligned</item>
+        <item>Offline wallpapers page fixed</item>
     </string-array>
 
 </resources>
