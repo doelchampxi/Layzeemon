@@ -22,7 +22,7 @@
         CONFIG: MUZEI
     -->
     <!-- Muzei art source name -->
-    <string name="muzei_art_source_name">Layzee Icon Monochrome</string>
+    <string name="muzei_art_source_name">Layzee Mono</string>
 
     <!-- Muzei art source description -->
     <string name="muzei_art_source_desc">Monochrome edition of Layzee Icon: all 660+ icons on a uniform dark slate tile with a clean white glyph.</string>
@@ -58,7 +58,7 @@
         CONFIG: HOME
     -->
     <!-- Home title. This will be shown in the home page -->
-    <string name="home_title">Layzee Icon Monochrome</string>
+    <string name="home_title">Layzee Mono</string>
 
     <!-- Home image
         If you want to use an image from url, just put the url here

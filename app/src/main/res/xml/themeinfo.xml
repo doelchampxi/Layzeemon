@@ -6,7 +6,7 @@
     <packageName>com.layzee.iconpack.mono</packageName>
     <versionName>1.0</versionName>
     <versionCode>1</versionCode>
-    <themeName>Layzee Icon Monochrome</themeName>
+    <themeName>Layzee Mono</themeName>
 
     <!-- Default Component Color -->
     <themePointColor>#ffffff</themePointColor>

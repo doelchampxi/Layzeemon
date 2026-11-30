@@ -3,10 +3,10 @@
 
     <!-- YOUR ICON PACK NAME -->
     <string name="launcher_label">Layzee Mono</string>
-    <string name="app_name">Layzee Icon Monochrome</string>
+    <string name="app_name">Layzee Mono</string>
 
-    <string name="theme_title">Layzee Icon Monochrome</string>
-    <string name="theme_name">Layzee Icon Monochrome</string>
+    <string name="theme_title">Layzee Mono</string>
+    <string name="theme_name">Layzee Mono</string>
 
     <string name="theme_author">Bang Kamsi</string>
     <string name="developer_name">Bang Kamsi</string>

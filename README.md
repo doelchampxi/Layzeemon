@@ -1,4 +1,4 @@
-# Layzee Icon Monochrome
+# Layzee Mono
 
 Monochrome edition of Layzee Icon. Every icon is rendered as a clean white
 glyph on a uniform dark slate tile (#2E3138), drawn at 512 px and shipped as
