@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_mobile_legends" />
+    <foreground android:drawable="@drawable/mobile_legends_fg" />
+    <monochrome android:drawable="@drawable/mobile_legends_fgm" />
+</adaptive-icon>

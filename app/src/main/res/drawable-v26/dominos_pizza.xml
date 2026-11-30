@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_dominos_pizza" />
+    <foreground android:drawable="@drawable/dominos_pizza_fg" />
+    <monochrome android:drawable="@drawable/dominos_pizza_fgm" />
+</adaptive-icon>

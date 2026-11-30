@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="changelog_date">November 30, 2026</string>
+
+    <string-array name="changelog">
+        <item>Version 2.1</item>
+        <item>Renamed to Layzee Icon Monochrome</item>
+        <item>660+ icons, flat two-color style</item>
+        <item>Fully offline: all network permissions removed</item>
+    </string-array>
+
+</resources>

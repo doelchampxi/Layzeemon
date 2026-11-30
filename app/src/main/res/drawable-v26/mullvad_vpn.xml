@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_mullvad_vpn" />
+    <foreground android:drawable="@drawable/mullvad_vpn_fg" />
+    <monochrome android:drawable="@drawable/mullvad_vpn_fgm" />
+</adaptive-icon>

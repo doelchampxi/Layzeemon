@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_kine_master" />
+    <foreground android:drawable="@drawable/kine_master_fg" />
+    <monochrome android:drawable="@drawable/kine_master_fgm" />
+</adaptive-icon>

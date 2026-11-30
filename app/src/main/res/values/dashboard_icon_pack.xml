@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <!-- YOUR ICON PACK NAME -->
+    <string name="launcher_label">Layzee Mono</string>
+    <string name="app_name">Layzee Icon Monochrome</string>
+
+    <string name="theme_title">Layzee Icon Monochrome</string>
+    <string name="theme_name">Layzee Icon Monochrome</string>
+
+    <string name="theme_author">Bang Kamsi</string>
+    <string name="developer_name">Bang Kamsi</string>
+    <string name="developerName">Bang Kamsi</string>
+    <string name="authorName">Bang Kamsi</string>
+
+    <string name="authorLink"></string>
+    <string name="developer_link"></string>
+
+    <string name="theme_description">Monochrome edition of Layzee Icon: all 660+ icons on a uniform dark slate tile with a clean white glyph.</string>
+    <string name="theme_info">Monochrome edition of Layzee Icon: all 660+ icons on a uniform dark slate tile with a clean white glyph.</string>
+    <string name="theme_ad_msg">Monochrome edition of Layzee Icon: all 660+ icons on a uniform dark slate tile with a clean white glyph.</string>
+
+    <string name="theme_feature">feature</string>
+
+    <string name="theme_preview1">preview1</string>
+    <string name="theme_preview2">preview2</string>
+
+    <string name="iconpack">com.layzee.iconpack.mono</string>
+
+</resources>

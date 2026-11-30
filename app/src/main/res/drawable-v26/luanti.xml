@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_luanti" />
+    <foreground android:drawable="@drawable/luanti_fg" />
+    <monochrome android:drawable="@drawable/luanti_fgm" />
+</adaptive-icon>

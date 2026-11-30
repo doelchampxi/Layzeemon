@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_loop_habit_tracker" />
+    <foreground android:drawable="@drawable/loop_habit_tracker_fg" />
+    <monochrome android:drawable="@drawable/loop_habit_tracker_fgm" />
+</adaptive-icon>

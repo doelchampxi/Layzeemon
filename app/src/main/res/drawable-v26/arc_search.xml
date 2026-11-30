@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_arc_search" />
+    <foreground android:drawable="@drawable/arc_search_fg" />
+    <monochrome android:drawable="@drawable/arc_search_fgm" />
+</adaptive-icon>

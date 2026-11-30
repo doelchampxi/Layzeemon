@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_octo" />
+    <foreground android:drawable="@drawable/octo_fg" />
+    <monochrome android:drawable="@drawable/octo_fgm" />
+</adaptive-icon>

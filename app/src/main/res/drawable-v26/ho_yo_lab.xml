@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_ho_yo_lab" />
+    <foreground android:drawable="@drawable/ho_yo_lab_fg" />
+    <monochrome android:drawable="@drawable/ho_yo_lab_fgm" />
+</adaptive-icon>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_nextcloud_talk" />
+    <foreground android:drawable="@drawable/nextcloud_talk_fg" />
+    <monochrome android:drawable="@drawable/nextcloud_talk_fgm" />
+</adaptive-icon>

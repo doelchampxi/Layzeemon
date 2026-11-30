@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_vlc" />
+    <foreground android:drawable="@drawable/vlc_fg" />
+    <monochrome android:drawable="@drawable/vlc_fgm" />
+</adaptive-icon>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_shopee_pay" />
+    <foreground android:drawable="@drawable/shopee_pay_fg" />
+    <monochrome android:drawable="@drawable/shopee_pay_fgm" />
+</adaptive-icon>

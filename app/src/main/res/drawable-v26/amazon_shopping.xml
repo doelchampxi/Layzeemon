@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_amazon_shopping" />
+    <foreground android:drawable="@drawable/amazon_shopping_fg" />
+    <monochrome android:drawable="@drawable/amazon_shopping_fgm" />
+</adaptive-icon>
