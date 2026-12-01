@@ -3,7 +3,7 @@
     <style name="CandyBar.Theme.App.DayNight" parent="CandyBar.Theme.Base">
         <item name="cb_colorPrimary">#222222</item>
         <item name="cb_colorPrimaryDark">#222222</item>
-        <item name="cb_colorAccent">#C2185B</item>
+        <item name="cb_colorAccent">#C7CEDA</item>
 
         <!-- Navigation Bar -->
         <item name="cb_navigationBar">#222222</item>
@@ -17,12 +17,12 @@
         <item name="cb_navigationViewTitleBack">#33000000</item>
 
         <item name="cb_navigationViewText">#FFFFFF</item>
-        <item name="cb_navigationViewTextSelected">#C2185B</item>
-        <item name="cb_navigationViewSelectedBackground">#2AC2185B</item>
+        <item name="cb_navigationViewTextSelected">#C7CEDA</item>
+        <item name="cb_navigationViewSelectedBackground">#2AC7CEDA</item>
         <item name="cb_navigationViewRippleColor">#25000000</item>
 
         <!-- Swipe Refresh -->
-        <item name="cb_swipeRefresh">#C2185B</item>
+        <item name="cb_swipeRefresh">#C7CEDA</item>
 
         <!-- Tap Intro -->
         <item name="cb_tapIntroTitle">?cb_mainBackground</item>
@@ -43,8 +43,8 @@
         <item name="cb_cardStroke">#11000000</item>
 
         <!-- Ripple -->
-        <item name="cb_rippleColor">#C2185B</item>
-        <item name="cb_rippleAccent">#C2185B</item>
+        <item name="cb_rippleColor">#C7CEDA</item>
+        <item name="cb_rippleAccent">#C7CEDA</item>
 
         <!-- Attributes -->
         <item name="cb_mainBackground">#222222</item>
@@ -56,5 +56,8 @@
         <!-- Wallpaper Preview -->
         <item name="cb_wallpaperStatusBar">#66000000</item>
         <item name="cb_wallpaperToolbar">#66000000</item>
+        <!-- System bars: light icons on the dark surfaces -->
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
     </style>
 </resources>

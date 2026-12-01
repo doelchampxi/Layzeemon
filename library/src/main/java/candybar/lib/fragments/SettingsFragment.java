@@ -128,20 +128,7 @@ public class SettingsFragment extends Fragment {
     private void initSettings() {
         List<Setting> settings = new ArrayList<>();
 
-        double cache = (double) FileHelper.getDirectorySize(requireActivity().getCacheDir()) / FileHelper.MB;
-        NumberFormat formatter = new DecimalFormat("#0.00");
         final Resources resources = requireActivity().getResources();
-
-        settings.add(new Setting(R.drawable.ic_toolbar_storage,
-                resources.getString(R.string.pref_data_header),
-                "", "", "", Setting.Type.HEADER));
-
-        settings.add(new Setting(-1, "",
-                resources.getString(R.string.pref_data_cache),
-                resources.getString(R.string.pref_data_cache_desc),
-                resources.getString(R.string.pref_data_cache_size,
-                        formatter.format(cache) + " MB"),
-                Setting.Type.CACHE));
 
         if (resources.getBoolean(R.bool.enable_icon_request) ||
                 Preferences.get(requireActivity()).isPremiumRequestEnabled() &&

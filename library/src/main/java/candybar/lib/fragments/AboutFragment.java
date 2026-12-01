@@ -52,11 +52,11 @@ public class AboutFragment extends Fragment {
         View view = inflater.inflate(R.layout.fragment_about, container, false);
         mRecyclerView = view.findViewById(R.id.recyclerview);
 
-        // Layzeecon/Layzeemon: one flat brand color for the whole About page.
-        String aboutColor = requireActivity().getString(R.string.about_image);
-        if (ColorHelper.isValidColor(aboutColor)) {
-            view.setBackgroundColor(Color.parseColor(aboutColor));
-            mRecyclerView.setBackgroundColor(Color.parseColor(aboutColor));
+        // Layzeecon/Layzeemon: About follows the app UI surface (white in light, dark in dark).
+        android.util.TypedValue typedValue = new android.util.TypedValue();
+        if (requireActivity().getTheme().resolveAttribute(R.attr.cb_mainBackground, typedValue, true)) {
+            view.setBackgroundColor(typedValue.data);
+            mRecyclerView.setBackgroundColor(typedValue.data);
         }
 
         if (!Preferences.get(requireActivity()).isToolbarShadowEnabled()) {

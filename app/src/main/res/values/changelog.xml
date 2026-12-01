@@ -4,10 +4,11 @@
     <string name="changelog_date">December 1, 2026</string>
 
     <string-array name="changelog">
-        <item>Version 2.8</item>
-        <item>New splash screen in brand colors</item>
+        <item>Version 2.9</item>
+        <item>Clean white and dark interface, About page follows the UI</item>
+        <item>No longer offers itself as a wallpaper app</item>
+        <item>Languages: English and Indonesian only</item>
         <item>660+ icons, monochrome edition</item>
-        <item>Fully offline: all network permissions removed</item>
     </string-array>
 
 </resources>

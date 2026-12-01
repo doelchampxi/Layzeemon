@@ -4,4 +4,10 @@
     <!-- Splash Screen: same brand color day and night -->
     <color name="splashColor">#2E3138</color>
 
+
+    <!-- About Page (follows the UI) -->
+    <color name="about_title_color">#FFFFFF</color>
+    <color name="about_sub_color">#ABABAB</color>
+    <color name="about_pill_bg">#FFFFFF</color>
+    <color name="about_pill_text">#1A1A1A</color>
 </resources>

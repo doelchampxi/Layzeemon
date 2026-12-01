@@ -21,7 +21,7 @@
         android:background="@drawable/about_licenses_button"
         android:text="@string/about_open_source_licenses"
         android:textSize="@dimen/text_content_title"
-        android:textColor="#1A1A1A"
+        android:textColor="@color/about_pill_text"
         app:fontFamily="@font/medium" />
 
     <TextView
@@ -30,7 +30,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="26dp"
         android:gravity="center_horizontal"
-        android:textColor="#BEC4CD"
+        android:textColor="@color/about_sub_color"
         android:textSize="13sp"
         app:fontFamily="@font/regular" />
 

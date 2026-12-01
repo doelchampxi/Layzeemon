@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="CandyBar.Theme.App.DayNight" parent="CandyBar.Theme.Base">
-        <item name="cb_colorPrimary">#C2185B</item>
-        <item name="cb_colorPrimaryDark">#8E0E3F</item>
-        <item name="cb_colorAccent">#C2185B</item>
+        <item name="cb_colorPrimary">#FFFFFF</item>
+        <item name="cb_colorPrimaryDark">#FFFFFF</item>
+        <item name="cb_colorAccent">#3F4750</item>
 
         <!-- Navigation Bar -->
-        <item name="cb_navigationBar">#1A73E9</item>
+        <item name="cb_navigationBar">#FFFFFF</item>
 
         <!-- Splash Screen -->
         <item name="cb_splashColor">#2E3138</item>
@@ -17,12 +17,12 @@
         <item name="cb_navigationViewTitleBack">#33000000</item>
 
         <item name="cb_navigationViewText">#484848</item>
-        <item name="cb_navigationViewTextSelected">#C2185B</item>
-        <item name="cb_navigationViewSelectedBackground">#2AC2185B</item>
+        <item name="cb_navigationViewTextSelected">#3F4750</item>
+        <item name="cb_navigationViewSelectedBackground">#2A3F4750</item>
         <item name="cb_navigationViewRippleColor">#25000000</item>
 
         <!-- Swipe Refresh -->
-        <item name="cb_swipeRefresh">#C2185B</item>
+        <item name="cb_swipeRefresh">#3F4750</item>
 
         <!-- Tap Intro -->
         <item name="cb_tapIntroTitle">?cb_mainBackground</item>
@@ -31,20 +31,20 @@
         <item name="cb_tapIntroCircleOuter">?cb_secondaryText</item>
 
         <!-- Toolbar -->
-        <item name="cb_toolbarIcon">#FFFFFF</item>
+        <item name="cb_toolbarIcon">#484848</item>
 
         <!-- Tab -->
-        <item name="cb_tabIndicator">#FFF</item>
-        <item name="cb_tabText">#99FFFFFF</item>
-        <item name="cb_tabTextSelected">#FFF</item>
+        <item name="cb_tabIndicator">#3F4750</item>
+        <item name="cb_tabText">#99484848</item>
+        <item name="cb_tabTextSelected">#484848</item>
 
         <!-- Card -->
         <item name="cb_cardBackground">#FFFFFF</item>
         <item name="cb_cardStroke">#11000000</item>
 
         <!-- Ripple -->
-        <item name="cb_rippleColor">#C2185B</item>
-        <item name="cb_rippleAccent">#C2185B</item>
+        <item name="cb_rippleColor">#3F4750</item>
+        <item name="cb_rippleAccent">#3F4750</item>
 
         <!-- Attributes -->
         <item name="cb_mainBackground">#FFFFFF</item>
@@ -56,5 +56,8 @@
         <!-- Wallpaper Preview -->
         <item name="cb_wallpaperStatusBar">#66000000</item>
         <item name="cb_wallpaperToolbar">#66000000</item>
+        <!-- System bars: dark icons on the white surfaces -->
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
     </style>
 </resources>
