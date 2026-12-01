@@ -314,6 +314,16 @@ public class LauncherHelper {
                         context.getResources().getString(R.string.apply_manual_kvaesitso_step_5),
                 }
         ),
+        LAYZEELA(
+                "Layzeela",
+                R.drawable.ic_launcher_layzeela,
+                new String[]{"app.layzee.launcher", "app.layzee.launcher.debug"},
+                "app.lawnchair.ui.preferences.PreferenceActivity",
+                (context, launcherName) -> new Intent("app.lawnchair.APPLY_ICONS")
+                        .setPackage(launcherName)
+                        .putExtra("packageName", context.getPackageName()),
+                (context, launcherName) -> new String[]{}
+        ),
         LAWNCHAIR_LEGACY(
                 "Lawnchair Legacy",
                 R.drawable.ic_launcher_lawnchair,

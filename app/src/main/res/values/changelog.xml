@@ -4,9 +4,8 @@
     <string name="changelog_date">December 1, 2026</string>
 
     <string-array name="changelog">
-        <item>Version 2.9.1</item>
-        <item>Fixed a crash when pressing Back while leaving a page</item>
-        <item>Removed the leftover Icon Request launcher shortcut</item>
+        <item>Version 2.10</item>
+        <item>Layzeela now appears in Apply, one tap to apply</item>
         <item>660+ icons, monochrome edition</item>
     </string-array>
 
