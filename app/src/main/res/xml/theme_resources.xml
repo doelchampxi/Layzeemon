@@ -4975,4 +4975,10 @@
     <AppIcon name="com.layzee.finance/com.layzee.finance.MainActivity" image="layzee_finance" />
     <AppIcon name="app.layzee.launcher/app.lawnchair.LawnchairLauncher" image="layzee_launcher" />
     <AppIcon name="app.layzee.launcher.debug/app.lawnchair.LawnchairLauncher" image="layzee_launcher" />
+    <AppIcon name="com.android.stk/com.android.stk.PrimaryStkMain" image="sim_toolkit_samsung" />
+    <AppIcon name="com.android.stk/com.android.stk.SecondaryStkMain" image="sim_toolkit_samsung" />
+    <AppIcon name="com.android.stk/com.android.stk.StkMain1" image="sim_toolkit_samsung" />
+    <AppIcon name="com.android.stk/com.android.stk.StkMain2" image="sim_toolkit_samsung" />
+    <AppIcon name="com.android.stk/com.android.stk.StkMainActivity" image="sim_toolkit_samsung" />
+    <AppIcon name="com.android.stk/com.android.stk.StkMainAlias" image="sim_toolkit_samsung" />
 </Theme>

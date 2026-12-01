@@ -4984,4 +4984,10 @@
     <item component="ComponentInfo{com.layzee.finance/com.layzee.finance.MainActivity}" drawable="layzee_finance" />
     <item component="ComponentInfo{app.layzee.launcher/app.lawnchair.LawnchairLauncher}" drawable="layzee_launcher" />
     <item component="ComponentInfo{app.layzee.launcher.debug/app.lawnchair.LawnchairLauncher}" drawable="layzee_launcher" />
+    <item component="ComponentInfo{com.android.stk/com.android.stk.PrimaryStkMain}" drawable="sim_toolkit_samsung" />
+    <item component="ComponentInfo{com.android.stk/com.android.stk.SecondaryStkMain}" drawable="sim_toolkit_samsung" />
+    <item component="ComponentInfo{com.android.stk/com.android.stk.StkMain1}" drawable="sim_toolkit_samsung" />
+    <item component="ComponentInfo{com.android.stk/com.android.stk.StkMain2}" drawable="sim_toolkit_samsung" />
+    <item component="ComponentInfo{com.android.stk/com.android.stk.StkMainActivity}" drawable="sim_toolkit_samsung" />
+    <item component="ComponentInfo{com.android.stk/com.android.stk.StkMainAlias}" drawable="sim_toolkit_samsung" />
 </resources>
