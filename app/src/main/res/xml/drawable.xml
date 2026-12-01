@@ -4,6 +4,7 @@
     <category title="A" />
     <item drawable="ab_friends" />
     <item drawable="access_by_kai" />
+    <item drawable="activity_launcher" />
     <item drawable="adidas_running" />
     <item drawable="adobe_express" />
     <item drawable="aegis" />
@@ -173,6 +174,7 @@
     <item drawable="genshin_impact" />
     <item drawable="get_apps" />
     <item drawable="getcontact" />
+    <item drawable="glasses_xr" />
     <item drawable="glints" />
     <item drawable="gmail" />
     <item drawable="go_pay" />

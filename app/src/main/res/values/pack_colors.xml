@@ -663,4 +663,6 @@
     <color name="bg_layzee_finance">#2E3138</color>
     <color name="bg_layzee_launcher">#2E3138</color>
     <color name="bg_orion_store">#2E3138</color>
+    <color name="bg_glasses_xr">#2E3138</color>
+    <color name="bg_activity_launcher">#2E3138</color>
 </resources>

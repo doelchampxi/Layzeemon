@@ -5352,4 +5352,9 @@
     <item class="com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.ForMyFilesAppIconInHomeScreenActivity" name="samsung_my_files" />
     <item class="com.sec.android.gallery3d/com.sec.android.gallery3d.app.Gallery" name="samsung_gallery" />
     <item class="com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryOpaqueActivity" name="samsung_gallery" />
+    <item class="de.szalkowski.activitylauncher/de.szalkowski.activitylauncher.MainActivity" name="activity_launcher" />
+    <item class="de.szalkowski.activitylauncher/de.szalkowski.activitylauncher.entrypoint.MainActivity" name="activity_launcher" />
+    <item class="de.szalkowski.activitylauncher.oss/de.szalkowski.activitylauncher.MainActivity" name="activity_launcher" />
+    <item class="de.szalkowski.activitylauncher.oss/de.szalkowski.activitylauncher.entrypoint.MainActivity" name="activity_launcher" />
+    <item class="de.szalkowski.activitylauncher.rustore_fork/de.szalkowski.activitylauncher.rustore_fork.ui.activity.MainActivity" name="activity_launcher" />
 </appmap>
