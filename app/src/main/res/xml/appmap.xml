@@ -5358,4 +5358,52 @@
     <item class="de.szalkowski.activitylauncher.oss/de.szalkowski.activitylauncher.entrypoint.MainActivity" name="activity_launcher" />
     <item class="de.szalkowski.activitylauncher.rustore_fork/de.szalkowski.activitylauncher.rustore_fork.ui.activity.MainActivity" name="activity_launcher" />
     <item class="com.google.android.glasses.companion/com.google.android.glasses.companion.startup.SplashActivity" name="glasses_xr" />
+    <item class="com.google.android.glasses.companion/com.google.android.glasses.companion.home.ui.HomeActivity" name="glasses_xr" />
+    <item class="com.tinder/com.tinder.activities.ActivityLogin" name="tinder" />
+    <item class="com.tinder/com.tinder.activities.ActivitySplash" name="tinder" />
+    <item class="com.tinder/com.tinder.activities.ActivitySplash_" name="tinder" />
+    <item class="com.tinder/com.tinder.activities.ActivitySplashLoading" name="tinder" />
+    <item class="com.tinder/com.tinder.activities.ActivitySplashLoading_" name="tinder" />
+    <item class="com.tinder/com.tinder.activities.LoginActivity" name="tinder" />
+    <item class="com.tinder/com.tinder.launch.internal.activities.LoginActivity" name="tinder" />
+    <item class="com.bumble.app/com.bumble.app.ui.launcher.BumbleLauncherActivity" name="bumble" />
+    <item class="com.bumblebff.app/com.bumble.app.ui.launcher.BumbleLauncherActivity" name="bumble" />
+    <item class="tv.orange/tv.twitch.android.app.core.LandingActivity" name="purple_tv" />
+    <item class="io.metamask/io.metamask.MainActivity" name="metamask" />
+    <item class="com.okx.wallet/com.okinc.core.ok_app.homepage.ui.welcome.WelcomeActivity" name="okx_wallet" />
+    <item class="app.phantom/app.phantom.MainActivity" name="phantom" />
+    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity" name="trust_wallet" />
+    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity.default" name="trust_wallet" />
+    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity.dark_mode" name="trust_wallet" />
+    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity.trust_gray" name="trust_wallet" />
+    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.splash.activity.SplashActivity" name="trust_wallet" />
+    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.start.activity.StartActivity" name="trust_wallet" />
+    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.start.activity.RootHostActivity" name="trust_wallet" />
+    <item class="com.tradingview.tradingviewapp/com.tradingview.tradingviewapp.root.view.RootActivity" name="tradingview" />
+    <item class="com.exness.android.pa/com.exness.features.entry.impl.presentation.EntryActivity" name="exness" />
+    <item class="com.exness.android.pa/com.exness.android.pa.presentation.entry.EntryActivity" name="exness" />
+    <item class="com.exness.android.go/com.exness.features.entry.impl.presentation.EntryActivity" name="exness" />
+    <item class="com.exness.android.global/com.exness.features.entry.impl.presentation.EntryActivity" name="exness" />
+    <item class="com.mifxid.app/com.smbase.app.MainActivity" name="mifx" />
+    <item class="com.okx.tr/com.okinc.core.ok_app.homepage.ui.welcome.WelcomeActivity" name="okx" />
+    <item class="com.okinc.okex.gp/com.okinc.core.ok_app.homepage.ui.welcome.WelcomeActivity" name="okx" />
+    <item class="com.okinc.okex.gp/com.okinc.okex.ui.WelcomeActivity" name="okx" />
+    <item class="com.okinc.okex.gp/com.okinc.okex.welcome.WelcomeActivity" name="okx" />
+    <item class="com.bitget.exchange/com.upex.exchange.splash.SplashActivity" name="bitget" />
+    <item class="com.bybit.app/com.bybit.pro.MainActivity" name="bybit" />
+    <item class="com.bybit.app/com.bytick.app.MainActivity" name="bybit" />
+    <item class="com.bybit.eu/com.bybit.pro.MainActivity" name="bybit" />
+    <item class="com.mexcpro.client/com.mexc.client.mvp.ui.activity.InitActivity" name="mexc" />
+    <item class="org.toshi/org.toshi.MainActivity" name="coinbase_wallet" />
+    <item class="org.toshi/com.toshi.application.MainActivity" name="coinbase_wallet" />
+    <item class="io.safepal.wallet/io.safepal.safepalapp.MainActivity" name="safepal" />
+    <item class="com.ledger.live/com.ledger.live.MainActivity" name="ledger_live" />
+    <item class="com.ton_keeper/com.tonapps.tonkeeper.DefaultLauncherIcon" name="tonkeeper" />
+    <item class="com.ton_keeper/com.ton_keeper.MainActivity" name="tonkeeper" />
+    <item class="com.ton_keeper/com.ton_keeper.RootActivity" name="tonkeeper" />
+    <item class="exodusmovement.exodus/exodusmovement.exodus.MainActivity" name="exodus" />
+    <item class="me.rainbow/me.rainbow.MainActivity" name="rainbow" />
+    <item class="com.debank.rabbymobile/com.debank.rabbymobile.MainActivity" name="rabby" />
+    <item class="com.valar.pintu/com.apps.MainActivity" name="pintu" />
+    <item class="com.valar.pintu/com.zoontek.rnbootsplash.RNBootSplashActivity" name="pintu" />
 </appmap>

@@ -665,4 +665,26 @@
     <color name="bg_orion_store">#2E3138</color>
     <color name="bg_glasses_xr">#2E3138</color>
     <color name="bg_activity_launcher">#2E3138</color>
+    <color name="bg_tinder">#2E3138</color>
+    <color name="bg_bumble">#2E3138</color>
+    <color name="bg_purple_tv">#2E3138</color>
+    <color name="bg_metamask">#2E3138</color>
+    <color name="bg_okx_wallet">#2E3138</color>
+    <color name="bg_phantom">#2E3138</color>
+    <color name="bg_trust_wallet">#2E3138</color>
+    <color name="bg_tradingview">#2E3138</color>
+    <color name="bg_exness">#2E3138</color>
+    <color name="bg_mifx">#2E3138</color>
+    <color name="bg_okx">#2E3138</color>
+    <color name="bg_bitget">#2E3138</color>
+    <color name="bg_bybit">#2E3138</color>
+    <color name="bg_mexc">#2E3138</color>
+    <color name="bg_coinbase_wallet">#2E3138</color>
+    <color name="bg_safepal">#2E3138</color>
+    <color name="bg_ledger_live">#2E3138</color>
+    <color name="bg_tonkeeper">#2E3138</color>
+    <color name="bg_exodus">#2E3138</color>
+    <color name="bg_rainbow">#2E3138</color>
+    <color name="bg_rabby">#2E3138</color>
+    <color name="bg_pintu">#2E3138</color>
 </resources>

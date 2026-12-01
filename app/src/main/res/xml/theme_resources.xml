@@ -5367,4 +5367,52 @@
     <AppIcon name="de.szalkowski.activitylauncher.oss/de.szalkowski.activitylauncher.entrypoint.MainActivity" image="activity_launcher" />
     <AppIcon name="de.szalkowski.activitylauncher.rustore_fork/de.szalkowski.activitylauncher.rustore_fork.ui.activity.MainActivity" image="activity_launcher" />
     <AppIcon name="com.google.android.glasses.companion/com.google.android.glasses.companion.startup.SplashActivity" image="glasses_xr" />
+    <AppIcon name="com.google.android.glasses.companion/com.google.android.glasses.companion.home.ui.HomeActivity" image="glasses_xr" />
+    <AppIcon name="com.tinder/com.tinder.activities.ActivityLogin" image="tinder" />
+    <AppIcon name="com.tinder/com.tinder.activities.ActivitySplash" image="tinder" />
+    <AppIcon name="com.tinder/com.tinder.activities.ActivitySplash_" image="tinder" />
+    <AppIcon name="com.tinder/com.tinder.activities.ActivitySplashLoading" image="tinder" />
+    <AppIcon name="com.tinder/com.tinder.activities.ActivitySplashLoading_" image="tinder" />
+    <AppIcon name="com.tinder/com.tinder.activities.LoginActivity" image="tinder" />
+    <AppIcon name="com.tinder/com.tinder.launch.internal.activities.LoginActivity" image="tinder" />
+    <AppIcon name="com.bumble.app/com.bumble.app.ui.launcher.BumbleLauncherActivity" image="bumble" />
+    <AppIcon name="com.bumblebff.app/com.bumble.app.ui.launcher.BumbleLauncherActivity" image="bumble" />
+    <AppIcon name="tv.orange/tv.twitch.android.app.core.LandingActivity" image="purple_tv" />
+    <AppIcon name="io.metamask/io.metamask.MainActivity" image="metamask" />
+    <AppIcon name="com.okx.wallet/com.okinc.core.ok_app.homepage.ui.welcome.WelcomeActivity" image="okx_wallet" />
+    <AppIcon name="app.phantom/app.phantom.MainActivity" image="phantom" />
+    <AppIcon name="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity" image="trust_wallet" />
+    <AppIcon name="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity.default" image="trust_wallet" />
+    <AppIcon name="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity.dark_mode" image="trust_wallet" />
+    <AppIcon name="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity.trust_gray" image="trust_wallet" />
+    <AppIcon name="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.splash.activity.SplashActivity" image="trust_wallet" />
+    <AppIcon name="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.start.activity.StartActivity" image="trust_wallet" />
+    <AppIcon name="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.start.activity.RootHostActivity" image="trust_wallet" />
+    <AppIcon name="com.tradingview.tradingviewapp/com.tradingview.tradingviewapp.root.view.RootActivity" image="tradingview" />
+    <AppIcon name="com.exness.android.pa/com.exness.features.entry.impl.presentation.EntryActivity" image="exness" />
+    <AppIcon name="com.exness.android.pa/com.exness.android.pa.presentation.entry.EntryActivity" image="exness" />
+    <AppIcon name="com.exness.android.go/com.exness.features.entry.impl.presentation.EntryActivity" image="exness" />
+    <AppIcon name="com.exness.android.global/com.exness.features.entry.impl.presentation.EntryActivity" image="exness" />
+    <AppIcon name="com.mifxid.app/com.smbase.app.MainActivity" image="mifx" />
+    <AppIcon name="com.okx.tr/com.okinc.core.ok_app.homepage.ui.welcome.WelcomeActivity" image="okx" />
+    <AppIcon name="com.okinc.okex.gp/com.okinc.core.ok_app.homepage.ui.welcome.WelcomeActivity" image="okx" />
+    <AppIcon name="com.okinc.okex.gp/com.okinc.okex.ui.WelcomeActivity" image="okx" />
+    <AppIcon name="com.okinc.okex.gp/com.okinc.okex.welcome.WelcomeActivity" image="okx" />
+    <AppIcon name="com.bitget.exchange/com.upex.exchange.splash.SplashActivity" image="bitget" />
+    <AppIcon name="com.bybit.app/com.bybit.pro.MainActivity" image="bybit" />
+    <AppIcon name="com.bybit.app/com.bytick.app.MainActivity" image="bybit" />
+    <AppIcon name="com.bybit.eu/com.bybit.pro.MainActivity" image="bybit" />
+    <AppIcon name="com.mexcpro.client/com.mexc.client.mvp.ui.activity.InitActivity" image="mexc" />
+    <AppIcon name="org.toshi/org.toshi.MainActivity" image="coinbase_wallet" />
+    <AppIcon name="org.toshi/com.toshi.application.MainActivity" image="coinbase_wallet" />
+    <AppIcon name="io.safepal.wallet/io.safepal.safepalapp.MainActivity" image="safepal" />
+    <AppIcon name="com.ledger.live/com.ledger.live.MainActivity" image="ledger_live" />
+    <AppIcon name="com.ton_keeper/com.tonapps.tonkeeper.DefaultLauncherIcon" image="tonkeeper" />
+    <AppIcon name="com.ton_keeper/com.ton_keeper.MainActivity" image="tonkeeper" />
+    <AppIcon name="com.ton_keeper/com.ton_keeper.RootActivity" image="tonkeeper" />
+    <AppIcon name="exodusmovement.exodus/exodusmovement.exodus.MainActivity" image="exodus" />
+    <AppIcon name="me.rainbow/me.rainbow.MainActivity" image="rainbow" />
+    <AppIcon name="com.debank.rabbymobile/com.debank.rabbymobile.MainActivity" image="rabby" />
+    <AppIcon name="com.valar.pintu/com.apps.MainActivity" image="pintu" />
+    <AppIcon name="com.valar.pintu/com.zoontek.rnbootsplash.RNBootSplashActivity" image="pintu" />
 </Theme>

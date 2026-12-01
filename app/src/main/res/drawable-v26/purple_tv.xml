@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_purple_tv" />
+    <foreground android:drawable="@drawable/purple_tv_fg" />
+    <monochrome android:drawable="@drawable/purple_tv_fgm" />
+</adaptive-icon>

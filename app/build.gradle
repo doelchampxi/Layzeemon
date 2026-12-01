@@ -7,8 +7,8 @@ android {
         applicationId 'com.layzee.iconpack.mono'
         minSdkVersion rootProject.ext.MinSdk
         targetSdkVersion rootProject.ext.TargetSdk
-        versionCode 29
-        versionName '2.17'
+        versionCode 30
+        versionName '2.18'
         multiDexEnabled true
 
         // Naming app bundles
