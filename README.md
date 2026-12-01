@@ -13,7 +13,7 @@ launcher shape works and themed icons are supported.
 
 ## Build
 
-Requires JDK 17 and Android SDK 36.
+Requires JDK 21 and Android SDK 36.
 
 ```
 ./gradlew assembleDebug
