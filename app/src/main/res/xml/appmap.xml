@@ -5357,4 +5357,5 @@
     <item class="de.szalkowski.activitylauncher.oss/de.szalkowski.activitylauncher.MainActivity" name="activity_launcher" />
     <item class="de.szalkowski.activitylauncher.oss/de.szalkowski.activitylauncher.entrypoint.MainActivity" name="activity_launcher" />
     <item class="de.szalkowski.activitylauncher.rustore_fork/de.szalkowski.activitylauncher.rustore_fork.ui.activity.MainActivity" name="activity_launcher" />
+    <item class="com.google.android.glasses.companion/com.google.android.glasses.companion.startup.SplashActivity" name="glasses_xr" />
 </appmap>

@@ -5366,4 +5366,5 @@
     <AppIcon name="de.szalkowski.activitylauncher.oss/de.szalkowski.activitylauncher.MainActivity" image="activity_launcher" />
     <AppIcon name="de.szalkowski.activitylauncher.oss/de.szalkowski.activitylauncher.entrypoint.MainActivity" image="activity_launcher" />
     <AppIcon name="de.szalkowski.activitylauncher.rustore_fork/de.szalkowski.activitylauncher.rustore_fork.ui.activity.MainActivity" image="activity_launcher" />
+    <AppIcon name="com.google.android.glasses.companion/com.google.android.glasses.companion.startup.SplashActivity" image="glasses_xr" />
 </Theme>
