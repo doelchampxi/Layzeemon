@@ -9,7 +9,7 @@
         <item name="cb_navigationBar">#222222</item>
 
         <!-- Splash Screen -->
-        <item name="cb_splashColor">#222222</item>
+        <item name="cb_splashColor">#2E3138</item>
 
         <!-- Navigation View -->
         <item name="cb_navigationViewHeaderBackground">#00000000</item>
