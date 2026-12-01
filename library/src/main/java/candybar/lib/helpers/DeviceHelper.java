@@ -51,7 +51,7 @@ public class DeviceHelper {
                 .append(width).append(" x ").append(height).append(" pixels")
                 .append("\r\nAndroid Version : ").append(Build.VERSION.RELEASE)
                 .append("\r\nApp Version : ").append(appVersion)
-                .append("\r\nCandyBar Version : ").append(BuildConfig.VERSION_NAME)
+                .append("\r\nDashboard Version : ").append(BuildConfig.VERSION_NAME)
                 .append("\r\n");
         return sb.toString();
     }

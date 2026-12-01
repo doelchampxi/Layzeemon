@@ -4981,4 +4981,7 @@
     <item component=":GALLERY" drawable="google_photos" />
     <item component=":PHONE" drawable="google_phone" />
     <item component=":SMS" drawable="google_messages" />
+    <item component="ComponentInfo{com.layzee.finance/com.layzee.finance.MainActivity}" drawable="layzee_finance" />
+    <item component="ComponentInfo{app.layzee.launcher/app.lawnchair.LawnchairLauncher}" drawable="layzee_launcher" />
+    <item component="ComponentInfo{app.layzee.launcher.debug/app.lawnchair.LawnchairLauncher}" drawable="layzee_launcher" />
 </resources>
