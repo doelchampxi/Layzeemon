@@ -4972,4 +4972,9 @@
     <item class="zank.remote/zank.remote.ActivityMusicController" name="mi_remote" />
     <item class="zena.dominos/com.dominos.loadingscreen.InitialLaunchActivity" name="dominos_pizza" />
     <item class="zena.dominos/zena.dominos.MainActivity" name="dominos_pizza" />
+    <item class="com.orion.store/com.orion.store.OrionActivity" name="orion_store" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivity_Chn" name="sim_toolkit_samsung" />
+    <item class="com.android.stk2/com.android.stk2.StkLauncherActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk2/com.android.stk2.StkLauncherActivity_Chn" name="sim_toolkit_samsung" />
 </appmap>
