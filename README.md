@@ -22,4 +22,11 @@ Requires JDK 17 and Android SDK 36.
 ## Credits
 
 Dashboard: vendored fork of the CandyBar library (Apache License 2.0), trimmed to this pack's needs.
-Icon artwork © 2026 Abdul Kamsi.
+Icon artwork © 2026 Abdul Kamsi, licensed under CC BY-SA 4.0 (see
+LICENSE-ARTWORK.md). The artwork depicts trademarks of their respective
+owners; this pack is not affiliated with or endorsed by them.
+
+## License
+
+- Source code: Apache License 2.0 (see `LICENSE`)
+- Icon artwork: CC BY-SA 4.0 (see `LICENSE-ARTWORK.md`)
