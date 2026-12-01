@@ -132,10 +132,11 @@ public class IconsBaseFragment extends Fragment {
                                         .setTransition(FragmentTransaction.TRANSIT_FRAGMENT_FADE)
                                         .addToBackStack(null);
 
-                                try {
-                                    ft.commit();
-                                } catch (Exception e) {
+                                // Same double-commit guard as CandyBarMainActivity.setFragment.
+                                if (fm.isStateSaved()) {
                                     ft.commitAllowingStateLoss();
+                                } else {
+                                    ft.commit();
                                 }
                             }
                         }).start();

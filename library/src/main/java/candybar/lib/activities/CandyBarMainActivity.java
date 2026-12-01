@@ -675,10 +675,13 @@ public abstract class CandyBarMainActivity extends AppCompatActivity implements
 
         FragmentTransaction ft = mFragManager.beginTransaction()
                 .replace(R.id.container, fragment, mFragmentTag.value);
-        try {
-            ft.commit();
-        } catch (Exception e) {
+        // Never commit the same transaction twice: a failed commit() still marks
+        // it committed, so the old try/catch fallback crashed with
+        // "commit already called". Pick the right commit up front instead.
+        if (mFragManager.isStateSaved()) {
             ft.commitAllowingStateLoss();
+        } else {
+            ft.commit();
         }
 
         Menu menu = mNavigationView.getMenu();
