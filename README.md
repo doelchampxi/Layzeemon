@@ -1,3 +1,5 @@
+![Layzeemon banner](banner.png)
+
 # Layzeemon
 
 Monochrome edition of Layzeecon. Every icon is rendered as a clean white
