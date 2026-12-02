@@ -5,4 +5,9 @@
     <!-- Shortcut Icons -->
     <color name="shortcutIconBackground">#26C484</color>
     <color name="shortcutIconForeground">#FFF</color>
+    <!-- About (bawaan agar library mandiri; nilai sama dengan app, app tetap menimpa) -->
+    <color name="about_title_color">#1A1A1A</color>
+    <color name="about_sub_color">#6E6E6E</color>
+    <color name="about_pill_bg">#1A1A1A</color>
+    <color name="about_pill_text">#FFFFFF</color>
 </resources>
