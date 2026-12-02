@@ -4991,6 +4991,13 @@
     <item component="ComponentInfo{com.android.stk/com.android.stk.StkMainActivity}" drawable="sim_toolkit_samsung" />
     <item component="ComponentInfo{com.android.stk/com.android.stk.StkMainAlias}" drawable="sim_toolkit_samsung" />
     <item component="ComponentInfo{com.orion.store/com.orion.store.OrionActivity}" drawable="orion_store" />
+    <item component="ComponentInfo{com.orion.store/com.orion.store.IconGold}" drawable="orion_store" />
+    <item component="ComponentInfo{com.orion.store/com.orion.store.IconNeon}" drawable="orion_store" />
+    <item component="ComponentInfo{com.orion.store/com.orion.store.IconMint}" drawable="orion_store" />
+    <item component="ComponentInfo{com.orion.store/com.orion.store.IconOcean}" drawable="orion_store" />
+    <item component="ComponentInfo{com.orion.store/com.orion.store.IconSunset}" drawable="orion_store" />
+    <item component="ComponentInfo{com.orion.store/com.orion.store.IconMidnight}" drawable="orion_store" />
+    <item component="ComponentInfo{com.orion.store/com.orion.store.MainActivity}" drawable="orion_store" />
     <item component="ComponentInfo{com.android.stk/com.android.stk.StkLauncherActivity}" drawable="sim_toolkit_samsung" />
     <item component="ComponentInfo{com.android.stk/com.android.stk.StkLauncherActivity_Chn}" drawable="sim_toolkit_samsung" />
     <item component="ComponentInfo{com.android.stk2/com.android.stk2.StkLauncherActivity}" drawable="sim_toolkit_samsung" />

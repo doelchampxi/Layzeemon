@@ -4982,6 +4982,13 @@
     <AppIcon name="com.android.stk/com.android.stk.StkMainActivity" image="sim_toolkit_samsung" />
     <AppIcon name="com.android.stk/com.android.stk.StkMainAlias" image="sim_toolkit_samsung" />
     <AppIcon name="com.orion.store/com.orion.store.OrionActivity" image="orion_store" />
+    <AppIcon name="com.orion.store/com.orion.store.IconGold" image="orion_store" />
+    <AppIcon name="com.orion.store/com.orion.store.IconNeon" image="orion_store" />
+    <AppIcon name="com.orion.store/com.orion.store.IconMint" image="orion_store" />
+    <AppIcon name="com.orion.store/com.orion.store.IconOcean" image="orion_store" />
+    <AppIcon name="com.orion.store/com.orion.store.IconSunset" image="orion_store" />
+    <AppIcon name="com.orion.store/com.orion.store.IconMidnight" image="orion_store" />
+    <AppIcon name="com.orion.store/com.orion.store.MainActivity" image="orion_store" />
     <AppIcon name="com.android.stk/com.android.stk.StkLauncherActivity" image="sim_toolkit_samsung" />
     <AppIcon name="com.android.stk/com.android.stk.StkLauncherActivity_Chn" image="sim_toolkit_samsung" />
     <AppIcon name="com.android.stk2/com.android.stk2.StkLauncherActivity" image="sim_toolkit_samsung" />
