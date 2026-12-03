@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_black_desert_mobile" />
+    <foreground android:drawable="@drawable/black_desert_mobile_fg" />
+    <monochrome android:drawable="@drawable/black_desert_mobile_fgm" />
+</adaptive-icon>
