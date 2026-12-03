@@ -22,3 +22,13 @@
 -keepclasseswithmembernames class * {
     native <methods>;
 }
+
+# Room-generated database implementations are created reflectively by name
+# (Room.getGeneratedImplementation); WorkManager's database is on the
+# androidx.startup path, so a stripped constructor crashes the app at launch.
+-keep class * extends androidx.room.RoomDatabase {
+    <init>();
+}
+-keep class androidx.work.impl.WorkDatabase_Impl {
+    <init>();
+}
