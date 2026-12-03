@@ -71,3 +71,11 @@ tasks.configureEach { task ->
         task.dependsOn copyXMLs
     }
 }
+
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        variant.outputs.forEach { output ->
+            output.outputFileName.set("Layzeemon." + output.versionName.get() + "." + variant.buildType + ".apk")
+        }
+    }
+}
