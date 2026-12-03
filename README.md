@@ -39,8 +39,8 @@ The signed APK is published on GitHub Releases, currently the only download chan
 
 ## Features
 
-- **660+ monochrome icons**, each one a clean white glyph on a uniform dark slate tile (#2E3138), drawn at 512 px and shipped as adaptive icons (background, foreground and monochrome layers), so any launcher shape works and themed icons are supported
-- **5,431 launcher components mapped**, matched to each app's real launcher component, the same coverage as Layzeecon
+- **730+ monochrome icons**, each one a clean white glyph on a uniform dark slate tile (#2E3138), drawn at 512 px and shipped as adaptive icons (background, foreground and monochrome layers), so any launcher shape works and themed icons are supported
+- **5,506 launcher components mapped**, matched to each app's real launcher component, the same coverage as Layzeecon
 - **Indonesian apps covered**: banking, e-wallet and local service apps that the big icon packs rarely include
 - **Works with launchers that support icon packs**, including Lawnchair, Nova Launcher, Niagara, Smart Launcher and One UI (via Theme Park)
 - **Icon Request built in**: ask for a missing icon from inside the app
