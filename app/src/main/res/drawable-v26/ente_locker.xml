@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_ente_locker" />
+    <foreground android:drawable="@drawable/ente_locker_fg" />
+    <monochrome android:drawable="@drawable/ente_locker_fgm" />
+</adaptive-icon>
