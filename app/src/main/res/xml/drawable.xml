@@ -22,6 +22,7 @@
     <item drawable="among_us" />
     <item drawable="anki_droid" />
     <item drawable="antenna_pod" />
+    <item drawable="anx_reader" />
     <item drawable="any_desk" />
     <item drawable="app_flowy" />
     <item drawable="app_manager" />
@@ -43,6 +44,9 @@
     <item drawable="bank_jago" />
     <item drawable="battle_net" />
     <item drawable="bc_amobile" />
+    <item drawable="bejeweled_blitz" />
+    <item drawable="bejeweled_classic" />
+    <item drawable="bejeweled_stars" />
     <item drawable="bigo_live" />
     <item drawable="bili_bili" />
     <item drawable="bima_plus" />
@@ -52,6 +56,8 @@
     <item drawable="bitget" />
     <item drawable="bitwarden" />
     <item drawable="bixby" />
+    <item drawable="black_desert_mobile" />
+    <item drawable="black_desert_plus" />
     <item drawable="blibli" />
     <item drawable="block_blast" />
     <item drawable="block_craft3_d" />
@@ -61,6 +67,7 @@
     <item drawable="br_imo" />
     <item drawable="brain_out" />
     <item drawable="brave" />
+    <item drawable="brawlhalla" />
     <item drawable="breezy_weather" />
     <item drawable="briar" />
     <item drawable="bstation" />
@@ -89,6 +96,7 @@
     <item drawable="cod_mobile" />
     <item drawable="coinbase_wallet" />
     <item drawable="color_note" />
+    <item drawable="command_and_conquer_rivals" />
     <item drawable="concat" />
     <item drawable="conversations" />
     <item drawable="cooking_jam" />
@@ -106,6 +114,7 @@
     <item drawable="dola" />
     <item drawable="dolphin_emulator" />
     <item drawable="dominos_pizza" />
+    <item drawable="dota_underlords" />
     <item drawable="dove_icon_pack" />
     <item drawable="drama_box" />
     <item drawable="drama_wave" />
@@ -119,13 +128,19 @@
     <category title="E" />
     <item drawable="e_bay" />
     <item drawable="e_football" />
+    <item drawable="ea_connect" />
+    <item drawable="ea_fc_companion" />
+    <item drawable="ea_racenet" />
     <item drawable="eafc_mobile" />
     <item drawable="easy_share" />
     <item drawable="easycash" />
     <item drawable="edge" />
     <item drawable="edits" />
     <item drawable="element" />
+    <item drawable="ensu" />
     <item drawable="ente_auth" />
+    <item drawable="ente_locker" />
+    <item drawable="ente_photos" />
     <item drawable="epic_games" />
     <item drawable="episteme" />
     <item drawable="etar" />
@@ -187,6 +202,7 @@
     <item drawable="go_pay_merchant" />
     <item drawable="go_tube" />
     <item drawable="gojek" />
+    <item drawable="golf_clash" />
     <item drawable="good_lock" />
     <item drawable="good_novel" />
     <item drawable="google" />
@@ -244,6 +260,7 @@
     <item drawable="i_qiyi" />
     <item drawable="iceraven" />
     <item drawable="icon_8_ball_pool" />
+    <item drawable="icon_9gag" />
     <item drawable="ikd" />
     <item drawable="ikea" />
     <item drawable="immich" />
@@ -289,6 +306,7 @@
     <item drawable="ko_reader" />
     <item drawable="kodi" />
     <item drawable="komoot" />
+    <item drawable="koodo_reader" />
     <item drawable="kopi_kenangan" />
     <item drawable="kredivo" />
     <item drawable="krita" />
@@ -306,6 +324,7 @@
     <item drawable="lazada" />
     <item drawable="lazy_wallet" />
     <item drawable="ledger_live" />
+    <item drawable="legends_of_runeterra" />
     <item drawable="lemon8" />
     <item drawable="lemuroid" />
     <item drawable="libre_office_viewer" />
@@ -326,6 +345,7 @@
     <item drawable="loop_habit_tracker" />
     <item drawable="luanti" />
     <item drawable="ludo_king" />
+    <item drawable="lumo" />
     <category title="M" />
     <item drawable="ma_xstream" />
     <item drawable="magic_chess_go_go" />
@@ -395,8 +415,11 @@
     <item drawable="my_talking_tom_friends" />
     <item drawable="my_telkomsel" />
     <item drawable="my_xl" />
+    <item drawable="myne" />
     <category title="N" />
     <item drawable="namida" />
+    <item drawable="need_for_speed_most_wanted" />
+    <item drawable="need_for_speed_no_limits" />
     <item drawable="neo_launcher" />
     <item drawable="neo_store" />
     <item drawable="net_guard" />
@@ -423,6 +446,7 @@
     <item drawable="ome_tv" />
     <item drawable="omi" />
     <item drawable="open_camera" />
+    <item drawable="openlib" />
     <item drawable="opera" />
     <item drawable="opera_mini" />
     <item drawable="oppo_browser" />
@@ -454,6 +478,7 @@
     <item drawable="panasonic_image_app" />
     <item drawable="paper_io2" />
     <item drawable="pay_pal" />
+    <item drawable="peggle_blast" />
     <item drawable="penup" />
     <item drawable="perplexity" />
     <item drawable="phantom" />
@@ -465,6 +490,9 @@
     <item drawable="pintu" />
     <item drawable="pixiv" />
     <item drawable="pizza_ready" />
+    <item drawable="plants_vs_zombies" />
+    <item drawable="plants_vs_zombies_2" />
+    <item drawable="plants_vs_zombies_heroes" />
     <item drawable="play_books" />
     <item drawable="play_games" />
     <item drawable="play_store" />
@@ -474,8 +502,14 @@
     <item drawable="poweramp_unlocker" />
     <item drawable="ppsspp" />
     <item drawable="prime_video" />
+    <item drawable="proton_authenticator" />
+    <item drawable="proton_calendar" />
+    <item drawable="proton_drive" />
     <item drawable="proton_mail" />
+    <item drawable="proton_meet" />
     <item drawable="proton_pass" />
+    <item drawable="proton_vpn" />
+    <item drawable="proton_wallet" />
     <item drawable="pubg_mobile" />
     <item drawable="purple_tv" />
     <category title="R" />
@@ -485,6 +519,7 @@
     <item drawable="rainbow" />
     <item drawable="rcti_plus" />
     <item drawable="read_you" />
+    <item drawable="readest" />
     <item drawable="realme_browser" />
     <item drawable="realme_calendar" />
     <item drawable="realme_camera" />
@@ -511,6 +546,7 @@
     <item drawable="remini" />
     <item drawable="rethink_dns" />
     <item drawable="retro_arch" />
+    <item drawable="riot_mobile" />
     <item drawable="roblox" />
     <item drawable="royal_match" />
     <item drawable="ruangguru" />
@@ -562,6 +598,7 @@
     <item drawable="short_max" />
     <item drawable="shutterstock" />
     <item drawable="signal" />
+    <item drawable="sim_city_build_it" />
     <item drawable="sim_toolkit_infinix" />
     <item drawable="sim_toolkit_oppo" />
     <item drawable="sim_toolkit_samsung" />
@@ -583,12 +620,16 @@
     <item drawable="spotify" />
     <item drawable="spotube" />
     <item drawable="star_maker" />
+    <item drawable="star_wars_galaxy_of_heroes" />
     <item drawable="starbucks_id" />
     <item drawable="stardew_valley" />
     <item drawable="steam" />
+    <item drawable="steam_chat" />
+    <item drawable="steam_link" />
     <item drawable="stickerly" />
     <item drawable="stickman_party" />
     <item drawable="strava" />
+    <item drawable="stremio" />
     <item drawable="stumble_guys" />
     <item drawable="substack" />
     <item drawable="subway_surfers" />
@@ -601,6 +642,8 @@
     <item drawable="tailscale" />
     <item drawable="taobao" />
     <item drawable="tasks_org" />
+    <item drawable="teamfight_tactics" />
+    <item drawable="teamfight_tactics_pbe" />
     <item drawable="telegram" />
     <item drawable="temple_run2" />
     <item drawable="temu" />
@@ -609,6 +652,7 @@
     <item drawable="termux" />
     <item drawable="terraria" />
     <item drawable="the_clear_quran" />
+    <item drawable="the_sims_free_play" />
     <item drawable="theme_park" />
     <item drawable="threads" />
     <item drawable="tidal" />
@@ -633,6 +677,8 @@
     <item drawable="turbo_vpn" />
     <item drawable="tusky" />
     <item drawable="tuta" />
+    <item drawable="tuta_calendar" />
+    <item drawable="tuta_drive" />
     <item drawable="tuya" />
     <item drawable="twitch" />
     <category title="U" />
@@ -684,6 +730,7 @@
     <item drawable="whats_app" />
     <item drawable="whats_app_business" />
     <item drawable="wikipedia" />
+    <item drawable="wild_rift" />
     <item drawable="winamp" />
     <item drawable="wink" />
     <item drawable="wondr" />
