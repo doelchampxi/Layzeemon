@@ -1,12 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appmap>
     <item class="abc.smapi.gameloader/crc64e91f1276c636690c.LauncherActivity" name="stardew_valley" />
+    <item class="abdelrahman.wifianalyzerpro/abdelrahman.wifianalyzerpro.MainActivity" name="wifi_analyzer" />
     <item class="ae.com.mcdonalds.delivery/sg.com.steria.mcdonalds.activity.home.StartupActivity" name="mc_donalds" />
     <item class="ai.perplexity.app.android/ai.perplexity.app.android.authorization.exception.MainActivity" name="perplexity" />
     <item class="ai.perplexity.app.android/ai.perplexity.app.android.ui.main.MainActivity" name="perplexity" />
     <item class="ai.perplexity.app.android/com.google.android.archive.ReactivateActivity" name="perplexity" />
     <item class="ai.x.grok/ai.x.grok.main.GrokActivity" name="grok" />
     <item class="air.com.gambitbooks.chessstudio/air.com.gambitbooks.chessstudio.MainActivity" name="chess" />
+    <item class="air.com.ubisoft.brawl.halla.platform.fighting.action.pvp/air.com.ubisoft.brawl.halla.platform.fighting.action.pvp.AIRAppEntry" name="brawlhalla" />
+    <item class="air.com.ubisoft.brawl.halla.platform.fighting.action.pvp/air.com.ubisoft.brawl.halla.platform.fighting.action.pvp.AppEntry" name="brawlhalla" />
     <item class="ajaib.co.id/ajaib.co.id.pages.splash.SplashActivity" name="ajaib" />
     <item class="am.radio10.app/com.tadevel.mediaapp.MainActivity" name="radio" />
     <item class="an1.Roblox.installer/com.aefyr.sai.ui.activities.MainActivity" name="roblox" />
@@ -29,6 +32,8 @@
     <item class="app.lawnchair.play/app.lawnchair.LawnchairLauncher" name="lawnchair" />
     <item class="app.lawnchair/app.lawnchair.LawnchairLauncher" name="lawnchair" />
     <item class="app.lawnchair/app.lawnchair.LawnchairLauncherQuickstep" name="lawnchair" />
+    <item class="app.layzee.launcher.debug/app.lawnchair.LawnchairLauncher" name="layzee_launcher" />
+    <item class="app.layzee.launcher/app.lawnchair.LawnchairLauncher" name="layzee_launcher" />
     <item class="app.luxeradio.ma/app.luxeradio.ma.ui.home.DashboardActivity" name="radio" />
     <item class="app.morphe.android.apps.photos/com.google.android.apps.photos.home.HomeActivity" name="google_photos" />
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_black_1" name="morphe" />
@@ -94,6 +99,7 @@
     <item class="app.organicmaps.web/app.organicmaps.DownloadResourcesActivity" name="organic_maps" />
     <item class="app.organicmaps/app.organicmaps.DownloadResourcesActivity" name="organic_maps" />
     <item class="app.organicmaps/com.mapswithme.maps.DownloadResourcesActivity" name="organic_maps" />
+    <item class="app.phantom/app.phantom.MainActivity" name="phantom" />
     <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_original_1" name="you_tube_music" />
     <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_original_2" name="you_tube_music" />
     <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_original_3" name="you_tube_music" />
@@ -125,6 +131,8 @@
     <item class="app.revanced.android.youtube/com.google.android.youtube.app.honeycomb.Shell" name="you_tube" />
     <item class="app.revanced.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity" name="you_tube" />
     <item class="app.revanced.android.youtube/com.google.android.youtube.app.honeycomb.ShellHomeActivity" name="you_tube" />
+    <item class="app.revenge.manager/app.revenge.manager.ui.activity.MainActivity" name="revenge_manager" />
+    <item class="app.revenge/com.discord.main.MainDefault" name="revenge" />
     <item class="app.rex.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity" name="you_tube" />
     <item class="app.rvx.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity" name="you_tube_music" />
     <item class="app.rvx.android.youtube/com.google.android.youtube.app.honeycomb.Shell" name="you_tube" />
@@ -154,6 +162,7 @@
     <item class="be.vrt.radioplus.radio1/be.vrt.radio.air.MainActivity" name="radio" />
     <item class="best.ldyt.controller/best.ldyt.remote.roku_tv.ui.activity.SplashPageActivity" name="mi_remote" />
     <item class="bg.radioplay.app/com.thisisaim.templateapp.view.activity.intro.IntroActivity" name="radio" />
+    <item class="bitasobhani.simpleblackboard/bitasobhani.simpleblackboard.MainActivity" name="simple_blackboard" />
     <item class="blibli.mobile.commerce/blibli.mobile.ng.commerce.core.init.view.SplashActivity" name="blibli" />
     <item class="br.com.agenciauny.rbcradio/br.com.agenciauny.rbcradio.MainActivity" name="radio" />
     <item class="br.com.brasilwork.radioclubefm88/br.com.brasilwork.radioclubefm88.MainActivity" name="radio" />
@@ -187,6 +196,7 @@
     <item class="ch.protonmail.android/ch.protonmail.android.activities.SplashActivity" name="proton_mail" />
     <item class="ch.protonmail.android/ch.protonmail.android.mailbox.presentation.MailboxActivity" name="proton_mail" />
     <item class="ch.protonmail.android/ch.protonmail.android.mailbox.presentation.ui.MailboxActivity" name="proton_mail" />
+    <item class="ch.protonvpn.android/com.protonvpn.android.ui.onboarding.SplashActivity" name="proton_vpn" />
     <item class="chat.fluffy.fluffychat/chat.fluffy.fluffychat.MainActivity" name="fluffy_chat" />
     <item class="chess.online.offline.real.checkmate.king.ai.board.logic.strategy/com.unity3d.player.UnityPlayerActivity" name="chess" />
     <item class="chess.prep.app/chess.prep.app.MainActivity" name="chess" />
@@ -358,6 +368,7 @@
     <item class="com.aloha.browser/com.alohamobile.browser.StarNavyIcon" name="aloha_browser" />
     <item class="com.aloha.browser/com.alohamobile.browser.presentation.launcher.LauncherActivity" name="aloha_browser" />
     <item class="com.alohamobile.browser/com.alohamobile.browser.presentation.launcher.LauncherActivity" name="aloha_browser" />
+    <item class="com.amaze.filemanager/com.amaze.filemanager.ui.activities.MainActivity" name="amaze" />
     <item class="com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity" name="prime_video" />
     <item class="com.amazon.kindle/com.amazon.kcp.oob.MainActivity" name="kindle" />
     <item class="com.amazon.kindle/com.amazon.kindle.NewsstandStartActivity" name="kindle" />
@@ -385,8 +396,61 @@
     <item class="com.androeed.installer_com.tencent.ig/com.saves.container.MainActivity" name="pubg_mobile" />
     <item class="com.android.VideoPlayer/com.android.VideoPlayer.VideoPlayer" name="vivo_video" />
     <item class="com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity" name="vivo_music" />
+    <item class="com.android.calculator2/.Calculator" name="samsung_calculator" />
+    <item class="com.android.calculator2/com.android.calculator2.AsxCalculator" name="samsung_calculator" />
+    <item class="com.android.calculator2/com.android.calculator2.Calculator" name="samsung_calculator" />
+    <item class="com.android.calculator2/com.android.calculator2.Calculator-Dark" name="samsung_calculator" />
+    <item class="com.android.calculator2/com.android.calculator2.Calculator-Light" name="samsung_calculator" />
+    <item class="com.android.calculator2/com.android.calculator2.CalculatorActivity" name="samsung_calculator" />
+    <item class="com.android.calculator2/com.android.calculator2.CalculatorSprd" name="samsung_calculator" />
+    <item class="com.android.calculator2/com.android.calculator2.view.BaseActivity" name="samsung_calculator" />
+    <item class="com.android.calculator2/com.dot.calculator.material.Calculator" name="samsung_calculator" />
+    <item class="com.android.calculator2/com.huawei.calculator.Calculator" name="samsung_calculator" />
+    <item class="com.android.calendar/com.android.calendar.AgendaActivity" name="mi_calendar" />
     <item class="com.android.calendar/com.android.calendar.AllInOneActivity" name="mi_calendar" />
+    <item class="com.android.calendar/com.android.calendar.CalendarTabActivity" name="mi_calendar" />
+    <item class="com.android.calendar/com.android.calendar.ChooserActivity" name="mi_calendar" />
+    <item class="com.android.calendar/com.android.calendar.EditEventActivity" name="mi_calendar" />
+    <item class="com.android.calendar/com.android.calendar.EventInfoActivity" name="mi_calendar" />
+    <item class="com.android.calendar/com.android.calendar.JumpActivity" name="mi_calendar" />
+    <item class="com.android.calendar/com.android.calendar.LaunchActivity" name="mi_calendar" />
+    <item class="com.android.calendar/com.android.calendar.LaunchTasksActivity" name="mi_calendar" />
+    <item class="com.android.calendar/com.android.calendar.MonthActivity" name="mi_calendar" />
     <item class="com.android.calendar/com.android.calendar.homepage.AllInOneActivity" name="mi_calendar" />
+    <item class="com.android.calendar/com.android.calendar.timeline.EventListWithStartTime" name="mi_calendar" />
+    <item class="com.android.calendar/com.hmct.calendar.activity.FirstAdvertActivity" name="mi_calendar" />
+    <item class="com.android.calendar/com.meizu.flyme.calendar.AllInOneActivity" name="mi_calendar" />
+    <item class="com.android.calendar/com.meizu.flyme.calendar.module.main.AllInOneActivity" name="mi_calendar" />
+    <item class="com.android.calendar/com.meizu.flyme.calendar.module.main.MainActivity" name="mi_calendar" />
+    <item class="com.android.calendar/com.simplemobiletools.calendar.pro.activities.SplashActivity.Primary" name="mi_calendar" />
+    <item class="com.android.camera/.Camera" name="mi_camera" />
+    <item class="com.android.camera/.CameraEntry" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.ArcCamera" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.CamcorderEntry" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.CamcorderSplash" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.Camera" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.CameraActivity" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.CameraActivityWraper" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.CameraActivityWrapera" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.CameraEntry" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.CameraLauncher" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.CameraLoading" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.CameraPre" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.CharmCameraActivity" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.GalleryPicker" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.IfHdmi" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.MirrorEntry" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.SecureCameraActivity" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.VideoCamera" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.app.CameraApp" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.module.camera.CameraActivity" name="mi_camera" />
+    <item class="com.android.camera/com.android.camera.view.CameraActivity" name="mi_camera" />
+    <item class="com.android.camera2/com.android.camera.CameraActivity" name="fossify_camera" />
+    <item class="com.android.camera2/com.android.camera.CameraLauncher" name="fossify_camera" />
+    <item class="com.android.camera2/com.android.camera.CameraPreView" name="fossify_camera" />
+    <item class="com.android.camera2/com.android.camera.SecureCameraActivity" name="fossify_camera" />
+    <item class="com.android.camera2/com.android.camera.VideoCamera" name="fossify_camera" />
+    <item class="com.android.camera2/com.android.camera.app.CameraApp" name="fossify_camera" />
     <item class="com.android.chrome/com.android.chrome.Main" name="chrome" />
     <item class="com.android.chrome/com.google.android.apps.chrome.Main" name="chrome" />
     <item class="com.android.contacts/.activities.DialtactsActivity" name="google_contacts" />
@@ -407,6 +471,7 @@
     <item class="com.android.contacts/com.android.contacts.ContactsMainFromHomeActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.DialerActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.DialtactsActivity" name="google_contacts" />
+    <item class="com.android.contacts/com.android.contacts.DialtactsActivityAlias" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.DialtactsCallListEntryActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.DialtactsCallLogActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.DialtactsCallLogEntryActivity" name="google_contacts" />
@@ -448,11 +513,14 @@
     <item class="com.android.contacts/com.android.contacts.activities.DialerActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.activities.DialtactsActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.activities.FineOSPeopleActivity" name="google_contacts" />
+    <item class="com.android.contacts/com.android.contacts.activities.IphonePeopleActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.activities.LenovoStyleActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.activities.PCUDialtactsActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.activities.PeopleActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.activities.PeopleActivityEx" name="google_contacts" />
+    <item class="com.android.contacts/com.android.contacts.activities.PeopleActivityV2" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.activities.PhoneFrontDoor" name="google_contacts" />
+    <item class="com.android.contacts/com.android.contacts.activities.TwelveKeyDialer" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.activities.WtDialerActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.att.ATTContactsActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.contacts.dialer.DialerPhoneActivity" name="google_contacts" />
@@ -461,6 +529,7 @@
     <item class="com.android.contacts/com.android.contacts.tmo.LaunchCommunityActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.dcm.DCMActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.dialer.DialtactsActivity" name="google_contacts" />
+    <item class="com.android.contacts/com.android.dialer.TwelveKeyDialer" name="google_contacts" />
     <item class="com.android.contacts/com.android.dialer.activities.DialtactsActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.dialer.app.DialtactsActivity" name="google_contacts" />
     <item class="com.android.contacts/com.android.internal.app.ResolverActivity" name="google_contacts" />
@@ -468,12 +537,14 @@
     <item class="com.android.contacts/com.android.mms.ui.SearchActivity" name="google_contacts" />
     <item class="com.android.contacts/com.app.contacts.PhoneBookTopMenuActivity" name="google_contacts" />
     <item class="com.android.contacts/com.com.android.contacts.activities.TwelveKeyDialersec.android.app.contacts.PhoneBookTopMenuActivity" name="google_contacts" />
+    <item class="com.android.contacts/com.duoqin.contacts.PeopleActivity" name="google_contacts" />
     <item class="com.android.contacts/com.freeme.contacts.FreemePeopleActivity" name="google_contacts" />
     <item class="com.android.contacts/com.gionee.contacts.activities.BaseActivity" name="google_contacts" />
     <item class="com.android.contacts/com.jeffprod.cubesolver.MainActivity" name="google_contacts" />
     <item class="com.android.contacts/com.oneplus.contacts.activities.OPDialtactsActivity" name="google_contacts" />
     <item class="com.android.contacts/com.oneplus.contacts.activities.OPPeopleActivity" name="google_contacts" />
     <item class="com.android.contacts/com.oppo.contacts.OppoDialtactsActivity" name="google_contacts" />
+    <item class="com.android.contacts/com.prc.activities.ToDialerActivity" name="google_contacts" />
     <item class="com.android.contacts/com.sec.android.app.contacts.ContactListActivity" name="google_contacts" />
     <item class="com.android.contacts/com.sec.android.app.contacts.ContactsEntryActivity" name="google_contacts" />
     <item class="com.android.contacts/com.sec.android.app.contacts.DialerEntryActivity" name="google_contacts" />
@@ -482,7 +553,78 @@
     <item class="com.android.contacts/com.sec.android.app.contacts.PhoneBookTopMenuActivity" name="google_contacts" />
     <item class="com.android.contacts/com.sec.android.app.contacts.RecntcallEntryActivity" name="google_contacts" />
     <item class="com.android.contacts/com.sec.android.app.contacts.contacts_blueEntryActivity" name="google_contacts" />
+    <item class="com.android.deskclock/.AlarmsMainActivity" name="samsung_clock" />
+    <item class="com.android.deskclock/.DeskClock" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.BBKClock.Timer" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.clock.Clock" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.clock.Clockk" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.ActivityDeskClock" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.AlarmClock" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.AlarmMainActivity" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.AlarmsMainActivity" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.ClockActivity" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.ClockPackage" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.ClockTabStyle" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.DeskClock" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.DeskClockActivity" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.DeskClockGroupActivity" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.DeskClockMainActivity" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.DeskClockTabActivity" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.InitTab" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.MainActivity" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.MultiClockTab" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.StopwatchActivity" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.deskclock.TabDetails" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.main.TabsActivity" name="samsung_clock" />
+    <item class="com.android.deskclock/com.android.worldclock.TYClock" name="samsung_clock" />
+    <item class="com.android.deskclock/com.apalon.myclockfree.MainActivity" name="samsung_clock" />
+    <item class="com.android.deskclock/com.hisense.timetools.TimeToolsMainActivity" name="samsung_clock" />
+    <item class="com.android.deskclock/com.jrdcom.timetool.TimeToolActivity" name="samsung_clock" />
+    <item class="com.android.deskclock/com.pantech.app.clock.ClockLauncher" name="samsung_clock" />
+    <item class="com.android.deskclock/com.sgtc.alarmclock.SgtcLocalAlarmClockList" name="samsung_clock" />
+    <item class="com.android.dialer/.DialtactsActivity" name="google_phone" />
+    <item class="com.android.dialer/.app.DialtactsActivity" name="google_phone" />
+    <item class="com.android.dialer/.main.impl.MainActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.contacts.activities.PeopleActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dcm.Dialer" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.Contacts" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.ContactsAcitivy" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.ContactsLauncherActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.DialerCallLogActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.DialtactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.DialtactsActivityKc" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.DialtactsCallLogEntryActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.FtDialtactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.HQDialtactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.LaunchContactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.PCUDialtactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.PeopleActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.PhoneContactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.SamsungContactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.TwelveKeyDialer" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.activities.DialtactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.activities.PCUDialtactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.alias.ContactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.allContactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.app.ContactsTabByAlias" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.app.DialtactsActivity" name="google_phone" />
     <item class="com.android.dialer/com.android.dialer.app.VideoCallEntryActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.app.calllog.CallLogActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.calllog.CallLogActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.dialpad" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.filterednumber.FirewallActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.dialer.main.impl.MainActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.diales.main.impl.MainActivity" name="google_phone" />
+    <item class="com.android.dialer/com.android.mms.ui.ConversationList" name="google_phone" />
+    <item class="com.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.journeyui.contacts.ui.main.ContactMainActivity" name="google_phone" />
+    <item class="com.android.dialer/com.mediatek.dialer.calllogex.CallLogActivityEx" name="google_phone" />
+    <item class="com.android.dialer/com.meitu.mobile.contacts.dialer.activities.MeiosDialtactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.oneplus.contacts.activities.OPDialtactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.oneplus.contacts.activities.OPPeopleActivity" name="google_phone" />
+    <item class="com.android.dialer/com.ontim.dialer.DialtactsActivity" name="google_phone" />
+    <item class="com.android.dialer/com.sprd.dialer.settings.CallRecordingSettingsActivity" name="google_phone" />
+    <item class="com.android.dialer/com_android_dialer_dialtactsactivity" name="google_phone" />
     <item class="com.android.fileexplorer/com.android.fileexplorer.FileExplorerTabActivity" name="mi_file_manager" />
     <item class="com.android.fileexplorer/com.android.fileexplorer.MainActivity" name="mi_file_manager" />
     <item class="com.android.fmradio/com.android.fmradio.FMRadioActivity" name="radio" />
@@ -492,8 +634,41 @@
     <item class="com.android.fmradio/com.android.fmradio.InfinixFmMainActivity" name="radio" />
     <item class="com.android.fmradio/com.android.fmradio.MeituFmMainActivity" name="radio" />
     <item class="com.android.fmradio/com.android.fmradio.ui.FmMainActivity" name="radio" />
+    <item class="com.android.mms/.ui.BootActivity" name="mi_messages" />
+    <item class="com.android.mms/.ui.ConversationList" name="mi_messages" />
     <item class="com.android.mms/.ui.MmsTabActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.MainUISelection" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.MultipleActivitiesMain" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.mainUISelection" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.tab.MmsMainActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.BootActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.CmasListActivityShortCut" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.ComposeMessageActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.ConversationComposer" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.ConversationList" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.EntryActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.FunctionSwitchActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.LaunchActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.MainLayerTabSwitchActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.MainUISelectionActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.MessageTabActivity" name="mi_messages" />
     <item class="com.android.mms/com.android.mms.ui.MmsTabActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.ModeActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.ModeChooser" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.PermissionActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.UiController" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.ViewControllerActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.VissageActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.VoiceMailTabActivity" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.cellon.CellonMainTraditional" name="mi_messages" />
+    <item class="com.android.mms/com.android.mms.ui.traditional.MessageLaunchActivity" name="mi_messages" />
+    <item class="com.android.mms/com.freeme.mms.FreemeConversationList" name="mi_messages" />
+    <item class="com.android.mms/com.gionee.mms.ui.TabActivity" name="mi_messages" />
+    <item class="com.android.mms/com.qiku.android.mms.ui.MmsConversationListActivity" name="mi_messages" />
+    <item class="com.android.mms/com.yulong.android.contacts.dial.DialActivity" name="mi_messages" />
+    <item class="com.android.mms/com.yulong.android.contacts.ui.main.ContactMainActivity" name="mi_messages" />
+    <item class="com.android.mms/com.yulong.android.mms.ui.MmsConversationListActivity" name="mi_messages" />
+    <item class="com.android.mms/com.yulong.android.mms.ui.MmsMainListFormActivity" name="mi_messages" />
     <item class="com.android.music/com.android.music.TrackBrowserActivity" name="apple_music" />
     <item class="com.android.phone/com.android.phone.AirMotionTutorialIncallScreen" name="google_phone" />
     <item class="com.android.phone/com.android.phone.AutoForward" name="google_phone" />
@@ -591,15 +766,178 @@
     <item class="com.android.phone/com.mediatek.settings.CallRejectSetting" name="google_phone" />
     <item class="com.android.phone/com.mediatek.settings.PhoneRecoderSettings" name="google_phone" />
     <item class="com.android.quicksearchbox/com.android.quicksearchbox.SearchActivity" name="google" />
+    <item class="com.android.settings/.HWSettings" name="oppo_settings" />
+    <item class="com.android.settings/.MainSettings" name="oppo_settings" />
+    <item class="com.android.settings/.Settings" name="oppo_settings" />
+    <item class="com.android.settings/.framework.activity.HtcSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.internal.app.ResolverActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.kc_settings.LauncherActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.kc_settings.common.LauncherActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.ApplicationSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.DisplaySettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.FaceUnlockSettingActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.FakeFingerSettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.FireFlyMobile" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.GnSettingsTabActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.GridSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.HWSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.HotspotSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.KeypadActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.KstFaceLockActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.LavaOtaActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.LewaSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.MacSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.MainActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.MainEntry" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.MainSettingActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.MainSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.MainSettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.MiniromTebEktipiti" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.MiuiPasswordGuardActivity" name="oppo_settings" />
     <item class="com.android.settings/com.android.settings.MiuiSettings" name="mi_settings" />
+    <item class="com.android.settings/com.android.settings.MlehoySettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.MySettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.OntimSettingsActivity" name="oppo_settings" />
     <item class="com.android.settings/com.android.settings.OppoSettings" name="oppo_settings" />
     <item class="com.android.settings/com.android.settings.OriginSettings" name="vivo_settings" />
     <item class="com.android.settings/com.android.settings.Settings" name="samsung_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$AudioProfileSettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$EdgeSettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$FingerprintOperationActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$GLFingerPrintManagerActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$HotspotActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$HtcAboutPhoneHelpActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$SecuritySettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$SprdManageApplicationsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$SprdManageTasksActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$SprdTetherSettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$SuperSnapSettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$TetherSettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$TetherSettingsActivity2" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$TetherSettingsActivityMPCS" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$TetherWifiSettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$WifiApSettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$WifiDisplaySettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$WifiP2pSettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$WifiSettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings$ZteTmoTetheringActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.SettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.SettingsEMUI" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.SettingsMain" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.SettingsMatricStyle" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.SettingsTab" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.SettingsTabActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.SettingsTabStyle" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.Settings_Root" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.SimCardManagement" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.SugarKeyStart" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.SystemActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.TabSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.TabbedSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.TetherSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.TetherSettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.TetherSettingsLenovo" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.TetherSettingsShortCutLauncherSupport" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.TetherSettingsShortCutMPCS" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.TetherSettingsWifi" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.UsageManager" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.biometrics.fingerprint.FingerprintSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.bluetooth.BluetoothSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.dual.DualManagerAppActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.fakefinger.FakeFingerprintLauncher" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.fingerprint.FingerprintSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.fingerprint.YLFingerprintMainActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.fpmanager.FpSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.framework.activity.HtcSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.jrdTethering.JrdTetherSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.mokee.helper.activities.MoKeeForum" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.mokee.helper.activities.TipsHelp" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.power.PowerManagementActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.powersave.MainActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.simplesettings.SimpleSettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.sudamod.LocationLookup" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.system.SystemUpdateActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.usagemanager.UsageManagerActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.wfd.WifiDisplayEnableActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.wfd.WifiDisplaySettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.android.settings.wifi.hotspot.TetherWifiSettings" name="oppo_settings" />
+    <item class="com.android.settings/com.magcomm.powersave.SurperPowerLauncher" name="oppo_settings" />
+    <item class="com.android.settings/com.meizu.settings.ContainerActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.miui.securitycenter.Main" name="oppo_settings" />
     <item class="com.android.settings/com.oppo.settings.SettingsActivity" name="oppo_settings" />
+    <item class="com.android.settings/com.transsion.faq.activity.MainActivity" name="oppo_settings" />
+    <item class="com.android.settings/com_android_settings_applicationsettings" name="oppo_settings" />
     <item class="com.android.shizuku/moe.shizuku.manager.MainActivity" name="shizuku" />
+    <item class="com.android.stk/com.android.stk.EgStkExLauncherActivity2" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.OplusStkLauncherActivity1" name="sim_toolkit_oppo" />
+    <item class="com.android.stk/com.android.stk.OplusStkLauncherActivity2" name="sim_toolkit_oppo" />
+    <item class="com.android.stk/com.android.stk.OplusStkLauncherActivity3" name="sim_toolkit_oppo" />
+    <item class="com.android.stk/com.android.stk.OplusStkLauncherActivity4" name="sim_toolkit_oppo" />
     <item class="com.android.stk/com.android.stk.OppoStkLauncherActivity1" name="sim_toolkit_oppo" />
     <item class="com.android.stk/com.android.stk.OppoStkLauncherActivity2" name="sim_toolkit_oppo" />
     <item class="com.android.stk/com.android.stk.OppoStkLauncherActivity3" name="sim_toolkit_oppo" />
+    <item class="com.android.stk/com.android.stk.OppoStkLauncherActivity4" name="sim_toolkit_oppo" />
+    <item class="com.android.stk/com.android.stk.OppoStkSelection" name="sim_toolkit_oppo" />
+    <item class="com.android.stk/com.android.stk.PrimaryStkMain" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.SecondaryStkMain" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.SimListActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.SplashActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkAliasLauncherActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkCDMALauncherActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkCustomLauncherActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkInputActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivity0" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivity1" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivity2" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivity2Default" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivity2ForCU" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivity3" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivityCOMM" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivityDefault" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivityForCU" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivityI" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivityII" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivityOther1" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivityOther2" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivitySingle" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivitySingleCard" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivityTelcel1" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivityV" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivity_COMM" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivity_Chn" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherActivity_DualSim" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherDSActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkLauncherListActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkListActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkMain" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkMain1" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkMain2" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkMainActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkMainAlias" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkMainLauncher" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkMenuActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkMenuActivity2" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkRootLauncherActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkRootLauncherActivity1" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkSIMCardChooseLauncherActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkSettings" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.StkToolsActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.SubStkLauncherActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.UniStkMain" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.UsatLauncherActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.UtkExLauncherActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.UtkLauncherActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.mtk.StkLauncherActivityI" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.mtk.StkLauncherActivityII" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk.mtk.StkLauncherActivityV" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.android.stk_stklauncheractivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk/com.yulong.android_cp.utk_utklauncheractivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk2/com.android.stk.StkLauncherActivity_DualSim" name="sim_toolkit_samsung" />
+    <item class="com.android.stk2/com.android.stk2.Stk2LauncherActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk2/com.android.stk2.StkLauncherActivity" name="sim_toolkit_samsung" />
+    <item class="com.android.stk2/com.android.stk2.StkLauncherActivity2" name="sim_toolkit_samsung" />
+    <item class="com.android.stk2/com.android.stk2.StkLauncherActivity_Chn" name="sim_toolkit_samsung" />
     <item class="com.android.tidal.campaigninstaller/com.android.campaigninstaller.MainActivity" name="tidal" />
     <item class="com.android.vending/com.android.vending.AssetBrowserActivity" name="play_store" />
     <item class="com.android.vending/com.google.android.finsky.activities.PlayLauncherActivity" name="play_store" />
@@ -615,6 +953,8 @@
     <item class="com.anwhatsapp/com.anwhatsapp.0" name="whats_app" />
     <item class="com.anwhatsapp/com.anwhatsapp.69" name="whats_app" />
     <item class="com.anwhatsapp/com.anwhatsapp.Icon0" name="whats_app" />
+    <item class="com.anxcye.anx_reader/com.anxcye.anx_reader.MainActivity" name="anx_reader" />
+    <item class="com.anxcye.anx_reader/com.example.anx_reader.MainActivity" name="anx_reader" />
     <item class="com.anydesk.anydeskandroid/com.anydesk.anydeskandroid.MainActivity" name="any_desk" />
     <item class="com.anydesk.anydeskandroid/com.anydesk.anydeskandroid.gui.activity.HubActivity" name="any_desk" />
     <item class="com.anydesk.anydeskandroid/com.anydesk.anydeskandroid.gui.activity.MainActivity" name="any_desk" />
@@ -626,6 +966,7 @@
     <item class="com.apkmody.netflix/flix.com.vision.activities.SplashScreenActivity" name="netflix" />
     <item class="com.apollon.minecraftpe/com.mojang.minecraftpe.MainActivity" name="minecraft" />
     <item class="com.app.bluetoothremote/com.app.bluetoothremote.MainActivity" name="mi_remote" />
+    <item class="com.app.openlib/com.app.openlib.MainActivity" name="openlib" />
     <item class="com.app.radio2509/com.app.radio2509.activities.ActivitySplash" name="radio" />
     <item class="com.app.radioislam/com.app.radioislam.activities.SplashScreenActivity" name="radio" />
     <item class="com.app.tokobagus.betterb/com.olxgroup.panamera.app.buyers.splash.SplashActivity" name="olx" />
@@ -686,6 +1027,9 @@
     <item class="com.aspiro.tidal/com.aspiro.wamp.LoginFragmentActivity" name="tidal" />
     <item class="com.assistant.greekradio/com.assistant.greekradio.SplashActivity" name="radio" />
     <item class="com.astro.shop/com.astro.shop.view.activity.SplashActivity" name="astro" />
+    <item class="com.asus.camera/.CameraApp" name="fossify_camera" />
+    <item class="com.asus.camera/com.asus.camera.CameraApp" name="fossify_camera" />
+    <item class="com.asus.camera/com.asus.camera.MirrorApp" name="fossify_camera" />
     <item class="com.atharok.btremote.gplay/com.atharok.btremote.presentation.activities.MainActivity" name="mi_remote" />
     <item class="com.atomczak.notepat/com.atomczak.notepat.MainActivity" name="samsung_notes" />
     <item class="com.atrilliongames.chessnew/com.atrilliongames.chessnew.GameActivity" name="chess" />
@@ -767,6 +1111,7 @@
     <item class="com.bilibili.app.in/tv.danmaku.bili.ui.splash.SplashActivity" name="bili_bili" />
     <item class="com.bilibili.bilibililive/com.bilibili.bilibililive.splash.SplashActivity" name="bili_bili" />
     <item class="com.bilibili.comic/com.bilibili.comic.splash.view.activity.SplashActivity" name="bili_bili" />
+    <item class="com.bilingify.readest/com.bilingify.readest.MainActivity" name="readest" />
     <item class="com.billiards.city.pool.nation.club/org.cocos2dx.cpp.AppActivity" name="icon_8_ball_pool" />
     <item class="com.billiards.shooting.ball.pool/org.cocos2dx.cpp.AppActivity" name="icon_8_ball_pool" />
     <item class="com.binance.cloud.tokocrypto/binance.app.main.module.StartActivity" name="tokocrypto" />
@@ -782,6 +1127,7 @@
     <item class="com.bintianqi.owndroid/com.bintianqi.owndroid.MainActivity" name="net_guard" />
     <item class="com.birds.chess/com.dynamo.android.DefoldActivity" name="chess" />
     <item class="com.bitchord.offlineplayer/com.ryanheise.audioservice.AudioServiceActivity" name="bit_chord" />
+    <item class="com.bitget.exchange/com.upex.exchange.splash.SplashActivity" name="bitget" />
     <item class="com.bittorrent.client.pro/com.bittorrent.app.Main" name="bit_torrent" />
     <item class="com.bittorrent.client.pro/com.bittorrent.app.SplashActivity" name="bit_torrent" />
     <item class="com.bittorrent.client.pro/com.bittorrent.app.main.MainActivity" name="bit_torrent" />
@@ -833,6 +1179,11 @@
     <item class="com.btpn.dc/com.jenius2.MainActivity" name="jenius" />
     <item class="com.btpn.dc/pegasus.mobile.android.bundle.mobilebank.SplashActivity" name="jenius" />
     <item class="com.bukalapak.android/com.bukalapak.android.HomeActivity_" name="bukalapak" />
+    <item class="com.bumble.app/com.bumble.app.ui.launcher.BumbleLauncherActivity" name="bumble" />
+    <item class="com.bumblebff.app/com.bumble.app.ui.launcher.BumbleLauncherActivity" name="bumble" />
+    <item class="com.bybit.app/com.bybit.pro.MainActivity" name="bybit" />
+    <item class="com.bybit.app/com.bytick.app.MainActivity" name="bybit" />
+    <item class="com.bybit.eu/com.bybit.pro.MainActivity" name="bybit" />
     <item class="com.c3r5b8.telegram_monet/com.c3r5b8.telegram_monet.AquaIcon" name="telegram" />
     <item class="com.c3r5b8.telegram_monet/com.c3r5b8.telegram_monet.CloudIcon" name="telegram" />
     <item class="com.c3r5b8.telegram_monet/com.c3r5b8.telegram_monet.DarkIcon" name="telegram" />
@@ -923,11 +1274,14 @@
     <item class="com.coloros.backuprestore/com.coloros.phoneclone.PhoneCloneMainActivity" name="oppo_clone_phone" />
     <item class="com.coloros.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity" name="oppo_clone_phone" />
     <item class="com.coloros.browser/com.android.browser.BrowserActivity" name="oppo_browser" />
+    <item class="com.coloros.calculator/com.android.calculator2.Calculator" name="samsung_calculator" />
     <item class="com.coloros.calendar/com.android.calendar.AllInOneActivity" name="oppo_calendar" />
     <item class="com.coloros.filemanager/com.coloros.filemanager.Main" name="realme_file_manager" />
     <item class="com.coloros.filemanager/com.coloros.filemanager.MainActivity" name="oppo_file_manager" />
+    <item class="com.coloros.filemanager/com.coloros.filemanager.ad.SplashActivity" name="realme_file_manager" />
     <item class="com.coloros.filemanager/com.coloros.filemanager.filerefactor.ui.main.MainActivity" name="oppo_file_manager" />
     <item class="com.coloros.filemanager/com.oplus.filemanager.main.ui.MainActivity" name="realme_file_manager" />
+    <item class="com.coloros.filemanager/com.oplus.filemanager.main.ui.SplashActivity" name="realme_file_manager" />
     <item class="com.coloros.gallery3d/com.coloros.gallery3d.app.MainActivity" name="oppo_gallery" />
     <item class="com.coloros.gallery3d/com.oppo.gallery3d.app.Gallery" name="realme_gallery" />
     <item class="com.coloros.gamespace/com.coloros.gamespace.activity.MainActivity" name="realme_game_space" />
@@ -974,6 +1328,7 @@
     <item class="com.dawikk.ChessMaster/com.dawikk.ChessMaster.MainActivity" name="chess" />
     <item class="com.dawikk.chesstactics/com.dawikk.chesstactics.MainActivity" name="chess" />
     <item class="com.dd3boh.outertune/com.dd3boh.outertune.MainActivity" name="outer_tune" />
+    <item class="com.debank.rabbymobile/com.debank.rabbymobile.MainActivity" name="rabby" />
     <item class="com.debank.rabbymobile/com.debank.rabbymobile.MainActivity" name="rabby_wallet" />
     <item class="com.debank.rabbymobile/com.google.android.archive.ReactivateActivity" name="rabby_wallet" />
     <item class="com.deckerth.thomas.foobarremotecontroller2/com.deckerth.thomas.foobarremotecontroller2.TitleDetailHostActivity" name="mi_remote" />
@@ -987,6 +1342,7 @@
     <item class="com.deishelon.lab.huaweithememanager/com.deishelon.lab.huaweithememanager.ui.activities.ThemesActivity" name="vivo_themes" />
     <item class="com.delta/com.delta.3" name="whats_app" />
     <item class="com.delta/com.delta.Icon2" name="whats_app" />
+    <item class="com.deniscerri.ytdl/com.deniscerri.ytdl.Default" name="ytdlnis" />
     <item class="com.dfinstagram.android/com.instagram.android.activity.MainTabActivity" name="instagram" />
     <item class="com.dialekts.chess/com.unity3d.player.UnityPlayerActivity" name="chess" />
     <item class="com.dialog.dialoggo/com.dialog.dialoggo.MainActivity" name="viu" />
@@ -1198,7 +1554,23 @@
     <item class="com.dvloper.granny/com.unity3d.player.UnityPlayerActivity" name="granny" />
     <item class="com.dywkgbwaapp.world/com.whatsapp.Main" name="whats_app" />
     <item class="com.dywkwaplusapp.world/com.whatsapp.Main" name="whats_app" />
+    <item class="com.ea.BejeweledBlitz_na/com.popcap.BejeweledBlitz.BejeweledBlitzGameActivity" name="bejeweled_blitz" />
+    <item class="com.ea.game.nfs14_row/com.ea.game.nfs14_row.NFSActivity" name="need_for_speed_no_limits" />
+    <item class="com.ea.game.pvz2_row/com.popcap.PvZ2.PvZ2GameActivity" name="plants_vs_zombies_2" />
+    <item class="com.ea.game.pvzfree_row/com.ea.game.pvzfree_row.COPPAActivity" name="plants_vs_zombies" />
+    <item class="com.ea.game.pvzfree_row/com.ea.game.pvzfree_row.PvZActivity" name="plants_vs_zombies" />
+    <item class="com.ea.game.simcitymobile_row/com.ea.common.LaunchActivity" name="sim_city_build_it" />
+    <item class="com.ea.games.nfs13_row/com.ea.ironmonkey.GameActivity" name="need_for_speed_most_wanted" />
+    <item class="com.ea.games.nfs13_row/com.ea.ironmonkey.PermissionsActivity" name="need_for_speed_most_wanted" />
+    <item class="com.ea.games.simsfreeplay_row/com.ea.games.simsfreeplay.GameActivity" name="the_sims_free_play" />
+    <item class="com.ea.gp.bej3/com.ea.game.bejeweled3.Bejeweled3Activity" name="bejeweled_classic" />
+    <item class="com.ea.gp.bej3/com.ea.gp.bej3.Main" name="bejeweled_classic" />
+    <item class="com.ea.gp.bejeweledskies/com.ea.nimble.plugin.NimbleActivity" name="bejeweled_stars" />
+    <item class="com.ea.gp.candcwarzones/com.ea.gp.candcwarzones.ScorpionActivity" name="command_and_conquer_rivals" />
     <item class="com.ea.gp.fifamobile/com.ea.gp.fifamobile.FifaMainActivity" name="eafc_mobile" />
+    <item class="com.ea.gp.fifaultimate/com.ea.fifaultimate.FUTMobileActivity" name="ea_fc_companion" />
+    <item class="com.ea.gp.fifaultimate/com.ea.gp.fifaultimate.FUTMobileActivity" name="ea_fc_companion" />
+    <item class="com.ea.gp.fifaultimate/com.ea.gp.fifaultimate.MainActivity" name="ea_fc_companion" />
     <item class="com.earthflare.anddroid.radioparadisewidget/com.cratorsoft.act.ActRPHD_" name="radio" />
     <item class="com.easybrain.chess/com.easybrain.template.SplashActivity" name="chess" />
     <item class="com.ebay.mobile/com.ebay.mobile.activities.MainActivity" name="e_bay" />
@@ -1225,6 +1597,10 @@
     <item class="com.example.chess/com.example.chess.MainActivity" name="chess" />
     <item class="com.example.deeplviewer/com.example.deeplviewer.MainActivity" name="deep_l" />
     <item class="com.example.deeplviewer/com.example.deeplviewer.activity.MainActivity" name="deep_l" />
+    <item class="com.exness.android.global/com.exness.features.entry.impl.presentation.EntryActivity" name="exness" />
+    <item class="com.exness.android.go/com.exness.features.entry.impl.presentation.EntryActivity" name="exness" />
+    <item class="com.exness.android.pa/com.exness.android.pa.presentation.entry.EntryActivity" name="exness" />
+    <item class="com.exness.android.pa/com.exness.features.entry.impl.presentation.EntryActivity" name="exness" />
     <item class="com.ezremote.allremotetv/com.ezremote.allremotetv.activities.SplashActivity" name="mi_remote" />
     <item class="com.ezviz/com.ezviz.main.LoadingActivity" name="ezviz" />
     <item class="com.facebook.aura/com.facebook.aura.main.AuraMainActivity" name="muse" />
@@ -1260,6 +1636,7 @@
     <item class="com.faceit.mobile/com.faceit.mobile.MainActivity" name="faceit" />
     <item class="com.favoritati.playercaxias/com.goodbarber.v2.core.common.activities.SplashscreenActivity" name="radio" />
     <item class="com.fdroid.web/com.androidmkab.webview.MainActivity" name="f_droid" />
+    <item class="com.fender.tuner/com.fender.tuner.ui.MainActivity" name="fender_tune" />
     <item class="com.fimetech.chessfimee/com.fimetech.chessfimee.LaunchActivity" name="chess" />
     <item class="com.fimetech.chessfimee/com.fimetech.chessfimee.MainActivity" name="chess" />
     <item class="com.finaccel.android/com.finaccel.android.activity.GPlayCheckActivity" name="kredivo" />
@@ -1291,6 +1668,8 @@
     <item class="com.fmwhatsapp/com.fmwhatsapp.Icon0" name="whats_app" />
     <item class="com.fmwhatsapp/com.fmwhatsapp.Icon2" name="whats_app" />
     <item class="com.foobnix.pdf.reader/com.foobnix.ui2.MainTabs2" name="librera" />
+    <item class="com.foobnix.pro.pdf.reader/com.foobnix.pdf.info.MainBrowserActivity" name="librera" />
+    <item class="com.foobnix.pro.pdf.reader/com.foobnix.ui2.MainTabs2" name="librera" />
     <item class="com.football.soccer.league/com.androidgamegou.androidutils.AndroidUtils" name="football_league" />
     <item class="com.forthblue.pool/com.forthblue.pool.Main" name="icon_8_ball_pool" />
     <item class="com.fougerouse.cyrille.orangeboxremote/com.fougerouse.cyrille.orangeboxremote.MainActivity" name="mi_remote" />
@@ -1424,6 +1803,11 @@
     <item class="com.gold.android.youtube/com.google.android.youtube.app.honeycomb.Shell" name="you_tube" />
     <item class="com.gold.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity" name="you_tube" />
     <item class="com.goodbarber.radiourbana/com.goodbarber.v2.core.common.activities.SplashscreenActivity" name="radio" />
+    <item class="com.google.android.GoogleCamera/com.android.camera.CameraActivity" name="fossify_camera" />
+    <item class="com.google.android.GoogleCamera/com.android.camera.CameraAcvtivity" name="fossify_camera" />
+    <item class="com.google.android.GoogleCamera/com.android.camera.CameraLauncher" name="fossify_camera" />
+    <item class="com.google.android.GoogleCamera/com.android.camera.SecureCameraActivity" name="fossify_camera" />
+    <item class="com.google.android.GoogleCamera/com.android.camera.VideoCamera" name="fossify_camera" />
     <item class="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" name="google_authenticator" />
     <item class="com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity" name="google_authenticator" />
     <item class="com.google.android.apps.authenticator2/com.google.android.archive.ReactivateActivity" name="google_authenticator" />
@@ -1479,6 +1863,8 @@
     <item class="com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity" name="google_messages" />
     <item class="com.google.android.apps.messaging/com.google.android.archive.ReactivateActivity" name="google_messages" />
     <item class="com.google.android.apps.messaging/com.kyant.vanilla.MainActivity" name="google_messages" />
+    <item class="com.google.android.apps.nbu.files/.home.HomeActivity" name="samsung_my_files" />
+    <item class="com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity" name="samsung_my_files" />
     <item class="com.google.android.apps.photos.revanced/com.google.android.apps.photos.home.HomeActivity" name="google_photos" />
     <item class="com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity" name="google_photos" />
     <item class="com.google.android.apps.photos/com.google.android.archive.ReactivateActivity" name="google_photos" />
@@ -1515,7 +1901,10 @@
     <item class="com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity" name="you_tube_music" />
     <item class="com.google.android.apps.youtube.music/com.google.android.archive.ReactivateActivity" name="you_tube_music" />
     <item class="com.google.android.calculator/com.android.calculator2.Calculator" name="google_calculator" />
+    <item class="com.google.android.calculator/com.androlua.Welcome" name="google_calculator" />
     <item class="com.google.android.calendar/com.android.calendar.AllInOneActivity" name="google_calendar" />
+    <item class="com.google.android.calendar/com.android.calendar.HtcCalendarProvider" name="google_calendar" />
+    <item class="com.google.android.calendar/com.android.calendar.LaunchActivity" name="google_calendar" />
     <item class="com.google.android.calendar/com.google.android.archive.ReactivateActivity" name="google_calendar" />
     <item class="com.google.android.chess/com.google.android.chess.Chess" name="chess" />
     <item class="com.google.android.contacts/com.android.contacts.activities.PeopleActivity" name="google_contacts" />
@@ -1538,8 +1927,11 @@
     <item class="com.google.android.dialer/com.google.android.dialer.calllog.GoogleCallDetailActiviy" name="google_phone" />
     <item class="com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity" name="google_phone" />
     <item class="com.google.android.dialer/com.google.android.libraries.social.licenses.LicenseMenuActivity" name="google_phone" />
+    <item class="com.google.android.dialer/com.google.android.wearable.googledialer.homescreen.impl.ui.HomeScreenActivity" name="google_phone" />
     <item class="com.google.android.documentsui/com.android.documentsui.LauncherActivity" name="google_files" />
     <item class="com.google.android.documentsui/com.android.documentsui.files.FilesActivity" name="google_files" />
+    <item class="com.google.android.glasses.companion/com.google.android.glasses.companion.home.ui.HomeActivity" name="glasses_xr" />
+    <item class="com.google.android.glasses.companion/com.google.android.glasses.companion.startup.SplashActivity" name="glasses_xr" />
     <item class="com.google.android.gm.lite/com.google.android.gm.ConversationListActivityGmail" name="gmail" />
     <item class="com.google.android.gm/com.google.android.gm.AutoSendActivity" name="gmail" />
     <item class="com.google.android.gm/com.google.android.gm.ComposeActivityGmail" name="gmail" />
@@ -1671,12 +2063,14 @@
     <item class="com.hobbyistsoftware.android.vlcremote_us/com.hobbyistsoftware.android.vlcremote_us.Activities.ActivityMain" name="mi_remote" />
     <item class="com.hoodles.alltrails/com.alltrails.alltrails.StartActivity" name="all_trails" />
     <item class="com.hoyoverse.cloudgames.GenshinImpact/com.mihoyo.cloudgame.ui.SplashActivity" name="genshin_impact" />
+    <item class="com.htc.camera/com.htc.camera.CameraEntry" name="fossify_camera" />
     <item class="com.huaqin.FM/com.huaqin.FM.FM" name="radio" />
     <item class="com.huawei.android.FMRadio/com.huawei.FMRadio.page.PageActivity" name="radio" />
     <item class="com.huawei.android.FMRadio/com.huawei.android.FMRadio.FMRadioMainActivity" name="radio" />
     <item class="com.huawei.android.FMRadio/com.huawei.android.FMRadio.FmMainActivity" name="radio" />
     <item class="com.huawei.android.FMRadio/com.huawei.android.FMRadio.FmRadioActivity" name="radio" />
     <item class="com.huawei.android.FMRadio/com.huawei.fmradio.page.PageActivity" name="radio" />
+    <item class="com.huawei.camera/com.huawei.camera" name="fossify_camera" />
     <item class="com.huawei.music.local/com.huawei.music.local.main.MainActivity" name="apple_music" />
     <item class="com.hv.replaio/com.hv.replaio.activities.DashBoardActivity" name="radio" />
     <item class="com.hv.replaio/com.hv.replaio.activities.StartActivity" name="radio" />
@@ -1850,6 +2244,8 @@
     <item class="com.keylesspalace.tusky/com.keylesspalace.tusky.MainActivity" name="tusky" />
     <item class="com.keylesspalace.tusky/com.keylesspalace.tusky.SplashActivity" name="tusky" />
     <item class="com.kfc.mobile/com.kfc.mobile.MainActivity" name="kfcku" />
+    <item class="com.kidsworld.learn.music.play/com.kidsworld.learn.music.play.MainActivity" name="kids_learn" />
+    <item class="com.kigle.cocobi.dentist/com.unity3d.player.UnityPlayerActivity" name="dentist" />
     <item class="com.kiloo.subwaysurf/cn.releasedata.ReleaseDataActivity.SplashActivityKing" name="subway_surfers" />
     <item class="com.kiloo.subwaysurf/com.google.android.archive.ReactivateActivity" name="subway_surfers" />
     <item class="com.kiloo.subwaysurf/com.kiloo.subwaysurf.RRAndroidPluginActivity" name="subway_surfers" />
@@ -1874,8 +2270,11 @@
     <item class="com.kitkagames.fallbuddies/com.scopely.unity.ScopelyUnityActivity" name="stumble_guys" />
     <item class="com.kitkagames.fallbuddies/com.unity3d.player.UnityPlayerActivity" name="stumble_guys" />
     <item class="com.kmwhatsapp/com.kmwhatsapp.0" name="whats_app" />
+    <item class="com.kokotots.humanbody/com.unity3d.player.UnityPlayerActivity" name="human_body" />
+    <item class="com.kokotots.solarkokotots/com.unity3d.player.UnityPlayerActivity" name="solar_system" />
     <item class="com.komorebi.minimal.calendar/com.komorebi.my.calendar.views.main.MainActivity" name="kalender_saya" />
     <item class="com.konashone.fm_am_tuner_radio_for_offline/com.konashone.fm_am_tuner_radio_for_offline.konashonezetzer.KonashOneMain" name="radio" />
+    <item class="com.koodoreader.expo/com.koodoreader.expo.MainActivity" name="koodo_reader" />
     <item class="com.kopikenangan/com.kopikenangan.MainActivity" name="kopi_kenangan" />
     <item class="com.kotar.sagittario/com.kotar.sagittario.module_home.HomeActivityNew" name="loklok" />
     <item class="com.kunzisoft.keepass.free/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity" name="kee_pass_dx" />
@@ -1904,6 +2303,7 @@
     <item class="com.lastwave.app/com.lastwave.app.MainActivity" name="last_wave" />
     <item class="com.lastwave.app/com.lastwave.app.MainActivityBlack" name="last_wave" />
     <item class="com.lastwave.app/com.lastwave.app.MainActivityWhite" name="last_wave" />
+    <item class="com.layzee.finance/com.layzee.finance.MainActivity" name="layzee_finance" />
     <item class="com.layzee.iconpack.mono/com.layzee.iconpack.mono.activities.MainActivity" name="layzee_icon_mono" />
     <item class="com.layzee.iconpack/com.layzee.iconpack.activities.MainActivity" name="layzee_icon" />
     <item class="com.lazada.android/com.google.android.archive.ReactivateActivity" name="lazada" />
@@ -1913,6 +2313,8 @@
     <item class="com.leapzip.animatedstickers.maker.android/com.leapzip.animatedstickers.maker.android.0" name="whats_app" />
     <item class="com.leapzip.animatedstickers.maker.android/com.leapzip.animatedstickers.maker.android.50" name="whats_app" />
     <item class="com.leapzip.animatedstickers.maker.android/com.leapzip.animatedstickers.maker.android.SplashActivity" name="whats_app" />
+    <item class="com.learnyland.space/com.unity3d.player.UnityPlayerActivity" name="whats_in_space" />
+    <item class="com.ledger.live/com.ledger.live.MainActivity" name="ledger_live" />
     <item class="com.ledremote.led_remote/com.ledremote.led_remote.MainActivity" name="mi_remote" />
     <item class="com.ledremote.led_remote/com.ledremote.led_remote_44.MainActivity" name="mi_remote" />
     <item class="com.lemon.lv/com.vega.launcher.precondition.PreInstallConfirmActivity" name="cap_cut" />
@@ -1931,6 +2333,15 @@
     <item class="com.levelinfinite.sgameGlobal.samsung/com.levelinfinite.sgameGlobal.SGameGlobalActivity" name="honor_of_kings" />
     <item class="com.levelinfinite.sgameGlobal/com.levelinfinite.sgameGlobal.SGameGlobalActivity" name="honor_of_kings" />
     <item class="com.levelinfinite.sgameGlobalTY/com.levelinfinite.sgameGlobalTY.SGameGlobalTYActivity" name="honor_of_kings" />
+    <item class="com.lge.camera/.CameraAppLauncher" name="fossify_camera" />
+    <item class="com.lge.camera/com.lge.camera.CamLoading" name="fossify_camera" />
+    <item class="com.lge.camera/com.lge.camera.Camcorder" name="fossify_camera" />
+    <item class="com.lge.camera/com.lge.camera.CamcorderLoading" name="fossify_camera" />
+    <item class="com.lge.camera/com.lge.camera.CameraApp" name="fossify_camera" />
+    <item class="com.lge.camera/com.lge.camera.CameraAppLauncher" name="fossify_camera" />
+    <item class="com.lge.camera/com.lge.camera.CameraLoading" name="fossify_camera" />
+    <item class="com.lge.camera/com.lge.camera.CameraMain" name="fossify_camera" />
+    <item class="com.lge.camera/com.lge.camera.SecureCameraApp" name="fossify_camera" />
     <item class="com.lge.music/com.lge.music.MusicBrowserActivity" name="apple_music" />
     <item class="com.lge.wsdeveloper.ux9.material/com.lge.wsdeveloper.ux9.material.ThemeTabDark" name="vivo_themes" />
     <item class="com.limelight.noir/com.limelight.PcView" name="moonlight" />
@@ -2010,6 +2421,7 @@
     <item class="com.maxmpz.audioplayer/com.maxmpz.audioplayer.zap_plain_adaptive" name="poweramp" />
     <item class="com.maxmpz.audioplayer/com.maxmpz.audioplayer.zap_round" name="poweramp" />
     <item class="com.maxmpz.poweramp.skins.glowblue/com.maxmpz.poweramp.skins.glowblue.InfoActivity" name="poweramp" />
+    <item class="com.maxrave.simpmusic/com.maxrave.simpmusic.AppIconLiquidGlass" name="simp_music" />
     <item class="com.maxrave.simpmusic/com.maxrave.simpmusic.MainActivity" name="simp_music" />
     <item class="com.maxrave.simpmusic/com.maxrave.simpmusic.ui.MainActivity" name="simp_music" />
     <item class="com.maxstream/com.maxstream.android.SplashScreenActivity" name="ma_xstream" />
@@ -2072,9 +2484,11 @@
     <item class="com.meizu.customizecenter/com.meizu.customizecenter.frame.activity.CustomizeCenterActivity" name="vivo_themes" />
     <item class="com.meizu.mstore/com.meizu.flyme.appcenter.activitys.AppMainActivity" name="realme_store" />
     <item class="com.mergegames.gossipharbor/com.mergegames.gossipharbor.SplashActivity" name="gossip_harbor" />
+    <item class="com.metrolist.music/com.metrolist.android.MainActivityOriginal" name="metro_list" />
     <item class="com.metrolist.music/com.metrolist.music.MainActivity" name="metro_list" />
     <item class="com.metrolist.music/com.metrolist.music.MainActivityAlias" name="metro_list" />
     <item class="com.metrolist.music/com.metrolist.music.MainActivityStatic" name="metro_list" />
+    <item class="com.mexcpro.client/com.mexc.client.mvp.ui.activity.InitActivity" name="mexc" />
     <item class="com.mi.android.globallauncher/com.miui.home.launcher.SplashActivity" name="poco_launcher" />
     <item class="com.mi.global.shop/com.mi.global.home.ui.LaunchActivity" name="mi_store" />
     <item class="com.mi.global.shop/com.mi.global.shop.activity.LaunchActivity" name="mi_store" />
@@ -2145,6 +2559,7 @@
     <item class="com.microsoft.xboxone.smartglass/com.microsoft.xbox.MainActivity" name="xbox" />
     <item class="com.microsoft.xboxone.smartglass/com.microsoft.xbox.xle.app.MainActivity" name="xbox" />
     <item class="com.microsoft.xboxone.smartglass/com.microsoft.xbox.xle.app.XLEActivity" name="xbox" />
+    <item class="com.mifxid.app/com.smbase.app.MainActivity" name="mifx" />
     <item class="com.mihoyo.hoyolab/com.mihoyo.hoyolab.splash.HoYoSplashActivity" name="ho_yo_lab" />
     <item class="com.mihoyo.hoyolab/com.mihoyo.hoyolab.splash.splash.HoYoSplashActivity" name="ho_yo_lab" />
     <item class="com.mind.quiz.brain.out/com.brainout.customnative.CustomUnityPlayerActivity" name="brain_out" />
@@ -2281,6 +2696,9 @@
     <item class="com.morphe.youtube.music/com.morphe.youtube.music.morphe_original_1" name="you_tube_music" />
     <item class="com.morphe.youtube/com.morphe.youtube.morphe_original_1" name="you_tube" />
     <item class="com.morphpatches.app/com.webtoapp.ui.shell.ShellActivity" name="morphe" />
+    <item class="com.motorola.camera2/com.motorola.camera.Camera" name="fossify_camera" />
+    <item class="com.motorola.camera3/com.motorola.camera.Camera" name="fossify_camera" />
+    <item class="com.motorola.camera3/com.motorola.camera.MirrorCameraActivity" name="fossify_camera" />
     <item class="com.motorola.fmplayer/com.motorola.fmplayer.ChangeThemeActivity" name="radio" />
     <item class="com.motorola.fmplayer/com.motorola.fmplayer.FMMainActivity" name="radio" />
     <item class="com.motorola.fmplayer/com.motorola.fmplayer.FMPlayer" name="radio" />
@@ -2388,12 +2806,16 @@
     <item class="com.niksoftware.snapseed/com.google.android.apps.snapseed.WelcomeScreenActivity" name="snapseed" />
     <item class="com.niksoftware.snapseed/com.niksoftware.snapseed.MainActivity" name="snapseed" />
     <item class="com.niksoftware.snapseed/com.releasedata.ReleaseDataActivity.SplashActivityKing" name="snapseed" />
+    <item class="com.ninegag.android.app/com.ninegag.android.app.ui.HomeActivity" name="icon_9gag" />
+    <item class="com.ninegag.android.app/com.ninegag.android.app.ui.SplashScreenActivity" name="icon_9gag" />
+    <item class="com.ninegag.android.app/com.ninegag.android.app.ui.home.HomeActivity" name="icon_9gag" />
     <item class="com.nnwhaha/com.nnwhaha.Main" name="whats_app" />
     <item class="com.nodemtech.radiojapan/net.programmierecke.radiodroid2.SplashActivity" name="radio" />
     <item class="com.nononsenseapps.feeder.play/com.nononsenseapps.feeder.ui.FeedActivity" name="feeder" />
     <item class="com.nononsenseapps.feeder.play/com.nononsenseapps.feeder.ui.MainActivity" name="feeder" />
     <item class="com.nononsenseapps.feeder/com.nononsenseapps.feeder.ui.FeedActivity" name="feeder" />
     <item class="com.nononsenseapps.feeder/com.nononsenseapps.feeder.ui.MainActivity" name="feeder" />
+    <item class="com.nothing.camera/com.nothing.camera.activity.CameraActivity" name="fossify_camera" />
     <item class="com.nova.radionova/com.nova.radionova.MainActivity" name="radio" />
     <item class="com.ntslive.ntsradio/com.ntslive.ntsradio.UrlModifierLauncherActivity" name="radio" />
     <item class="com.nutomic.syncthingandroid/com.nutomic.syncthingandroid.activities.FirstStartActivity" name="syncthing" />
@@ -2409,6 +2831,11 @@
     <item class="com.offchess/com.offchess.MainActivity" name="chess" />
     <item class="com.ohvui.chess/com.gemmediavn.player.PluginActivity" name="chess" />
     <item class="com.ohvui.chess/com.unity3d.player.UnityPlayerGameActivity" name="chess" />
+    <item class="com.okinc.okex.gp/com.okinc.core.ok_app.homepage.ui.welcome.WelcomeActivity" name="okx" />
+    <item class="com.okinc.okex.gp/com.okinc.okex.ui.WelcomeActivity" name="okx" />
+    <item class="com.okinc.okex.gp/com.okinc.okex.welcome.WelcomeActivity" name="okx" />
+    <item class="com.okx.tr/com.okinc.core.ok_app.homepage.ui.welcome.WelcomeActivity" name="okx" />
+    <item class="com.okx.wallet/com.okinc.core.ok_app.homepage.ui.welcome.WelcomeActivity" name="okx_wallet" />
     <item class="com.olx.olx/com.olx.olx.activity.Olx" name="olx" />
     <item class="com.olx.olx/com.olx.olx.ui.activities.SplashActivity" name="olx" />
     <item class="com.olx.olx/com.olxgroup.panamera.app.buyers.splash.SplashActivity" name="olx" />
@@ -2443,6 +2870,14 @@
     <item class="com.olxmena.horizontal/com.zoontek.rnbootsplash.RNBootSplashActivity" name="olx" />
     <item class="com.olxmena.horizontal/pl.olx.activities.OlxMainActivity" name="olx" />
     <item class="com.olxmena.horizontal/pl.olx.activities.TakeOverActivityMena" name="olx" />
+    <item class="com.oneplus.camera/.OPCameraActivity" name="fossify_camera" />
+    <item class="com.oneplus.camera/com.oneplus.camera.MainActivity" name="fossify_camera" />
+    <item class="com.oneplus.camera/com.oneplus.camera.OPCameraActivity" name="fossify_camera" />
+    <item class="com.oneplus.gallery/.OPGalleryActivity" name="mi_gallery" />
+    <item class="com.oneplus.gallery/com.coloros.gallery3d.app.MainActivity" name="mi_gallery" />
+    <item class="com.oneplus.gallery/com.oneplus.gallery.OPGalleryActivity" name="mi_gallery" />
+    <item class="com.oneplus.gallery/com.oneplus.gallery.app.MainActivity" name="mi_gallery" />
+    <item class="com.oneplus.gallery/com.oneplus.gallery.app.MainActivity#0" name="mi_gallery" />
     <item class="com.onlineradio.fmradioplayer/com.onlineradio.fmradioplayer.ui.activities.SplashActivity" name="radio" />
     <item class="com.onlineradio.radiofm/com.onlineradio.radiofm.ui.activities.SplashActivity" name="radio" />
     <item class="com.onlineradiofm.phonkmusic/com.onlineradiofm.phonkmusic.MySplashActivity" name="radio" />
@@ -2479,6 +2914,9 @@
     <item class="com.opera.mini.native/com.opera.mini.android.Browser" name="opera_mini" />
     <item class="com.opera.touch/com.opera.touch.MainActivity" name="opera" />
     <item class="com.oplus.camera/com.oplus.camera.Camera" name="realme_camera" />
+    <item class="com.oplus.camera/com.oplus.camera.Camera#0" name="oppo_camera" />
+    <item class="com.oplus.camera/com.oplus.camera.OPCameraActivity" name="oppo_camera" />
+    <item class="com.oplus.dialer/com.android.contacts.DialtactsActivityAlias" name="google_phone" />
     <item class="com.oplus.gamespace/com.oplus.gamespace.activity.MainActivity" name="realme_game_space" />
     <item class="com.oplus.phonemanager/com.oplus.phonemanager.FakeActivity" name="phone_manager" />
     <item class="com.oplus.themestore/com.nearme.themespace.activities.ThemeActivity" name="oppo_theme_store" />
@@ -2510,6 +2948,14 @@
     <item class="com.oppo.store/com.oppo.store.SplashActivity" name="oppo_store" />
     <item class="com.opti.opticraftveinte/com.mojang.minecraftpe.MainActivity" name="minecraft" />
     <item class="com.orderkuota.app/com.w38s.StartupActivity" name="order_kuota" />
+    <item class="com.orion.store/com.orion.store.IconGold" name="orion_store" />
+    <item class="com.orion.store/com.orion.store.IconMidnight" name="orion_store" />
+    <item class="com.orion.store/com.orion.store.IconMint" name="orion_store" />
+    <item class="com.orion.store/com.orion.store.IconNeon" name="orion_store" />
+    <item class="com.orion.store/com.orion.store.IconOcean" name="orion_store" />
+    <item class="com.orion.store/com.orion.store.IconSunset" name="orion_store" />
+    <item class="com.orion.store/com.orion.store.MainActivity" name="orion_store" />
+    <item class="com.orion.store/com.orion.store.OrionActivity" name="orion_store" />
     <item class="com.osfunapps.SkyRemoteUK/com.osfunapps.SkyRemoteUK.startup.RootActivity" name="mi_remote" />
     <item class="com.osfunapps.remoteformibox/com.osfunapps.remoteformibox.startup.RootActivity" name="mi_remote" />
     <item class="com.osfunapps.remotefortcl/com.osfunapps.remotefortcl.startup.RootActivity" name="mi_remote" />
@@ -2543,6 +2989,7 @@
     <item class="com.paypal.android.p2pmobile/com.paypal.oslo.app.MainActivity" name="pay_pal" />
     <item class="com.pazugames.avatarworld/com.unity3d.player.UnityPlayerActivity" name="avatar_world" />
     <item class="com.peakpocketstudios.lofiradio/com.peakpocketstudios.lofi.MainActivity" name="radio" />
+    <item class="com.pearlabyss.pearlapp/com.pearlabyss.pearlapp.MainActivity" name="black_desert_plus" />
     <item class="com.pebblebee.pebblebeeplus/com.pebblebee.pebblebeeplus.main.MainActivity" name="find_my_device" />
     <item class="com.phone.remote.controller.remote.screen.mirroring/com.phone.remote.controller.remote.screen.mirroring.activities.SplashScreen" name="mi_remote" />
     <item class="com.phonegap.dominos/com.phonegap.dominos.MainActivity" name="dominos_pizza" />
@@ -2567,6 +3014,7 @@
     <item class="com.pixelperfectdude.htdrive/com.unity3d.player.UnityPlayerActivity" name="drive" />
     <item class="com.playdead.limbo.egs.full/com.playdead.limbo.LimboActivity" name="limbo" />
     <item class="com.playdead.limbo.full/com.playdead.limbo.LimboActivity" name="limbo" />
+    <item class="com.playdemic.golf.android/com.playdemic.golf.android.Golf" name="golf_clash" />
     <item class="com.playdigious.deadcells.epic/com.playdigious.deadcells.mobile.DeadCells" name="dead_cells" />
     <item class="com.playdigious.deadcells.mobile/com.an1.unpackdata.MainActivity" name="dead_cells" />
     <item class="com.playdigious.deadcells.mobile/com.fiveplay.mod.RMS.Recovery" name="dead_cells" />
@@ -2710,6 +3158,14 @@
     <item class="com.retroarch/com.retroarch.browser.mainmenu.MainMenuActivity" name="retro_arch" />
     <item class="com.ril.shein/com.ril.shein.MainActivity" name="shein" />
     <item class="com.ril.shein/com.ril.shein.launch.activity.SplashScreenActivity" name="shein" />
+    <item class="com.riotgames.league.teamfighttactics.pbe/com.epicgames.unreal.SplashActivity" name="teamfight_tactics_pbe" />
+    <item class="com.riotgames.league.teamfighttactics/com.epicgames.unreal.SplashActivity" name="teamfight_tactics" />
+    <item class="com.riotgames.league.teamfighttactics/com.riotgames.leagueoflegends.RiotNativeActivity" name="teamfight_tactics" />
+    <item class="com.riotgames.league.wildrift/com.tencent.lolm.lgame" name="wild_rift" />
+    <item class="com.riotgames.legendsofruneterra/com.riotgames.legendsofruneterra.LoRActivity" name="legends_of_runeterra" />
+    <item class="com.riotgames.legendsofruneterra/com.riotgames.mobilesdk.RiotSDKActivity" name="legends_of_runeterra" />
+    <item class="com.riotgames.mobile.leagueconnect/com.riotgames.mobile.leagueconnect.ui.MainActivity" name="riot_mobile" />
+    <item class="com.riotgames.mobile.leagueconnect/com.riotgames.mobile.leagueconnect.ui.SplashActivity" name="riot_mobile" />
     <item class="com.risa.umbra/com.risa.umbra.module_home.HomeActivityNew" name="loklok" />
     <item class="com.roblox.client.samsunggalaxy/com.roblox.client.startup.ActivitySplash" name="roblox" />
     <item class="com.roblox.client.samsunggalaxy/com.roblox.client.startup.LauncherAliasClassic" name="roblox" />
@@ -2826,7 +3282,11 @@
     <item class="com.sec.android.app.camera/.Camera" name="samsung_camera" />
     <item class="com.sec.android.app.camera/com.sec.android.app.camera.Camera" name="samsung_camera" />
     <item class="com.sec.android.app.camera/com.sec.android.app.camera.DocumentScanner" name="samsung_camera" />
+    <item class="com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.AlarmActivity" name="samsung_clock" />
     <item class="com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage" name="samsung_clock" />
+    <item class="com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.TabletClockPackage" name="samsung_clock" />
+    <item class="com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.TabletClockPackageWC" name="samsung_clock" />
+    <item class="com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.alarm.Alarm" name="samsung_clock" />
     <item class="com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.common.activity.ClockPackage" name="samsung_clock" />
     <item class="com.sec.android.app.fm/com.sec.android.app.fm.MainActivity" name="radio" />
     <item class="com.sec.android.app.kidshome/com.sec.android.app.kidshome.KidsHomeStartActivity" name="samsung_kids" />
@@ -2843,8 +3303,11 @@
     <item class="com.sec.android.app.myfiles/.common.MainActivity" name="samsung_my_files" />
     <item class="com.sec.android.app.myfiles/.external.ui.MainActivity" name="samsung_my_files" />
     <item class="com.sec.android.app.myfiles/com.sec.android.app.myfiles.MainActivity" name="samsung_my_files" />
+    <item class="com.sec.android.app.myfiles/com.sec.android.app.myfiles.Myfiles" name="samsung_my_files" />
     <item class="com.sec.android.app.myfiles/com.sec.android.app.myfiles.common.MainActivity" name="samsung_my_files" />
+    <item class="com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.ui.LaunchActivity" name="samsung_my_files" />
     <item class="com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.ui.MainActivity" name="samsung_my_files" />
+    <item class="com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.ForMyFilesAppIconInHomeScreenActivity" name="samsung_my_files" />
     <item class="com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.MainActivity" name="samsung_my_files" />
     <item class="com.sec.android.app.popupcalculator/.Calculator" name="samsung_calculator" />
     <item class="com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.Calculator" name="samsung_calculator" />
@@ -2865,7 +3328,9 @@
     <item class="com.sec.android.easyMover/com.sec.android.easyMover.ui.launch.LauncherActivity" name="smart_switch" />
     <item class="com.sec.android.gallery3d/.app.GalleryOpaqueActivity" name="samsung_gallery" />
     <item class="com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity" name="samsung_gallery" />
+    <item class="com.sec.android.gallery3d/com.sec.android.gallery3d.app.Gallery" name="samsung_gallery" />
     <item class="com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryActivity" name="samsung_gallery" />
+    <item class="com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryOpaqueActivity" name="samsung_gallery" />
     <item class="com.sec.penup/com.sec.penup.ui.SplashActivity" name="penup" />
     <item class="com.sgpcradio/com.sgpcradio.MainActivity" name="radio" />
     <item class="com.shaiban.audioplayer.mplayer/com.shaiban.audioplayer.mplayer.app.navigation.NavigatingActivity" name="apple_music" />
@@ -3048,6 +3513,8 @@
     <item class="com.solo.link.music.player.pro/com.jober.music.player.ui.activity.SplashActivity" name="apple_music" />
     <item class="com.somessenger.site/com.whatsapp.Main" name="whats_app" />
     <item class="com.sonyericsson.album/com.sonyericsson.album.MainActivity" name="fossify_gallery" />
+    <item class="com.sonyericsson.android.camera/.CameraActivity" name="fossify_camera" />
+    <item class="com.sonyericsson.android.camera/com.sonyericsson.android.camera.CameraActivity" name="fossify_camera" />
     <item class="com.sonymobile.fmradio/com.sonymobile.fmradio.ui.FmRadioActivity" name="radio" />
     <item class="com.soomapps.universalremotecontrol/com.soomapps.universalremotecontrol.Splash" name="mi_remote" />
     <item class="com.soundcloud.android.morphe/com.soundcloud.android.launcher.LauncherActivity" name="sound_cloud" />
@@ -3105,6 +3572,7 @@
     <item class="com.starmakerinteractive.starmaker/com.ushowmedia.starmaker.activity.SplashActivity" name="star_maker" />
     <item class="com.starmakerinteractive.starmaker/com.ushowmedia.starmaker.splash.SplashActivity" name="star_maker" />
     <item class="com.starmakerinteractive.thevoice/com.ushowmedia.starmaker.splash.SplashActivity" name="star_maker" />
+    <item class="com.starry.myne/com.starry.myne.MainActivity" name="myne" />
     <item class="com.stayfprod.awesomeradio.free/com.stayfprod.awesomeradio.ui.MainActivity" name="radio" />
     <item class="com.stevenclift.scradio.paid/com.stevenclift.scradio.paid.activity.SplashActivity" name="radio" />
     <item class="com.storymatrix.drama/com.game.killer.gamesActivity" name="drama_box" />
@@ -3123,6 +3591,9 @@
     <item class="com.strava/com.strava.SplashActivityRunningIcon" name="strava" />
     <item class="com.strava/com.strava.SplashActivityTealIcon" name="strava" />
     <item class="com.streetwriters.notesnook/com.streetwriters.notesnook.MainActivity" name="notesnook" />
+    <item class="com.stremio.one/com.stremio.MainActivity" name="stremio" />
+    <item class="com.stremio.one/com.stremio.android.MainActivity" name="stremio" />
+    <item class="com.stremio.one/com.stremio.tv.MainActivity" name="stremio" />
     <item class="com.substack.app/com.substack.app.ui.AppActivity" name="substack" />
     <item class="com.suno.android/com.suno.android.MainActivity" name="suno" />
     <item class="com.super.launcher.android/com.supergroup.launcher.features.activity.SplashActivity" name="phone_manager" />
@@ -3230,6 +3701,13 @@
     <item class="com.tiktok.lite.go/com.zhiliaoapp.musically.go.mini.MainActivity" name="tik_tok_lite" />
     <item class="com.timeandupdate.linuxcommands/com.timeandupdate.linuxcommands.MainActivity" name="termux" />
     <item class="com.timleg.chesstactics/com.timleg.chesstactics.Main" name="chess" />
+    <item class="com.tinder/com.tinder.activities.ActivityLogin" name="tinder" />
+    <item class="com.tinder/com.tinder.activities.ActivitySplash" name="tinder" />
+    <item class="com.tinder/com.tinder.activities.ActivitySplashLoading" name="tinder" />
+    <item class="com.tinder/com.tinder.activities.ActivitySplashLoading_" name="tinder" />
+    <item class="com.tinder/com.tinder.activities.ActivitySplash_" name="tinder" />
+    <item class="com.tinder/com.tinder.activities.LoginActivity" name="tinder" />
+    <item class="com.tinder/com.tinder.launch.internal.activities.LoginActivity" name="tinder" />
     <item class="com.tmwhatsapp/com.tmwhatsapp.0" name="whats_app" />
     <item class="com.tmwhatsapp/com.tmwhatsapp.Icon0" name="whats_app" />
     <item class="com.tmwhatsapp/com.tmwhatsapp.Icon14" name="whats_app" />
@@ -3241,8 +3719,12 @@
     <item class="com.tokopedia.tkpd/com.tokopedia.tkpd.CunsumerSplashScreen" name="tokopedia" />
     <item class="com.tokopedia.tkpd/com.tokopedia.tkpd.SplashScreen" name="tokopedia" />
     <item class="com.tomorrowland.oneworldradio/com.tomorrowland.oneworldradio.RadioActivity" name="radio" />
+    <item class="com.ton_keeper/com.ton_keeper.MainActivity" name="tonkeeper" />
+    <item class="com.ton_keeper/com.ton_keeper.RootActivity" name="tonkeeper" />
+    <item class="com.ton_keeper/com.tonapps.tonkeeper.DefaultLauncherIcon" name="tonkeeper" />
     <item class="com.tools.remotetv2.airemote/com.tools.remotetv2.airemote.ui.splash.SplashActivity" name="mi_remote" />
     <item class="com.torg.torg/pl.tablica2.app.startup.activity.StartupActivity" name="olx" />
+    <item class="com.tradingview.tradingviewapp/com.tradingview.tradingviewapp.root.view.RootActivity" name="tradingview" />
     <item class="com.transjakmobile/com.transjakmobile.MainActivity" name="transjakarta" />
     <item class="com.transjakmobile/com.transjakmobile.MainActivityDefault" name="transjakarta" />
     <item class="com.transsion.XOSLauncher.upgrade/com.android.launcher3.DynamicVirtualEntryActivity" name="xos_launcher" />
@@ -3373,11 +3855,16 @@
     <item class="com.utorrent.client/com.bittorrent.client.Main" name="u_torrent" />
     <item class="com.utorrent.client/com.google.android.archive.ReactivateActivity" name="u_torrent" />
     <item class="com.utorrent.client/com.utorrent.client.Main" name="u_torrent" />
+    <item class="com.valar.pintu/com.apps.MainActivity" name="pintu" />
+    <item class="com.valar.pintu/com.zoontek.rnbootsplash.RNBootSplashActivity" name="pintu" />
     <item class="com.valvesoftware.android.steam.community/android.support.main.a" name="steam" />
     <item class="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.MainActivity" name="steam" />
     <item class="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.CommunityActivity" name="steam" />
     <item class="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.MainActivity" name="steam" />
     <item class="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.SteamGuardActivity" name="steam" />
+    <item class="com.valvesoftware.android.steam.friendsui/com.valvesoftware.android.steam.friendsui.MainActivity" name="steam_chat" />
+    <item class="com.valvesoftware.steamlink/com.valvesoftware.steamlink.SteamShellActivity" name="steam_link" />
+    <item class="com.valvesoftware.underlords/com.valvesoftware.underlords.applauncher" name="dota_underlords" />
     <item class="com.vanced.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity" name="you_tube_music" />
     <item class="com.vanced.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity" name="you_tube" />
     <item class="com.vanced.android.youtube/com.vanced.android.youtube.pmp" name="you_tube" />
@@ -3405,6 +3892,7 @@
     <item class="com.vincentb.MobControl/com.google.firebase.MessagingUnityPlayerActivity" name="mob_control" />
     <item class="com.vincentb.MobControl/com.unity3d.player.UnityPlayerActivity" name="mob_control" />
     <item class="com.vincentb.MobControl/com.vincentb.mobcontrol.VkQualityUnityPlayerActivity" name="mob_control" />
+    <item class="com.vitotechnology.StarWalkKids2/com.unity3d.player.UnityPlayerActivity" name="star_walk_kids_2" />
     <item class="com.viu.phone/com.viu.phone.ui.activity.WelcomeActivity" name="viu" />
     <item class="com.viu.phone/com.viu.phone.v2.presentation.RouterActivity" name="viu" />
     <item class="com.vivaldi.browser.snapshot/com.google.android.apps.chrome.Main" name="vivaldi" />
@@ -3509,10 +3997,18 @@
     <item class="com.vuclip.viu/com.viu.phone.ui.activity.WelcomeActivity" name="viu" />
     <item class="com.vuclip.viu/com.viu.phone.v2.presentation.RouterActivity" name="viu" />
     <item class="com.vuclip.viu/com.vuclip.viu.ui.screens.MainActivity" name="viu" />
+    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity" name="trust_wallet" />
+    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity.dark_mode" name="trust_wallet" />
+    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity.default" name="trust_wallet" />
+    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity.trust_gray" name="trust_wallet" />
+    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.splash.activity.SplashActivity" name="trust_wallet" />
+    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.start.activity.RootHostActivity" name="trust_wallet" />
+    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.start.activity.StartActivity" name="trust_wallet" />
     <item class="com.warptec.escradio/de.konsole_labs.webapp.library.activity.MainActivity" name="radio" />
     <item class="com.wbd.stream/com.wbd.fuse.appcore.FuseActivity" name="max" />
     <item class="com.wbd.stream/com.wbd.stream.MainActivity" name="max" />
     <item class="com.wbd.stream/com.wbd.stream.VPLActivity" name="max" />
+    <item class="com.webtoapp/com.webtoapp.ui.MainActivity" name="webtoapp" />
     <item class="com.wejoy.weplay.ar/com.wepie.wespy.module.login.start.StartActivity" name="we_play" />
     <item class="com.wejoy.weplay.jp/com.wepie.wespy.module.login.start.StartActivity" name="we_play" />
     <item class="com.wejoy.weplay.ru/com.google.android.archive.ReactivateActivity" name="we_play" />
@@ -3667,6 +4163,7 @@
     <item class="com.whatsapp/com.whatsapp.icontwo" name="whats_app" />
     <item class="com.whatsapp/com.whatsapp.mod.Mulbhut-05" name="whats_app" />
     <item class="com.whatsapplitex/com.whatsapplitex.Main" name="whats_app" />
+    <item class="com.wiki_kids.wikidsanimals/com.wiki_kids.wikids.MainActivity" name="wikids" />
     <item class="com.wildspike.wormszone/com.wildspike.wormszone.GameActivity" name="worms_zone" />
     <item class="com.winamp.release/com.winamp.winamp.activities.MainActivity" name="winamp" />
     <item class="com.winamp.release/com.winamp.winamp.activities.MainActivityLegacyBlue" name="winamp" />
@@ -3716,6 +4213,7 @@
     <item class="com.xt.retouchoversea/com.xt.retouch.uilauncher.LaunchActivity" name="hypic" />
     <item class="com.xten.starfall/by.saygames.SayKitActivity" name="chess" />
     <item class="com.xten.starfall/by.saygames.messaging.firebase.SayKitMessagingActivity" name="chess" />
+    <item class="com.yablio.sendfilestotv/com.yablio.sendfilestotv.ui.MainActivity" name="send_files_to_tv" />
     <item class="com.yandex.browser/com.yandex.browser.YandexBrowserActivity" name="yandex" />
     <item class="com.yek.android.uniqlo/com.yek.android.uniqlo.activity.WelcomeActivity" name="uniqlo" />
     <item class="com.yft.systemmanager/com.yft.systemmanager.MainActivity" name="phone_manager" />
@@ -3819,6 +4317,12 @@
     <item class="de.regiocast.radio90s90s/com.computerrock.radiolikemee.ui.intro.IntroActivity" name="radio" />
     <item class="de.swr.swr1bwradio/de.swr.swr1.MainActivity" name="radio" />
     <item class="de.swr.swr3radio/de.swr.swr3.MainActivity" name="radio" />
+    <item class="de.szalkowski.activitylauncher.oss/de.szalkowski.activitylauncher.MainActivity" name="activity_launcher" />
+    <item class="de.szalkowski.activitylauncher.oss/de.szalkowski.activitylauncher.entrypoint.MainActivity" name="activity_launcher" />
+    <item class="de.szalkowski.activitylauncher.rustore_fork/de.szalkowski.activitylauncher.rustore_fork.ui.activity.MainActivity" name="activity_launcher" />
+    <item class="de.szalkowski.activitylauncher/de.szalkowski.activitylauncher.MainActivity" name="activity_launcher" />
+    <item class="de.szalkowski.activitylauncher/de.szalkowski.activitylauncher.entrypoint.MainActivity" name="activity_launcher" />
+    <item class="de.tutao.calendar/de.tutao.calendar.MainActivity" name="tuta_calendar" />
     <item class="de.tutao.tutanota/de.tutao.tutanota.MainActivity" name="tuta" />
     <item class="de.tutao.tutanota/de.tutao.tutanota.Tutanota" name="tuta" />
     <item class="de.westfunk.essen/com.brandsarelive.app.SplashScreenActivity" name="radio" />
@@ -3867,12 +4371,15 @@
     <item class="eight.ball.blitz.pool.billiards.free.android/com.xqsoft.ballclub.GameActivity" name="icon_8_ball_pool" />
     <item class="eightball.pool.live.eightballpool.billiards/com.live8ball.GameActivity" name="icon_8_ball_pool" />
     <item class="erega74.sltheme.colorgloss/erega74.sltheme.colorgloss.activities.MainActivity" name="vivo_themes" />
+    <item class="es.monkimun.lingokids/es.monkimun.lingokids.MainActivity" name="lingokids" />
     <item class="es.radioblanca.hitfm/es.sdos.android.project.NavHostActivity" name="radio" />
     <item class="es.rtve.playradio/es.rtve.playradio.Activity.SplashActivity_" name="radio" />
+    <item class="eu.darken.sdmse/eu.darken.sdmse.main.ui.MainActivity" name="sd_maid_se" />
     <item class="eu.faircode.netguard/eu.faircode.netguard.ActivityMain" name="net_guard" />
     <item class="eu.inmite.lag.radio.frekvence1/eu.inmite.lag.radio.evropa2.MainActivity" name="radio" />
     <item class="eu.siacs.conversations/eu.siacs.conversations.ui.ConversationActivity" name="conversations" />
     <item class="eu.sum7.conversations/eu.sum7.conversations.ui.ConversationActivity" name="conversations" />
+    <item class="exodusmovement.exodus/exodusmovement.exodus.MainActivity" name="exodus" />
     <item class="f.f.freezer/f.f.freezer.MainActivity" name="deezer" />
     <item class="fm.qingting.qtradio/fm.qingting.qtradio.WelcomeActivity" name="radio" />
     <item class="fm.radio.sanity.radiofm/fm.radio.sanity.radiofm.activities.SplashActivity" name="radio" />
@@ -3997,6 +4504,7 @@
     <item class="io.element.android.x.debug/io.element.android.x.MainActivity" name="element" />
     <item class="io.element.android.x/com.google.android.archive.ReactivateActivity" name="element" />
     <item class="io.element.android.x/io.element.android.x.MainActivity" name="element" />
+    <item class="io.elevenlabs.coreapp/io.elevenlabs.coreapp.MainActivity" name="elevenlabs" />
     <item class="io.ente.auth.independent/io.ente.auth.MainActivity" name="ente_auth" />
     <item class="io.ente.auth.independent/io.ente.auth.independent.IconDark" name="ente_auth" />
     <item class="io.ente.auth.independent/io.ente.auth.independent.IconDefault" name="ente_auth" />
@@ -4004,10 +4512,32 @@
     <item class="io.ente.auth/io.ente.auth.IconDefault" name="ente_auth" />
     <item class="io.ente.auth/io.ente.auth.IconOG" name="ente_auth" />
     <item class="io.ente.auth/io.ente.auth.MainActivity" name="ente_auth" />
+    <item class="io.ente.ensu/io.ente.ensu.MainActivity" name="ensu" />
+    <item class="io.ente.locker.fdroid/io.ente.locker.MainActivity" name="ente_locker" />
+    <item class="io.ente.locker.independent/io.ente.locker.MainActivity" name="ente_locker" />
+    <item class="io.ente.locker/io.ente.locker.MainActivity" name="ente_locker" />
+    <item class="io.ente.photos.fdroid/io.ente.photos.MainActivity" name="ente_photos" />
+    <item class="io.ente.photos.fdroid/io.ente.photos.fdroid.IconDark" name="ente_photos" />
+    <item class="io.ente.photos.fdroid/io.ente.photos.fdroid.IconDuckyHuggingE" name="ente_photos" />
+    <item class="io.ente.photos.fdroid/io.ente.photos.fdroid.IconGreen" name="ente_photos" />
+    <item class="io.ente.photos.fdroid/io.ente.photos.fdroid.IconLight" name="ente_photos" />
+    <item class="io.ente.photos.fdroid/io.ente.photos.fdroid.IconOG" name="ente_photos" />
+    <item class="io.ente.photos.independent/io.ente.photos.MainActivity" name="ente_photos" />
+    <item class="io.ente.photos.independent/io.ente.photos.independent.IconDark" name="ente_photos" />
+    <item class="io.ente.photos.independent/io.ente.photos.independent.IconGreen" name="ente_photos" />
+    <item class="io.ente.photos.independent/io.ente.photos.independent.IconOG" name="ente_photos" />
+    <item class="io.ente.photos.independent/io.ente.photos.indipendent.MainActivity" name="ente_photos" />
+    <item class="io.ente.photos/io.ente.photos.IconDark" name="ente_photos" />
+    <item class="io.ente.photos/io.ente.photos.IconDuckyHuggingE" name="ente_photos" />
+    <item class="io.ente.photos/io.ente.photos.IconGreen" name="ente_photos" />
+    <item class="io.ente.photos/io.ente.photos.IconLight" name="ente_photos" />
+    <item class="io.ente.photos/io.ente.photos.IconOG" name="ente_photos" />
+    <item class="io.ente.photos/io.ente.photos.MainActivity" name="ente_photos" />
     <item class="io.faceapp/com.google.android.archive.ReactivateActivity" name="face_app" />
     <item class="io.faceapp/io.faceapp.MainActivity" name="face_app" />
     <item class="io.faceapp/io.faceapp.MainActivityIconDefault" name="face_app" />
     <item class="io.faceapp/io.faceapp.MainActivityIconVariant4" name="face_app" />
+    <item class="io.github.artcraftandroid.lightcraft/ai.storyteller.lightcraft.MainActivity" name="lightcraft" />
     <item class="io.github.forkmaintainers.iceraven/io.github.forkmaintainers.iceraven.App" name="iceraven" />
     <item class="io.github.forkmaintainers.iceraven/io.github.forkmaintainers.iceraven.AppGradientSunset" name="iceraven" />
     <item class="io.github.forkmaintainers.iceraven/io.github.forkmaintainers.iceraven.AppGradientTwilight" name="iceraven" />
@@ -4019,7 +4549,9 @@
     <item class="io.github.muntashirakon.AppManager/io.github.muntashirakon.AppManager.main.SplashActivity" name="app_manager" />
     <item class="io.github.samolego.canta/io.github.samolego.canta.MainActivity" name="canta" />
     <item class="io.lifestyle.plus/io.lifestyle.plus.login.TimoLoginActivity" name="timo" />
+    <item class="io.metamask/io.metamask.MainActivity" name="metamask" />
     <item class="io.r_a_d.radio2/io.r_a_d.radio2.MainActivity" name="radio" />
+    <item class="io.safepal.wallet/io.safepal.safepalapp.MainActivity" name="safepal" />
     <item class="io.silvrr.installment/io.silvrr.installment.module.startup.SplashActivity" name="akulaku" />
     <item class="io.simplelogin.android.fdroid/io.simplelogin.android.MainActivity" name="simple_login" />
     <item class="io.simplelogin.android.fdroid/io.simplelogin.android.module.startup.StartupActivity" name="simple_login" />
@@ -4103,6 +4635,12 @@
     <item class="me.ash.reader/me.ash.reader.MainActivity" name="read_you" />
     <item class="me.ash.reader/me.ash.reader.infrastructure.android.MainActivity" name="read_you" />
     <item class="me.lucky.wasted/me.lucky.wasted.trigger.application.SignalActivity" name="signal" />
+    <item class="me.proton.android.calendar/me.proton.android.calendar.presentation.MainActivity" name="proton_calendar" />
+    <item class="me.proton.android.calendar/me.proton.android.calendar.presentation.main.MainActivity" name="proton_calendar" />
+    <item class="me.proton.android.drive/me.proton.android.drive.ui.MainActivity" name="proton_drive" />
+    <item class="me.proton.android.lumo/me.proton.android.lumo.MainActivity" name="lumo" />
+    <item class="me.proton.wallet.android/me.proton.wallet.android.activity.MainActivity" name="proton_wallet" />
+    <item class="me.rainbow/me.rainbow.MainActivity" name="rainbow" />
     <item class="me.theoneint.pubgcrate/com.byfen.archiver.MainActivity" name="pubg_mobile" />
     <item class="me.theoneint.pubgcrate/me.theoneint.pubgcrate.MainActivity" name="pubg_mobile" />
     <item class="me.tito.unlocker/me.tito.unlocker.MainActivity" name="google_authenticator" />
@@ -4150,6 +4688,7 @@
     <item class="myradio.radio.fmradio.liveradio.radiostation/radio.fm.onlineradio.views.activity.SplashActivity" name="radio" />
     <item class="net.amp.era/my.com.astro.radiox.presentation.screens.launch.LaunchActivity" name="radio" />
     <item class="net.bluespiresoftware.aRadioCat/com.safakge.radyokulesi.activity.MainActivity" name="radio" />
+    <item class="net.cleverbit.SafariPuzzles/com.unity3d.player.UnityPlayerActivity" name="kids_puzzles_2" />
     <item class="net.corn.propresenter.remote/net.corn.propresenter.remote.MainActivity" name="mi_remote" />
     <item class="net.cozic.joplin/net.cozic.joplin.MainActivity" name="joplin" />
     <item class="net.fluidstream.kisskissnapoli/com.xdevel.radioxdevel.SplashActivity" name="radio" />
@@ -4250,6 +4789,10 @@
     <item class="org.chromium.webapk.a0ee85ca4e910dff9_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity" name="google_contacts" />
     <item class="org.chromium.webapk.a296da7b8bd1cf9c0_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity" name="shein" />
     <item class="org.chromium.webapk.ab84acef71af68cba_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity" name="google_messages" />
+    <item class="org.codeaurora.snapcam/com.android.camera.CameraActivity" name="fossify_camera" />
+    <item class="org.codeaurora.snapcam/com.android.camera.CameraLauncher" name="fossify_camera" />
+    <item class="org.codeaurora.snapcam/com.android.camera.VideoCamera" name="fossify_camera" />
+    <item class="org.codeaurora.snapcam/com.google.android.apps.cameralite.capture.CaptureActivity" name="fossify_camera" />
     <item class="org.cryptomator.freemium/org.cryptomator.presentation.ui.activity.VaultListActivity" name="cryptomator" />
     <item class="org.cryptomator.lite/org.cryptomator.presentation.ui.activity.VaultListActivity" name="cryptomator" />
     <item class="org.cryptomator/org.cryptomator.presentation.ui.activity.SplashActivity" name="cryptomator" />
@@ -4771,6 +5314,8 @@
     <item class="org.torproject.torbrowser/org.torproject.torbrowser.App" name="tor_browser" />
     <item class="org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.App" name="tor_browser" />
     <item class="org.torproject.torbrowser_nightly/org.torproject.torbrowser_nightly.App" name="tor_browser" />
+    <item class="org.toshi/com.toshi.application.MainActivity" name="coinbase_wallet" />
+    <item class="org.toshi/org.toshi.MainActivity" name="coinbase_wallet" />
     <item class="org.totschnig.myexpenses/org.totschnig.myexpenses.activity.SplashActivity" name="my_expenses" />
     <item class="org.videolan.vlc/.StartActivity" name="vlc" />
     <item class="org.videolan.vlc/com.google.android.archive.ReactivateActivity" name="vlc" />
@@ -4825,6 +5370,8 @@
     <item class="pl.tablica/pl.tablica2.app.startup.activity.StartupActivity" name="olx" />
     <item class="premium.gotube.adblock.utube/com.biomes.vanced.splash.SplashActivity" name="go_tube" />
     <item class="premium.gotube.adblock.utube/premium.gotube.adblock.utube.main.MainActivity" name="go_tube" />
+    <item class="proton.android.authenticator/proton.android.authenticator.app.ui.MainActivity" name="proton_authenticator" />
+    <item class="proton.android.meet/proton.android.meet.activity.MainActivity" name="proton_meet" />
     <item class="proton.android.pass.fdroid/proton.android.pass.ui.MainActivity" name="proton_pass" />
     <item class="proton.android.pass/proton.android.pass.ui.MainActivity" name="proton_pass" />
     <item class="pt.mcdonalds/pt.mcdonalds.android.ui.intro.splash.SplashActivity" name="mc_donalds" />
@@ -4918,6 +5465,7 @@
     <item class="tv.danmaku.bili/tv.danmaku.bili.ui.splash.SplashActivity" name="bili_bili" />
     <item class="tv.danmaku.bilibilihd/tv.danmaku.bili.MainActivityV2" name="bili_bili" />
     <item class="tv.mola.app/com.sdmc.txmedia.android.ShellActivity" name="mola" />
+    <item class="tv.orange/tv.twitch.android.app.core.LandingActivity" name="purple_tv" />
     <item class="tv.remote.control.firetv/tv.remote.control.firetv.ui.activity.SplashActivity" name="mi_remote" />
     <item class="tv.remote.control.tvremote.alltvremote/ninedtech.android.tv.universal.remotecontrollerapp.MainActivity" name="mi_remote" />
     <item class="tv.remote.control.vizcontrol/tv.remote.control.vizcontrol.MainActivity" name="mi_remote" />
@@ -4972,520 +5520,4 @@
     <item class="zank.remote/zank.remote.ActivityMusicController" name="mi_remote" />
     <item class="zena.dominos/com.dominos.loadingscreen.InitialLaunchActivity" name="dominos_pizza" />
     <item class="zena.dominos/zena.dominos.MainActivity" name="dominos_pizza" />
-    <item class="com.orion.store/com.orion.store.OrionActivity" name="orion_store" />
-    <item class="com.orion.store/com.orion.store.IconGold" name="orion_store" />
-    <item class="com.orion.store/com.orion.store.IconNeon" name="orion_store" />
-    <item class="com.orion.store/com.orion.store.IconMint" name="orion_store" />
-    <item class="com.orion.store/com.orion.store.IconOcean" name="orion_store" />
-    <item class="com.orion.store/com.orion.store.IconSunset" name="orion_store" />
-    <item class="com.orion.store/com.orion.store.IconMidnight" name="orion_store" />
-    <item class="com.orion.store/com.orion.store.MainActivity" name="orion_store" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivity_Chn" name="sim_toolkit_samsung" />
-    <item class="com.android.stk2/com.android.stk2.StkLauncherActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk2/com.android.stk2.StkLauncherActivity_Chn" name="sim_toolkit_samsung" />
-    <item class="com.android.camera/.Camera" name="mi_camera" />
-    <item class="com.android.camera/.CameraEntry" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.ArcCamera" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.CamcorderEntry" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.CamcorderSplash" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.Camera" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.CameraActivity" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.CameraActivityWraper" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.CameraActivityWrapera" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.CameraEntry" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.CameraLauncher" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.CameraLoading" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.CameraPre" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.CharmCameraActivity" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.GalleryPicker" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.IfHdmi" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.MirrorEntry" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.SecureCameraActivity" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.VideoCamera" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.app.CameraApp" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.module.camera.CameraActivity" name="mi_camera" />
-    <item class="com.android.camera/com.android.camera.view.CameraActivity" name="mi_camera" />
-    <item class="com.android.camera2/com.android.camera.CameraActivity" name="fossify_camera" />
-    <item class="com.android.camera2/com.android.camera.CameraLauncher" name="fossify_camera" />
-    <item class="com.android.camera2/com.android.camera.CameraPreView" name="fossify_camera" />
-    <item class="com.android.camera2/com.android.camera.SecureCameraActivity" name="fossify_camera" />
-    <item class="com.android.camera2/com.android.camera.VideoCamera" name="fossify_camera" />
-    <item class="com.android.camera2/com.android.camera.app.CameraApp" name="fossify_camera" />
-    <item class="com.android.stk/com.android.stk.EgStkExLauncherActivity2" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.OplusStkLauncherActivity1" name="sim_toolkit_oppo" />
-    <item class="com.android.stk/com.android.stk.OplusStkLauncherActivity2" name="sim_toolkit_oppo" />
-    <item class="com.android.stk/com.android.stk.OplusStkLauncherActivity3" name="sim_toolkit_oppo" />
-    <item class="com.android.stk/com.android.stk.OplusStkLauncherActivity4" name="sim_toolkit_oppo" />
-    <item class="com.android.stk/com.android.stk.OppoStkLauncherActivity4" name="sim_toolkit_oppo" />
-    <item class="com.android.stk/com.android.stk.OppoStkSelection" name="sim_toolkit_oppo" />
-    <item class="com.android.stk/com.android.stk.SimListActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.SplashActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkAliasLauncherActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkCDMALauncherActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkCustomLauncherActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkInputActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivity0" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivity1" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivity2" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivity2Default" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivity2ForCU" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivity3" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivityCOMM" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivityDefault" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivityForCU" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivityI" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivityII" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivityOther1" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivityOther2" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivitySingle" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivitySingleCard" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivityTelcel1" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivityV" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivity_COMM" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherActivity_DualSim" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherDSActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkLauncherListActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkListActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkMain" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkMainLauncher" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkMenuActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkMenuActivity2" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkRootLauncherActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkRootLauncherActivity1" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkSIMCardChooseLauncherActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkSettings" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.StkToolsActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.SubStkLauncherActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.UniStkMain" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.UsatLauncherActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.UtkExLauncherActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.UtkLauncherActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.mtk.StkLauncherActivityI" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.mtk.StkLauncherActivityII" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk.mtk.StkLauncherActivityV" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.android.stk_stklauncheractivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk/com.yulong.android_cp.utk_utklauncheractivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk2/com.android.stk.StkLauncherActivity_DualSim" name="sim_toolkit_samsung" />
-    <item class="com.android.stk2/com.android.stk2.Stk2LauncherActivity" name="sim_toolkit_samsung" />
-    <item class="com.android.stk2/com.android.stk2.StkLauncherActivity2" name="sim_toolkit_samsung" />
-    <item class="com.asus.camera/.CameraApp" name="fossify_camera" />
-    <item class="com.asus.camera/com.asus.camera.CameraApp" name="fossify_camera" />
-    <item class="com.asus.camera/com.asus.camera.MirrorApp" name="fossify_camera" />
-    <item class="com.google.android.GoogleCamera/com.android.camera.CameraActivity" name="fossify_camera" />
-    <item class="com.google.android.GoogleCamera/com.android.camera.CameraAcvtivity" name="fossify_camera" />
-    <item class="com.google.android.GoogleCamera/com.android.camera.CameraLauncher" name="fossify_camera" />
-    <item class="com.google.android.GoogleCamera/com.android.camera.SecureCameraActivity" name="fossify_camera" />
-    <item class="com.google.android.GoogleCamera/com.android.camera.VideoCamera" name="fossify_camera" />
-    <item class="com.htc.camera/com.htc.camera.CameraEntry" name="fossify_camera" />
-    <item class="com.huawei.camera/com.huawei.camera" name="fossify_camera" />
-    <item class="com.lge.camera/.CameraAppLauncher" name="fossify_camera" />
-    <item class="com.lge.camera/com.lge.camera.CamLoading" name="fossify_camera" />
-    <item class="com.lge.camera/com.lge.camera.Camcorder" name="fossify_camera" />
-    <item class="com.lge.camera/com.lge.camera.CamcorderLoading" name="fossify_camera" />
-    <item class="com.lge.camera/com.lge.camera.CameraApp" name="fossify_camera" />
-    <item class="com.lge.camera/com.lge.camera.CameraAppLauncher" name="fossify_camera" />
-    <item class="com.lge.camera/com.lge.camera.CameraLoading" name="fossify_camera" />
-    <item class="com.lge.camera/com.lge.camera.CameraMain" name="fossify_camera" />
-    <item class="com.lge.camera/com.lge.camera.SecureCameraApp" name="fossify_camera" />
-    <item class="com.motorola.camera2/com.motorola.camera.Camera" name="fossify_camera" />
-    <item class="com.motorola.camera3/com.motorola.camera.Camera" name="fossify_camera" />
-    <item class="com.motorola.camera3/com.motorola.camera.MirrorCameraActivity" name="fossify_camera" />
-    <item class="com.nothing.camera/com.nothing.camera.activity.CameraActivity" name="fossify_camera" />
-    <item class="com.oneplus.camera/.OPCameraActivity" name="fossify_camera" />
-    <item class="com.oneplus.camera/com.oneplus.camera.MainActivity" name="fossify_camera" />
-    <item class="com.oneplus.camera/com.oneplus.camera.OPCameraActivity" name="fossify_camera" />
-    <item class="com.oplus.camera/com.oplus.camera.Camera#0" name="oppo_camera" />
-    <item class="com.oplus.camera/com.oplus.camera.OPCameraActivity" name="oppo_camera" />
-    <item class="com.sonyericsson.android.camera/.CameraActivity" name="fossify_camera" />
-    <item class="com.sonyericsson.android.camera/com.sonyericsson.android.camera.CameraActivity" name="fossify_camera" />
-    <item class="org.codeaurora.snapcam/com.android.camera.CameraActivity" name="fossify_camera" />
-    <item class="org.codeaurora.snapcam/com.android.camera.CameraLauncher" name="fossify_camera" />
-    <item class="org.codeaurora.snapcam/com.android.camera.VideoCamera" name="fossify_camera" />
-    <item class="org.codeaurora.snapcam/com.google.android.apps.cameralite.capture.CaptureActivity" name="fossify_camera" />
-    <item class="com.android.calculator2/.Calculator" name="samsung_calculator" />
-    <item class="com.android.calculator2/com.android.calculator2.AsxCalculator" name="samsung_calculator" />
-    <item class="com.android.calculator2/com.android.calculator2.Calculator" name="samsung_calculator" />
-    <item class="com.android.calculator2/com.android.calculator2.Calculator-Dark" name="samsung_calculator" />
-    <item class="com.android.calculator2/com.android.calculator2.Calculator-Light" name="samsung_calculator" />
-    <item class="com.android.calculator2/com.android.calculator2.CalculatorActivity" name="samsung_calculator" />
-    <item class="com.android.calculator2/com.android.calculator2.CalculatorSprd" name="samsung_calculator" />
-    <item class="com.android.calculator2/com.android.calculator2.view.BaseActivity" name="samsung_calculator" />
-    <item class="com.android.calculator2/com.dot.calculator.material.Calculator" name="samsung_calculator" />
-    <item class="com.android.calculator2/com.huawei.calculator.Calculator" name="samsung_calculator" />
-    <item class="com.android.calendar/com.android.calendar.AgendaActivity" name="mi_calendar" />
-    <item class="com.android.calendar/com.android.calendar.CalendarTabActivity" name="mi_calendar" />
-    <item class="com.android.calendar/com.android.calendar.ChooserActivity" name="mi_calendar" />
-    <item class="com.android.calendar/com.android.calendar.EditEventActivity" name="mi_calendar" />
-    <item class="com.android.calendar/com.android.calendar.EventInfoActivity" name="mi_calendar" />
-    <item class="com.android.calendar/com.android.calendar.JumpActivity" name="mi_calendar" />
-    <item class="com.android.calendar/com.android.calendar.LaunchActivity" name="mi_calendar" />
-    <item class="com.android.calendar/com.android.calendar.LaunchTasksActivity" name="mi_calendar" />
-    <item class="com.android.calendar/com.android.calendar.MonthActivity" name="mi_calendar" />
-    <item class="com.android.calendar/com.android.calendar.timeline.EventListWithStartTime" name="mi_calendar" />
-    <item class="com.android.calendar/com.hmct.calendar.activity.FirstAdvertActivity" name="mi_calendar" />
-    <item class="com.android.calendar/com.meizu.flyme.calendar.AllInOneActivity" name="mi_calendar" />
-    <item class="com.android.calendar/com.meizu.flyme.calendar.module.main.AllInOneActivity" name="mi_calendar" />
-    <item class="com.android.calendar/com.meizu.flyme.calendar.module.main.MainActivity" name="mi_calendar" />
-    <item class="com.android.calendar/com.simplemobiletools.calendar.pro.activities.SplashActivity.Primary" name="mi_calendar" />
-    <item class="com.android.contacts/com.android.contacts.DialtactsActivityAlias" name="google_contacts" />
-    <item class="com.android.contacts/com.android.contacts.activities.IphonePeopleActivity" name="google_contacts" />
-    <item class="com.android.contacts/com.android.contacts.activities.PeopleActivityV2" name="google_contacts" />
-    <item class="com.android.contacts/com.android.contacts.activities.TwelveKeyDialer" name="google_contacts" />
-    <item class="com.android.contacts/com.android.dialer.TwelveKeyDialer" name="google_contacts" />
-    <item class="com.android.contacts/com.duoqin.contacts.PeopleActivity" name="google_contacts" />
-    <item class="com.android.contacts/com.prc.activities.ToDialerActivity" name="google_contacts" />
-    <item class="com.android.deskclock/.AlarmsMainActivity" name="samsung_clock" />
-    <item class="com.android.deskclock/.DeskClock" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.BBKClock.Timer" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.clock.Clock" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.clock.Clockk" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.ActivityDeskClock" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.AlarmClock" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.AlarmMainActivity" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.AlarmsMainActivity" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.ClockActivity" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.ClockPackage" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.ClockTabStyle" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.DeskClock" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.DeskClockActivity" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.DeskClockGroupActivity" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.DeskClockMainActivity" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.DeskClockTabActivity" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.InitTab" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.MainActivity" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.MultiClockTab" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.StopwatchActivity" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.deskclock.TabDetails" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.main.TabsActivity" name="samsung_clock" />
-    <item class="com.android.deskclock/com.android.worldclock.TYClock" name="samsung_clock" />
-    <item class="com.android.deskclock/com.apalon.myclockfree.MainActivity" name="samsung_clock" />
-    <item class="com.android.deskclock/com.hisense.timetools.TimeToolsMainActivity" name="samsung_clock" />
-    <item class="com.android.deskclock/com.jrdcom.timetool.TimeToolActivity" name="samsung_clock" />
-    <item class="com.android.deskclock/com.pantech.app.clock.ClockLauncher" name="samsung_clock" />
-    <item class="com.android.deskclock/com.sgtc.alarmclock.SgtcLocalAlarmClockList" name="samsung_clock" />
-    <item class="com.android.dialer/.DialtactsActivity" name="google_phone" />
-    <item class="com.android.dialer/.app.DialtactsActivity" name="google_phone" />
-    <item class="com.android.dialer/.main.impl.MainActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.contacts.activities.PeopleActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dcm.Dialer" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.Contacts" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.ContactsAcitivy" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.ContactsLauncherActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.DialerCallLogActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.DialtactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.DialtactsActivityKc" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.DialtactsCallLogEntryActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.FtDialtactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.HQDialtactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.LaunchContactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.PCUDialtactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.PeopleActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.PhoneContactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.SamsungContactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.TwelveKeyDialer" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.activities.DialtactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.activities.PCUDialtactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.alias.ContactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.allContactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.app.ContactsTabByAlias" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.app.DialtactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.app.calllog.CallLogActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.calllog.CallLogActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.dialpad" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.filterednumber.FirewallActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.dialer.main.impl.MainActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.diales.main.impl.MainActivity" name="google_phone" />
-    <item class="com.android.dialer/com.android.mms.ui.ConversationList" name="google_phone" />
-    <item class="com.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.journeyui.contacts.ui.main.ContactMainActivity" name="google_phone" />
-    <item class="com.android.dialer/com.mediatek.dialer.calllogex.CallLogActivityEx" name="google_phone" />
-    <item class="com.android.dialer/com.meitu.mobile.contacts.dialer.activities.MeiosDialtactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.oneplus.contacts.activities.OPDialtactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.oneplus.contacts.activities.OPPeopleActivity" name="google_phone" />
-    <item class="com.android.dialer/com.ontim.dialer.DialtactsActivity" name="google_phone" />
-    <item class="com.android.dialer/com.sprd.dialer.settings.CallRecordingSettingsActivity" name="google_phone" />
-    <item class="com.android.dialer/com_android_dialer_dialtactsactivity" name="google_phone" />
-    <item class="com.android.mms/.ui.BootActivity" name="mi_messages" />
-    <item class="com.android.mms/.ui.ConversationList" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.MainUISelection" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.MultipleActivitiesMain" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.mainUISelection" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.tab.MmsMainActivity" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.BootActivity" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.CmasListActivityShortCut" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.ComposeMessageActivity" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.ConversationComposer" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.ConversationList" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.EntryActivity" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.FunctionSwitchActivity" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.LaunchActivity" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.MainLayerTabSwitchActivity" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.MainUISelectionActivity" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.MessageTabActivity" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.ModeActivity" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.ModeChooser" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.PermissionActivity" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.UiController" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.ViewControllerActivity" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.VissageActivity" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.VoiceMailTabActivity" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.cellon.CellonMainTraditional" name="mi_messages" />
-    <item class="com.android.mms/com.android.mms.ui.traditional.MessageLaunchActivity" name="mi_messages" />
-    <item class="com.android.mms/com.freeme.mms.FreemeConversationList" name="mi_messages" />
-    <item class="com.android.mms/com.gionee.mms.ui.TabActivity" name="mi_messages" />
-    <item class="com.android.mms/com.qiku.android.mms.ui.MmsConversationListActivity" name="mi_messages" />
-    <item class="com.android.mms/com.yulong.android.contacts.dial.DialActivity" name="mi_messages" />
-    <item class="com.android.mms/com.yulong.android.contacts.ui.main.ContactMainActivity" name="mi_messages" />
-    <item class="com.android.mms/com.yulong.android.mms.ui.MmsConversationListActivity" name="mi_messages" />
-    <item class="com.android.mms/com.yulong.android.mms.ui.MmsMainListFormActivity" name="mi_messages" />
-    <item class="com.android.settings/.HWSettings" name="oppo_settings" />
-    <item class="com.android.settings/.MainSettings" name="oppo_settings" />
-    <item class="com.android.settings/.Settings" name="oppo_settings" />
-    <item class="com.android.settings/.framework.activity.HtcSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.internal.app.ResolverActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.kc_settings.LauncherActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.kc_settings.common.LauncherActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.ApplicationSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.DisplaySettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.FaceUnlockSettingActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.FakeFingerSettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.FireFlyMobile" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.GnSettingsTabActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.GridSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.HWSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.HotspotSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.KeypadActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.KstFaceLockActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.LavaOtaActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.LewaSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.MacSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.MainActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.MainEntry" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.MainSettingActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.MainSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.MainSettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.MiniromTebEktipiti" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.MiuiPasswordGuardActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.MlehoySettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.MySettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.OntimSettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$AudioProfileSettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$EdgeSettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$FingerprintOperationActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$GLFingerPrintManagerActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$HotspotActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$HtcAboutPhoneHelpActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$SecuritySettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$SprdManageApplicationsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$SprdManageTasksActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$SprdTetherSettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$SuperSnapSettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$TetherSettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$TetherSettingsActivity2" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$TetherSettingsActivityMPCS" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$TetherWifiSettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$WifiApSettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$WifiDisplaySettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$WifiP2pSettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$WifiSettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings$ZteTmoTetheringActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.SettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.SettingsEMUI" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.SettingsMain" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.SettingsMatricStyle" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.SettingsTab" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.SettingsTabActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.SettingsTabStyle" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.Settings_Root" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.SimCardManagement" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.SugarKeyStart" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.SystemActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.TabSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.TabbedSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.TetherSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.TetherSettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.TetherSettingsLenovo" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.TetherSettingsShortCutLauncherSupport" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.TetherSettingsShortCutMPCS" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.TetherSettingsWifi" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.UsageManager" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.biometrics.fingerprint.FingerprintSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.bluetooth.BluetoothSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.dual.DualManagerAppActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.fakefinger.FakeFingerprintLauncher" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.fingerprint.FingerprintSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.fingerprint.YLFingerprintMainActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.fpmanager.FpSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.framework.activity.HtcSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.jrdTethering.JrdTetherSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.mokee.helper.activities.MoKeeForum" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.mokee.helper.activities.TipsHelp" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.power.PowerManagementActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.powersave.MainActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.simplesettings.SimpleSettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.sudamod.LocationLookup" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.system.SystemUpdateActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.usagemanager.UsageManagerActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.wfd.WifiDisplayEnableActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.wfd.WifiDisplaySettingsActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.android.settings.wifi.hotspot.TetherWifiSettings" name="oppo_settings" />
-    <item class="com.android.settings/com.magcomm.powersave.SurperPowerLauncher" name="oppo_settings" />
-    <item class="com.android.settings/com.meizu.settings.ContainerActivity" name="oppo_settings" />
-    <item class="com.android.settings/com.miui.securitycenter.Main" name="oppo_settings" />
-    <item class="com.android.settings/com.transsion.faq.activity.MainActivity" name="oppo_settings" />
-    <item class="com.android.settings/com_android_settings_applicationsettings" name="oppo_settings" />
-    <item class="com.coloros.calculator/com.android.calculator2.Calculator" name="samsung_calculator" />
-    <item class="com.coloros.filemanager/com.coloros.filemanager.ad.SplashActivity" name="realme_file_manager" />
-    <item class="com.coloros.filemanager/com.oplus.filemanager.main.ui.SplashActivity" name="realme_file_manager" />
-    <item class="com.google.android.apps.nbu.files/.home.HomeActivity" name="samsung_my_files" />
-    <item class="com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity" name="samsung_my_files" />
-    <item class="com.google.android.calculator/com.androlua.Welcome" name="google_calculator" />
-    <item class="com.google.android.calendar/com.android.calendar.HtcCalendarProvider" name="google_calendar" />
-    <item class="com.google.android.calendar/com.android.calendar.LaunchActivity" name="google_calendar" />
-    <item class="com.google.android.dialer/com.google.android.wearable.googledialer.homescreen.impl.ui.HomeScreenActivity" name="google_phone" />
-    <item class="com.oneplus.gallery/.OPGalleryActivity" name="mi_gallery" />
-    <item class="com.oneplus.gallery/com.coloros.gallery3d.app.MainActivity" name="mi_gallery" />
-    <item class="com.oneplus.gallery/com.oneplus.gallery.OPGalleryActivity" name="mi_gallery" />
-    <item class="com.oneplus.gallery/com.oneplus.gallery.app.MainActivity" name="mi_gallery" />
-    <item class="com.oneplus.gallery/com.oneplus.gallery.app.MainActivity#0" name="mi_gallery" />
-    <item class="com.oplus.dialer/com.android.contacts.DialtactsActivityAlias" name="google_phone" />
-    <item class="com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.AlarmActivity" name="samsung_clock" />
-    <item class="com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.TabletClockPackage" name="samsung_clock" />
-    <item class="com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.TabletClockPackageWC" name="samsung_clock" />
-    <item class="com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.alarm.Alarm" name="samsung_clock" />
-    <item class="com.sec.android.app.myfiles/com.sec.android.app.myfiles.Myfiles" name="samsung_my_files" />
-    <item class="com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.ui.LaunchActivity" name="samsung_my_files" />
-    <item class="com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.ForMyFilesAppIconInHomeScreenActivity" name="samsung_my_files" />
-    <item class="com.sec.android.gallery3d/com.sec.android.gallery3d.app.Gallery" name="samsung_gallery" />
-    <item class="com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryOpaqueActivity" name="samsung_gallery" />
-    <item class="de.szalkowski.activitylauncher/de.szalkowski.activitylauncher.MainActivity" name="activity_launcher" />
-    <item class="de.szalkowski.activitylauncher/de.szalkowski.activitylauncher.entrypoint.MainActivity" name="activity_launcher" />
-    <item class="de.szalkowski.activitylauncher.oss/de.szalkowski.activitylauncher.MainActivity" name="activity_launcher" />
-    <item class="de.szalkowski.activitylauncher.oss/de.szalkowski.activitylauncher.entrypoint.MainActivity" name="activity_launcher" />
-    <item class="de.szalkowski.activitylauncher.rustore_fork/de.szalkowski.activitylauncher.rustore_fork.ui.activity.MainActivity" name="activity_launcher" />
-    <item class="com.google.android.glasses.companion/com.google.android.glasses.companion.startup.SplashActivity" name="glasses_xr" />
-    <item class="com.google.android.glasses.companion/com.google.android.glasses.companion.home.ui.HomeActivity" name="glasses_xr" />
-    <item class="com.tinder/com.tinder.activities.ActivityLogin" name="tinder" />
-    <item class="com.tinder/com.tinder.activities.ActivitySplash" name="tinder" />
-    <item class="com.tinder/com.tinder.activities.ActivitySplash_" name="tinder" />
-    <item class="com.tinder/com.tinder.activities.ActivitySplashLoading" name="tinder" />
-    <item class="com.tinder/com.tinder.activities.ActivitySplashLoading_" name="tinder" />
-    <item class="com.tinder/com.tinder.activities.LoginActivity" name="tinder" />
-    <item class="com.tinder/com.tinder.launch.internal.activities.LoginActivity" name="tinder" />
-    <item class="com.bumble.app/com.bumble.app.ui.launcher.BumbleLauncherActivity" name="bumble" />
-    <item class="com.bumblebff.app/com.bumble.app.ui.launcher.BumbleLauncherActivity" name="bumble" />
-    <item class="tv.orange/tv.twitch.android.app.core.LandingActivity" name="purple_tv" />
-    <item class="io.metamask/io.metamask.MainActivity" name="metamask" />
-    <item class="com.okx.wallet/com.okinc.core.ok_app.homepage.ui.welcome.WelcomeActivity" name="okx_wallet" />
-    <item class="app.phantom/app.phantom.MainActivity" name="phantom" />
-    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity" name="trust_wallet" />
-    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity.default" name="trust_wallet" />
-    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity.dark_mode" name="trust_wallet" />
-    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity.trust_gray" name="trust_wallet" />
-    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.splash.activity.SplashActivity" name="trust_wallet" />
-    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.start.activity.StartActivity" name="trust_wallet" />
-    <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.start.activity.RootHostActivity" name="trust_wallet" />
-    <item class="com.tradingview.tradingviewapp/com.tradingview.tradingviewapp.root.view.RootActivity" name="tradingview" />
-    <item class="com.exness.android.pa/com.exness.features.entry.impl.presentation.EntryActivity" name="exness" />
-    <item class="com.exness.android.pa/com.exness.android.pa.presentation.entry.EntryActivity" name="exness" />
-    <item class="com.exness.android.go/com.exness.features.entry.impl.presentation.EntryActivity" name="exness" />
-    <item class="com.exness.android.global/com.exness.features.entry.impl.presentation.EntryActivity" name="exness" />
-    <item class="com.mifxid.app/com.smbase.app.MainActivity" name="mifx" />
-    <item class="com.okx.tr/com.okinc.core.ok_app.homepage.ui.welcome.WelcomeActivity" name="okx" />
-    <item class="com.okinc.okex.gp/com.okinc.core.ok_app.homepage.ui.welcome.WelcomeActivity" name="okx" />
-    <item class="com.okinc.okex.gp/com.okinc.okex.ui.WelcomeActivity" name="okx" />
-    <item class="com.okinc.okex.gp/com.okinc.okex.welcome.WelcomeActivity" name="okx" />
-    <item class="com.bitget.exchange/com.upex.exchange.splash.SplashActivity" name="bitget" />
-    <item class="com.bybit.app/com.bybit.pro.MainActivity" name="bybit" />
-    <item class="com.bybit.app/com.bytick.app.MainActivity" name="bybit" />
-    <item class="com.bybit.eu/com.bybit.pro.MainActivity" name="bybit" />
-    <item class="com.mexcpro.client/com.mexc.client.mvp.ui.activity.InitActivity" name="mexc" />
-    <item class="org.toshi/org.toshi.MainActivity" name="coinbase_wallet" />
-    <item class="org.toshi/com.toshi.application.MainActivity" name="coinbase_wallet" />
-    <item class="io.safepal.wallet/io.safepal.safepalapp.MainActivity" name="safepal" />
-    <item class="com.ledger.live/com.ledger.live.MainActivity" name="ledger_live" />
-    <item class="com.ton_keeper/com.tonapps.tonkeeper.DefaultLauncherIcon" name="tonkeeper" />
-    <item class="com.ton_keeper/com.ton_keeper.MainActivity" name="tonkeeper" />
-    <item class="com.ton_keeper/com.ton_keeper.RootActivity" name="tonkeeper" />
-    <item class="exodusmovement.exodus/exodusmovement.exodus.MainActivity" name="exodus" />
-    <item class="me.rainbow/me.rainbow.MainActivity" name="rainbow" />
-    <item class="com.debank.rabbymobile/com.debank.rabbymobile.MainActivity" name="rabby" />
-    <item class="com.valar.pintu/com.apps.MainActivity" name="pintu" />
-    <item class="com.valar.pintu/com.zoontek.rnbootsplash.RNBootSplashActivity" name="pintu" />
-    <item class="air.com.ubisoft.brawl.halla.platform.fighting.action.pvp/air.com.ubisoft.brawl.halla.platform.fighting.action.pvp.AIRAppEntry" name="brawlhalla" />
-    <item class="air.com.ubisoft.brawl.halla.platform.fighting.action.pvp/air.com.ubisoft.brawl.halla.platform.fighting.action.pvp.AppEntry" name="brawlhalla" />
-    <item class="ch.protonvpn.android/com.protonvpn.android.ui.onboarding.SplashActivity" name="proton_vpn" />
-    <item class="com.ea.BejeweledBlitz_na/com.popcap.BejeweledBlitz.BejeweledBlitzGameActivity" name="bejeweled_blitz" />
-    <item class="com.ea.game.nfs14_row/com.ea.game.nfs14_row.NFSActivity" name="need_for_speed_no_limits" />
-    <item class="com.ea.game.pvz2_row/com.popcap.PvZ2.PvZ2GameActivity" name="plants_vs_zombies_2" />
-    <item class="com.ea.game.pvzfree_row/com.ea.game.pvzfree_row.COPPAActivity" name="plants_vs_zombies" />
-    <item class="com.ea.game.pvzfree_row/com.ea.game.pvzfree_row.PvZActivity" name="plants_vs_zombies" />
-    <item class="com.ea.game.simcitymobile_row/com.ea.common.LaunchActivity" name="sim_city_build_it" />
-    <item class="com.ea.games.nfs13_row/com.ea.ironmonkey.GameActivity" name="need_for_speed_most_wanted" />
-    <item class="com.ea.games.nfs13_row/com.ea.ironmonkey.PermissionsActivity" name="need_for_speed_most_wanted" />
-    <item class="com.ea.games.simsfreeplay_row/com.ea.games.simsfreeplay.GameActivity" name="the_sims_free_play" />
-    <item class="com.ea.gp.bej3/com.ea.game.bejeweled3.Bejeweled3Activity" name="bejeweled_classic" />
-    <item class="com.ea.gp.bej3/com.ea.gp.bej3.Main" name="bejeweled_classic" />
-    <item class="com.ea.gp.bejeweledskies/com.ea.nimble.plugin.NimbleActivity" name="bejeweled_stars" />
-    <item class="com.ea.gp.candcwarzones/com.ea.gp.candcwarzones.ScorpionActivity" name="command_and_conquer_rivals" />
-    <item class="com.ea.gp.fifaultimate/com.ea.fifaultimate.FUTMobileActivity" name="ea_fc_companion" />
-    <item class="com.ea.gp.fifaultimate/com.ea.gp.fifaultimate.FUTMobileActivity" name="ea_fc_companion" />
-    <item class="com.ea.gp.fifaultimate/com.ea.gp.fifaultimate.MainActivity" name="ea_fc_companion" />
-    <item class="com.foobnix.pro.pdf.reader/com.foobnix.pdf.info.MainBrowserActivity" name="librera" />
-    <item class="com.foobnix.pro.pdf.reader/com.foobnix.ui2.MainTabs2" name="librera" />
-    <item class="com.ninegag.android.app/com.ninegag.android.app.ui.HomeActivity" name="icon_9gag" />
-    <item class="com.ninegag.android.app/com.ninegag.android.app.ui.SplashScreenActivity" name="icon_9gag" />
-    <item class="com.ninegag.android.app/com.ninegag.android.app.ui.home.HomeActivity" name="icon_9gag" />
-    <item class="com.pearlabyss.pearlapp/com.pearlabyss.pearlapp.MainActivity" name="black_desert_plus" />
-    <item class="com.playdemic.golf.android/com.playdemic.golf.android.Golf" name="golf_clash" />
-    <item class="com.riotgames.league.teamfighttactics.pbe/com.epicgames.unreal.SplashActivity" name="teamfight_tactics_pbe" />
-    <item class="com.riotgames.league.teamfighttactics/com.epicgames.unreal.SplashActivity" name="teamfight_tactics" />
-    <item class="com.riotgames.league.teamfighttactics/com.riotgames.leagueoflegends.RiotNativeActivity" name="teamfight_tactics" />
-    <item class="com.riotgames.league.wildrift/com.tencent.lolm.lgame" name="wild_rift" />
-    <item class="com.riotgames.legendsofruneterra/com.riotgames.legendsofruneterra.LoRActivity" name="legends_of_runeterra" />
-    <item class="com.riotgames.legendsofruneterra/com.riotgames.mobilesdk.RiotSDKActivity" name="legends_of_runeterra" />
-    <item class="com.riotgames.mobile.leagueconnect/com.riotgames.mobile.leagueconnect.ui.MainActivity" name="riot_mobile" />
-    <item class="com.riotgames.mobile.leagueconnect/com.riotgames.mobile.leagueconnect.ui.SplashActivity" name="riot_mobile" />
-    <item class="com.stremio.one/com.stremio.MainActivity" name="stremio" />
-    <item class="com.stremio.one/com.stremio.android.MainActivity" name="stremio" />
-    <item class="com.stremio.one/com.stremio.tv.MainActivity" name="stremio" />
-    <item class="com.valvesoftware.android.steam.friendsui/com.valvesoftware.android.steam.friendsui.MainActivity" name="steam_chat" />
-    <item class="com.valvesoftware.steamlink/com.valvesoftware.steamlink.SteamShellActivity" name="steam_link" />
-    <item class="com.valvesoftware.underlords/com.valvesoftware.underlords.applauncher" name="dota_underlords" />
-    <item class="de.tutao.calendar/de.tutao.calendar.MainActivity" name="tuta_calendar" />
-    <item class="io.ente.ensu/io.ente.ensu.MainActivity" name="ensu" />
-    <item class="io.ente.locker.fdroid/io.ente.locker.MainActivity" name="ente_locker" />
-    <item class="io.ente.locker.independent/io.ente.locker.MainActivity" name="ente_locker" />
-    <item class="io.ente.locker/io.ente.locker.MainActivity" name="ente_locker" />
-    <item class="io.ente.photos.fdroid/io.ente.photos.MainActivity" name="ente_photos" />
-    <item class="io.ente.photos.fdroid/io.ente.photos.fdroid.IconDark" name="ente_photos" />
-    <item class="io.ente.photos.fdroid/io.ente.photos.fdroid.IconDuckyHuggingE" name="ente_photos" />
-    <item class="io.ente.photos.fdroid/io.ente.photos.fdroid.IconGreen" name="ente_photos" />
-    <item class="io.ente.photos.fdroid/io.ente.photos.fdroid.IconLight" name="ente_photos" />
-    <item class="io.ente.photos.fdroid/io.ente.photos.fdroid.IconOG" name="ente_photos" />
-    <item class="io.ente.photos.independent/io.ente.photos.MainActivity" name="ente_photos" />
-    <item class="io.ente.photos.independent/io.ente.photos.independent.IconDark" name="ente_photos" />
-    <item class="io.ente.photos.independent/io.ente.photos.independent.IconGreen" name="ente_photos" />
-    <item class="io.ente.photos.independent/io.ente.photos.independent.IconOG" name="ente_photos" />
-    <item class="io.ente.photos.independent/io.ente.photos.indipendent.MainActivity" name="ente_photos" />
-    <item class="io.ente.photos/io.ente.photos.IconDark" name="ente_photos" />
-    <item class="io.ente.photos/io.ente.photos.IconDuckyHuggingE" name="ente_photos" />
-    <item class="io.ente.photos/io.ente.photos.IconGreen" name="ente_photos" />
-    <item class="io.ente.photos/io.ente.photos.IconLight" name="ente_photos" />
-    <item class="io.ente.photos/io.ente.photos.IconOG" name="ente_photos" />
-    <item class="io.ente.photos/io.ente.photos.MainActivity" name="ente_photos" />
-    <item class="me.proton.android.calendar/me.proton.android.calendar.presentation.MainActivity" name="proton_calendar" />
-    <item class="me.proton.android.calendar/me.proton.android.calendar.presentation.main.MainActivity" name="proton_calendar" />
-    <item class="me.proton.android.drive/me.proton.android.drive.ui.MainActivity" name="proton_drive" />
-    <item class="me.proton.android.lumo/me.proton.android.lumo.MainActivity" name="lumo" />
-    <item class="me.proton.wallet.android/me.proton.wallet.android.activity.MainActivity" name="proton_wallet" />
-    <item class="proton.android.authenticator/proton.android.authenticator.app.ui.MainActivity" name="proton_authenticator" />
-    <item class="proton.android.meet/proton.android.meet.activity.MainActivity" name="proton_meet" />
-    <item class="com.anxcye.anx_reader/com.anxcye.anx_reader.MainActivity" name="anx_reader" />
-    <item class="com.anxcye.anx_reader/com.example.anx_reader.MainActivity" name="anx_reader" />
-    <item class="com.app.openlib/com.app.openlib.MainActivity" name="openlib" />
-    <item class="com.bilingify.readest/com.bilingify.readest.MainActivity" name="readest" />
-    <item class="com.koodoreader.expo/com.koodoreader.expo.MainActivity" name="koodo_reader" />
-    <item class="com.starry.myne/com.starry.myne.MainActivity" name="myne" />
 </appmap>
