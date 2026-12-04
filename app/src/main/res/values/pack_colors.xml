@@ -15,6 +15,7 @@
     <color name="bg_alight_motion">#2E3138</color>
     <color name="bg_all_trails">#2E3138</color>
     <color name="bg_aloha_browser">#2E3138</color>
+    <color name="bg_amaze">#2E3138</color>
     <color name="bg_amazon_shopping">#2E3138</color>
     <color name="bg_among_us">#2E3138</color>
     <color name="bg_anki_droid">#2E3138</color>
@@ -91,6 +92,7 @@
     <color name="bg_deep_l">#2E3138</color>
     <color name="bg_deep_seek">#2E3138</color>
     <color name="bg_deezer">#2E3138</color>
+    <color name="bg_dentist">#2E3138</color>
     <color name="bg_digital_korlantas">#2E3138</color>
     <color name="bg_disney_plus">#2E3138</color>
     <color name="bg_dola">#2E3138</color>
@@ -116,6 +118,7 @@
     <color name="bg_edge">#2E3138</color>
     <color name="bg_edits">#2E3138</color>
     <color name="bg_element">#2E3138</color>
+    <color name="bg_elevenlabs">#2E3138</color>
         <color name="bg_ensu">#2E3138</color>
 <color name="bg_ente_auth">#2E3138</color>
             <color name="bg_ente_locker">#2E3138</color>
@@ -129,6 +132,7 @@
     <color name="bg_facebook_lite">#2E3138</color>
     <color name="bg_family_link">#2E3138</color>
     <color name="bg_feeder">#2E3138</color>
+    <color name="bg_fender_tune">#2E3138</color>
     <color name="bg_fennec">#2E3138</color>
     <color name="bg_find_my_device">#2E3138</color>
     <color name="bg_firefox">#2E3138</color>
@@ -222,6 +226,7 @@
     <color name="bg_honkai_impact">#2E3138</color>
     <color name="bg_honkai_star_rail">#2E3138</color>
     <color name="bg_honor_of_kings">#2E3138</color>
+    <color name="bg_human_body">#2E3138</color>
     <color name="bg_hypic">#2E3138</color>
     <color name="bg_i_manager">#2E3138</color>
     <color name="bg_i_pusnas">#2E3138</color>
@@ -262,6 +267,8 @@
     <color name="bg_kalender_saya">#2E3138</color>
     <color name="bg_kee_pass_dx">#2E3138</color>
     <color name="bg_kfcku">#2E3138</color>
+    <color name="bg_kids_learn">#2E3138</color>
+    <color name="bg_kids_puzzles_2">#2E3138</color>
     <color name="bg_kindle">#2E3138</color>
     <color name="bg_kine_master">#2E3138</color>
     <color name="bg_kiwi">#2E3138</color>
@@ -288,9 +295,11 @@
     <color name="bg_libre_tube">#2E3138</color>
     <color name="bg_librera">#2E3138</color>
     <color name="bg_lichess">#2E3138</color>
+    <color name="bg_lightcraft">#2E3138</color>
     <color name="bg_lightroom">#2E3138</color>
     <color name="bg_limbo">#2E3138</color>
     <color name="bg_line">#2E3138</color>
+    <color name="bg_lingokids">#2E3138</color>
     <color name="bg_link_aja">#2E3138</color>
     <color name="bg_litmatch">#2E3138</color>
     <color name="bg_little_nightmares">#2E3138</color>
@@ -476,6 +485,8 @@
     <color name="bg_remini">#2E3138</color>
     <color name="bg_rethink_dns">#2E3138</color>
     <color name="bg_retro_arch">#2E3138</color>
+    <color name="bg_revenge">#2E3138</color>
+    <color name="bg_revenge_manager">#2E3138</color>
     <color name="bg_riot_mobile">#2E3138</color>
     <color name="bg_roblox">#2E3138</color>
     <color name="bg_royal_match">#2E3138</color>
@@ -512,8 +523,10 @@
     <color name="bg_samsung_wallet">#2E3138</color>
     <color name="bg_school_party_craft">#2E3138</color>
     <color name="bg_scribd">#2E3138</color>
+    <color name="bg_sd_maid_se">#2E3138</color>
     <color name="bg_sea_bank">#2E3138</color>
     <color name="bg_seal">#2E3138</color>
+    <color name="bg_send_files_to_tv">#2E3138</color>
     <color name="bg_share_karo">#2E3138</color>
     <color name="bg_shattered_pixel_dungeon">#2E3138</color>
     <color name="bg_shein">#2E3138</color>
@@ -533,6 +546,7 @@
     <color name="bg_sim_toolkit_vivo">#2E3138</color>
     <color name="bg_sim_toolkit_xiaomi">#2E3138</color>
     <color name="bg_simp_music">#2E3138</color>
+    <color name="bg_simple_blackboard">#2E3138</color>
     <color name="bg_simple_login">#2E3138</color>
     <color name="bg_smart_switch">#2E3138</color>
     <color name="bg_smart_things">#2E3138</color>
@@ -543,9 +557,11 @@
     <color name="bg_snapseed">#2E3138</color>
     <color name="bg_soccer_superstar">#2E3138</color>
     <color name="bg_sofascore">#2E3138</color>
+    <color name="bg_solar_system">#2E3138</color>
     <color name="bg_sound_cloud">#2E3138</color>
     <color name="bg_spotube">#2E3138</color>
     <color name="bg_star_maker">#2E3138</color>
+    <color name="bg_star_walk_kids_2">#2E3138</color>
     <color name="bg_star_wars_galaxy_of_heroes">#2E3138</color>
     <color name="bg_starbucks_id">#2E3138</color>
     <color name="bg_stardew_valley">#2E3138</color>
@@ -634,10 +650,14 @@
     <color name="bg_we_play">#2E3138</color>
     <color name="bg_we_tv">#2E3138</color>
     <color name="bg_weathernews">#2E3138</color>
+    <color name="bg_webtoapp">#2E3138</color>
     <color name="bg_webtoon">#2E3138</color>
     <color name="bg_weverse">#2E3138</color>
     <color name="bg_whats_app">#2E3138</color>
     <color name="bg_whats_app_business">#2E3138</color>
+    <color name="bg_whats_in_space">#2E3138</color>
+    <color name="bg_wifi_analyzer">#2E3138</color>
+    <color name="bg_wikids">#2E3138</color>
     <color name="bg_wikipedia">#2E3138</color>
     <color name="bg_wild_rift">#2E3138</color>
     <color name="bg_wink">#2E3138</color>
@@ -659,6 +679,7 @@
     <color name="bg_you_tube_kids">#2E3138</color>
     <color name="bg_you_tube_music">#2E3138</color>
     <color name="bg_yt_studio">#2E3138</color>
+    <color name="bg_ytdlnis">#2E3138</color>
     <color name="bg_z_archiver">#2E3138</color>
     <color name="bg_zalora">#2E3138</color>
     <color name="bg_zepeto">#2E3138</color>
