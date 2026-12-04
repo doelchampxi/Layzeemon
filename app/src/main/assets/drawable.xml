@@ -18,6 +18,7 @@
     <item drawable="alight_motion" />
     <item drawable="all_trails" />
     <item drawable="aloha_browser" />
+    <item drawable="amaze" />
     <item drawable="amazon_shopping" />
     <item drawable="among_us" />
     <item drawable="anki_droid" />
@@ -108,6 +109,7 @@
     <item drawable="deep_l" />
     <item drawable="deep_seek" />
     <item drawable="deezer" />
+    <item drawable="dentist" />
     <item drawable="digital_korlantas" />
     <item drawable="discord" />
     <item drawable="disney_plus" />
@@ -137,6 +139,7 @@
     <item drawable="edge" />
     <item drawable="edits" />
     <item drawable="element" />
+    <item drawable="elevenlabs" />
     <item drawable="ensu" />
     <item drawable="ente_auth" />
     <item drawable="ente_locker" />
@@ -155,6 +158,7 @@
     <item drawable="faceit" />
     <item drawable="family_link" />
     <item drawable="feeder" />
+    <item drawable="fender_tune" />
     <item drawable="fennec" />
     <item drawable="find_my_device" />
     <item drawable="firefox" />
@@ -253,6 +257,7 @@
     <item drawable="honkai_impact" />
     <item drawable="honkai_star_rail" />
     <item drawable="honor_of_kings" />
+    <item drawable="human_body" />
     <item drawable="hypic" />
     <category title="I" />
     <item drawable="i_manager" />
@@ -297,6 +302,8 @@
     <item drawable="kalender_saya" />
     <item drawable="kee_pass_dx" />
     <item drawable="kfcku" />
+    <item drawable="kids_learn" />
+    <item drawable="kids_puzzles_2" />
     <item drawable="kindle" />
     <item drawable="kine_master" />
     <item drawable="kiwi" />
@@ -332,9 +339,11 @@
     <item drawable="libre_tube" />
     <item drawable="librera" />
     <item drawable="lichess" />
+    <item drawable="lightcraft" />
     <item drawable="lightroom" />
     <item drawable="limbo" />
     <item drawable="line" />
+    <item drawable="lingokids" />
     <item drawable="link_aja" />
     <item drawable="litmatch" />
     <item drawable="little_nightmares" />
@@ -546,6 +555,8 @@
     <item drawable="remini" />
     <item drawable="rethink_dns" />
     <item drawable="retro_arch" />
+    <item drawable="revenge" />
+    <item drawable="revenge_manager" />
     <item drawable="riot_mobile" />
     <item drawable="roblox" />
     <item drawable="royal_match" />
@@ -584,8 +595,10 @@
     <item drawable="samsung_wallet" />
     <item drawable="school_party_craft" />
     <item drawable="scribd" />
+    <item drawable="sd_maid_se" />
     <item drawable="sea_bank" />
     <item drawable="seal" />
+    <item drawable="send_files_to_tv" />
     <item drawable="share_karo" />
     <item drawable="shattered_pixel_dungeon" />
     <item drawable="shein" />
@@ -605,6 +618,7 @@
     <item drawable="sim_toolkit_vivo" />
     <item drawable="sim_toolkit_xiaomi" />
     <item drawable="simp_music" />
+    <item drawable="simple_blackboard" />
     <item drawable="simple_login" />
     <item drawable="sketch_up" />
     <item drawable="smart_switch" />
@@ -616,10 +630,12 @@
     <item drawable="snapseed" />
     <item drawable="soccer_superstar" />
     <item drawable="sofascore" />
+    <item drawable="solar_system" />
     <item drawable="sound_cloud" />
     <item drawable="spotify" />
     <item drawable="spotube" />
     <item drawable="star_maker" />
+    <item drawable="star_walk_kids_2" />
     <item drawable="star_wars_galaxy_of_heroes" />
     <item drawable="starbucks_id" />
     <item drawable="stardew_valley" />
@@ -725,10 +741,14 @@
     <item drawable="we_play" />
     <item drawable="we_tv" />
     <item drawable="weathernews" />
+    <item drawable="webtoapp" />
     <item drawable="webtoon" />
     <item drawable="weverse" />
     <item drawable="whats_app" />
     <item drawable="whats_app_business" />
+    <item drawable="whats_in_space" />
+    <item drawable="wifi_analyzer" />
+    <item drawable="wikids" />
     <item drawable="wikipedia" />
     <item drawable="wild_rift" />
     <item drawable="winamp" />
@@ -754,6 +774,7 @@
     <item drawable="you_tube_kids" />
     <item drawable="you_tube_music" />
     <item drawable="yt_studio" />
+    <item drawable="ytdlnis" />
     <category title="Z" />
     <item drawable="z_archiver" />
     <item drawable="zalora" />
