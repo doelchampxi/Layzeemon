@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_revenge" />
+    <foreground android:drawable="@drawable/revenge_fg" />
+    <monochrome android:drawable="@drawable/revenge_fgm" />
+</adaptive-icon>
