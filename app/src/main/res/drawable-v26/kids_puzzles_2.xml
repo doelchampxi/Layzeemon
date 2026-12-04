@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_kids_puzzles_2" />
+    <foreground android:drawable="@drawable/kids_puzzles_2_fg" />
+    <monochrome android:drawable="@drawable/kids_puzzles_2_fgm" />
+</adaptive-icon>
