@@ -5520,4 +5520,6 @@
     <AppIcon name="zank.remote/zank.remote.ActivityMusicController" image="mi_remote" />
     <AppIcon name="zena.dominos/com.dominos.loadingscreen.InitialLaunchActivity" image="dominos_pizza" />
     <AppIcon name="zena.dominos/zena.dominos.MainActivity" image="dominos_pizza" />
+    <AppIcon name="yuh.yuh.finelock/yuh.yuh.finelock.M" image="fine_lock" />
+    <AppIcon name="yuh.yuh.finelock/yuh.yuh.finelock.T" image="fine_lock" />
 </Theme>
