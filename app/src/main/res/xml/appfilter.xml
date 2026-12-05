@@ -5525,6 +5525,8 @@
     <item component=":CAMERA" drawable="samsung_camera" />
     <item component=":CLOCK" drawable="google_clock" />
     <item component=":CONTACTS" drawable="google_contacts" />
+    <item component="ComponentInfo{yuh.yuh.finelock/yuh.yuh.finelock.M}" drawable="fine_lock" />
+    <item component="ComponentInfo{yuh.yuh.finelock/yuh.yuh.finelock.T}" drawable="fine_lock" />
     <item component=":EMAIL" drawable="gmail" />
     <item component=":GALLERY" drawable="google_photos" />
     <item component=":PHONE" drawable="google_phone" />
