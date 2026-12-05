@@ -229,6 +229,7 @@
     <item component="ComponentInfo{co.benx.weverse/co.benx.weverse.home.MainActivityAlias}" drawable="weverse" />
     <item component="ComponentInfo{co.benx.weverse/co.benx.weverse.ui.scene.splash.SplashActivity}" drawable="weverse" />
     <item component="ComponentInfo{co.edgesecure.app/co.edgesecure.app.MainActivity}" drawable="edge" />
+    <item component="ComponentInfo{co.id.bankbsi.superapp/co.id.bankbsi.superapp.screen.splashscreen.SplashScreenActivity}" drawable="byond" />
     <item component="ComponentInfo{co.vulcanlabs.lgremote/co.vulcanlabs.lgremote.views.splash.SplashActivity}" drawable="mi_remote" />
     <item component="ComponentInfo{codematics.android.smarttv.wifi.remote.tvremote/codematics.android.smarttv.wifi.remote.tvremote._LogoScreen}" drawable="mi_remote" />
     <item component="ComponentInfo{codematics.universal.tv.remote.control/codematics.universal.tv.remote.control.activities._LogoScreen}" drawable="mi_remote" />
@@ -392,6 +393,7 @@
     <item component="ComponentInfo{com.and.games505.TerrariaPaid/com.unity3d.player.UnityPlayerActivity}" drawable="terraria" />
     <item component="ComponentInfo{com.and.games505.TerrariaPaid/com.zhizhuang.MainActivity}" drawable="terraria" />
     <item component="ComponentInfo{com.and.games505.TerrariaPaid/io.unity3d.sdk.droid.UnityPlayerLauncher}" drawable="terraria" />
+    <item component="ComponentInfo{com.andi.alquran.id/com.andi.alquran.ActivityHome}" drawable="al_quran_indonesia" />
     <item component="ComponentInfo{com.andregal.android.poolbilliard/com.andregal.android.poolbilliard.GameActivity}" drawable="icon_8_ball_pool" />
     <item component="ComponentInfo{com.androeed.installer_com.tencent.ig/com.saves.container.MainActivity}" drawable="pubg_mobile" />
     <item component="ComponentInfo{com.android.VideoPlayer/com.android.VideoPlayer.VideoPlayer}" drawable="vivo_video" />
@@ -1100,6 +1102,10 @@
     <item component="ComponentInfo{com.bergel.tauros/com.bergel.tauros.module_home.HomeActivityNew}" drawable="loklok" />
     <item component="ComponentInfo{com.bergel.tauros/com.loklok.flash.android.MainActivity}" drawable="loklok" />
     <item component="ComponentInfo{com.bhgame.app.poolclash/com.google.firebase.MessagingUnityPlayerActivity}" drawable="icon_8_ball_pool" />
+    <item component="ComponentInfo{com.bibit.bibitid/com.bibit.bibitid.features.main.MainActivity}" drawable="bibit" />
+    <item component="ComponentInfo{com.bibit.bibitid/com.bibit.bibitid.features.navigation.NavigationActivity}" drawable="bibit" />
+    <item component="ComponentInfo{com.bibit.bibitid/com.bibit.bibitid.features.webview.MainActivity}" drawable="bibit" />
+    <item component="ComponentInfo{com.bibit.bibitid/com.bibit.bibitid.ui.BibitActivity}" drawable="bibit" />
     <item component="ComponentInfo{com.bigwinepot.nwdn.international/com.bendingspoons.remini.MainActivity}" drawable="remini" />
     <item component="ComponentInfo{com.bigwinepot.nwdn.international/com.bendingspoons.remini.wfqYU}" drawable="remini" />
     <item component="ComponentInfo{com.bigwinepot.nwdn.international/com.bigwinepot.nwdn.MainActivity}" drawable="remini" />
@@ -1702,6 +1708,9 @@
     <item component="ComponentInfo{com.gamovation.chessclubpilot/com.singular.unitybridge.SingularUnityActivity}" drawable="chess" />
     <item component="ComponentInfo{com.gamovation.chessclubpilot/com.unity3d.player.UnityPlayerActivity}" drawable="chess" />
     <item component="ComponentInfo{com.gardockt.termuxterminalwidget/com.gardockt.termuxterminalwidget.MainActivity}" drawable="termux" />
+    <item component="ComponentInfo{com.garena.game.codm/com.tencent.tmgp.cod.CODMPrivatePermissionActivity}" drawable="call_of_duty" />
+    <item component="ComponentInfo{com.garena.game.codm/com.tencent.tmgp.cod.CODMainActivity}" drawable="call_of_duty" />
+    <item component="ComponentInfo{com.garena.game.codm/com.tencent.tmgp.cod.PermissionGrantActivity}" drawable="call_of_duty" />
     <item component="ComponentInfo{com.garmin.android.apps.connectmobile/com.garmin.android.apps.connectmobile.GCMActivityStartup}" drawable="garmin_connect" />
     <item component="ComponentInfo{com.garmr.zygos/com.loklok.flash.android.MainActivity}" drawable="loklok" />
     <item component="ComponentInfo{com.gbinsta.android/com.OM7753.gold.icon1}" drawable="instagram" />
@@ -2079,6 +2088,8 @@
     <item component="ComponentInfo{com.ichi2.anki/com.ichi2.anki.DeckPicker}" drawable="anki_droid" />
     <item component="ComponentInfo{com.ichi2.anki/com.ichi2.anki.IntentHandler}" drawable="anki_droid" />
     <item component="ComponentInfo{com.ichi2.anki/com.ichi2.anki.StudyOptions}" drawable="anki_droid" />
+    <item component="ComponentInfo{com.icon.pln123/com.icon.pln123.MainActivity}" drawable="pln_mobile" />
+    <item component="ComponentInfo{com.icon.pln123/io.flutter.embedding.android.FlutterActivity}" drawable="pln_mobile" />
     <item component="ComponentInfo{com.ihippo.kpop.music/com.ihippo.kpop.music.XRadioSplashActivity}" drawable="radio" />
     <item component="ComponentInfo{com.ikea.alfuttaim.store/com.ikea.kompis.SplashActivity}" drawable="ikea" />
     <item component="ComponentInfo{com.ikea.egypt.store/com.ikea.kompis.SplashActivity}" drawable="ikea" />
@@ -2244,6 +2255,8 @@
     <item component="ComponentInfo{com.keylesspalace.tusky/com.keylesspalace.tusky.MainActivity}" drawable="tusky" />
     <item component="ComponentInfo{com.keylesspalace.tusky/com.keylesspalace.tusky.SplashActivity}" drawable="tusky" />
     <item component="ComponentInfo{com.kfc.mobile/com.kfc.mobile.MainActivity}" drawable="kfcku" />
+    <item component="ComponentInfo{com.kick.mobile/com.kick.mobile.MainActivity}" drawable="kick" />
+    <item component="ComponentInfo{com.kick.streaming/com.kick.streaming.MainActivity}" drawable="kick" />
     <item component="ComponentInfo{com.kidsworld.learn.music.play/com.kidsworld.learn.music.play.MainActivity}" drawable="kids_learn" />
     <item component="ComponentInfo{com.kigle.cocobi.dentist/com.unity3d.player.UnityPlayerActivity}" drawable="dentist" />
     <item component="ComponentInfo{com.kiloo.subwaysurf/cn.releasedata.ReleaseDataActivity.SplashActivityKing}" drawable="subway_surfers" />
@@ -2352,6 +2365,7 @@
     <item component="ComponentInfo{com.linecorp.linelite/com.linecorp.linelite.app.main.LineApplication}" drawable="line" />
     <item component="ComponentInfo{com.linecorp.linelite/com.linecorp.linelite.ui.android.main.IntroActivity}" drawable="line" />
     <item component="ComponentInfo{com.linkdokter.halodoc.android/com.linkdokter.halodoc.android.splash.presentation.ui.SplashActivity}" drawable="halodoc" />
+    <item component="ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity}" drawable="linkedin" />
     <item component="ComponentInfo{com.linkit.bimatri/com.digitral.modules.splash.SplashActivity}" drawable="bima_plus" />
     <item component="ComponentInfo{com.linkit.bimatri/com.linkit.bimatri.presentation.activity.SplashScreenActivity}" drawable="bima_plus" />
     <item component="ComponentInfo{com.linkit.bimatri/crc646706112c2f8853b0.SplashActivity}" drawable="bima_plus" />
@@ -3635,6 +3649,8 @@
     <item component="ComponentInfo{com.teamseries.lotus/com.teamseries.lotus.MainActivityVer2}" drawable="netflix" />
     <item component="ComponentInfo{com.teamseries.lotus/com.teamseries.lotus.SplashActivity}" drawable="netflix" />
     <item component="ComponentInfo{com.telkom.mwallet/com.linkaja.customer.MainActivity}" drawable="link_aja" />
+    <item component="ComponentInfo{com.telkom.tracencare/com.telkom.tracencare.MainActivity}" drawable="satusehat" />
+    <item component="ComponentInfo{com.telkom.tracencare/com.telkom.tracencare.ui.MainActivity}" drawable="satusehat" />
     <item component="ComponentInfo{com.telkomsel.telkomselcm/com.telkomsel.mytelkomsel.view.splash.SplashActivity}" drawable="my_telkomsel" />
     <item component="ComponentInfo{com.telkomsel.telkomselcm/com.telkomsel.mytelkomsel.view.splash.SplashActivityRevamp}" drawable="my_telkomsel" />
     <item component="ComponentInfo{com.telkomsel.telkomselcm/com.telkomsel.mytelkomsel.view.splash.ui.SplashActivityRevamp}" drawable="my_telkomsel" />
@@ -4005,6 +4021,7 @@
     <item component="ComponentInfo{com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.start.activity.RootHostActivity}" drawable="trust_wallet" />
     <item component="ComponentInfo{com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.start.activity.StartActivity}" drawable="trust_wallet" />
     <item component="ComponentInfo{com.warptec.escradio/de.konsole_labs.webapp.library.activity.MainActivity}" drawable="radio" />
+    <item component="ComponentInfo{com.waze/com.waze.FreeMapAppActivity}" drawable="waze" />
     <item component="ComponentInfo{com.wbd.stream/com.wbd.fuse.appcore.FuseActivity}" drawable="max" />
     <item component="ComponentInfo{com.wbd.stream/com.wbd.stream.MainActivity}" drawable="max" />
     <item component="ComponentInfo{com.wbd.stream/com.wbd.stream.VPLActivity}" drawable="max" />
@@ -4465,11 +4482,14 @@
     <item component="ComponentInfo{id.co.cimbniaga.mobile.android/id.co.cimbniaga.mobile.android.OCTOMobileX}" drawable="octo" />
     <item component="ComponentInfo{id.co.ikea.android/com.bitbox.ikea.id.indonesia.MainActivity}" drawable="ikea" />
     <item component="ComponentInfo{id.co.ikea.android/id.co.ikea.flutter.android.MainActivity}" drawable="ikea" />
+    <item component="ComponentInfo{id.co.linebank/com.linebank.feature.MainActivity}" drawable="line_bank" />
     <item component="ComponentInfo{id.dana/id.dana.onboarding.splash.DanaSplashActivity}" drawable="dana" />
     <item component="ComponentInfo{id.dana/id.dana.onboarding.splash.LauncherActivity}" drawable="dana" />
     <item component="ComponentInfo{id.dana/id.dana.onboarding.splash.SplashActivity}" drawable="dana" />
     <item component="ComponentInfo{id.flip/id.flip.MainActivity}" drawable="flip" />
     <item component="ComponentInfo{id.go.kemensos.pelaporan/id.go.kemensos.pelaporan.MainActivity}" drawable="cek_bansos" />
+    <item component="ComponentInfo{id.go.pajak.djp/id.go.pajak.djp.MainActivity}" drawable="m_pajak" />
+    <item component="ComponentInfo{id.or.nu.app/id.or.nu.app.MainActivity}" drawable="nu_online" />
     <item component="ComponentInfo{id.qoin.korlantas.user/id.qoin.korlantas.user.MainActivity}" drawable="digital_korlantas" />
     <item component="ComponentInfo{id.tix.android/id.tix.android.splash.view.SplashActivity}" drawable="tixid" />
     <item component="ComponentInfo{il.co.dominos.android/il.co.dominos.android.MainActivity}" drawable="dominos_pizza" />
@@ -4491,6 +4511,8 @@
     <item component="ComponentInfo{in.redbus.android/in.redbus.android.root.splashScreen.MainActivity}" drawable="red_bus" />
     <item component="ComponentInfo{in.redbus.android/in.redbus.android.root.splashScreen.MainActivityDefault}" drawable="red_bus" />
     <item component="ComponentInfo{in.remotify.www.sitidigitalremotecontrol/in.remotify.www.sitidigitalremotecontrol.dispatcher_activity}" drawable="mi_remote" />
+    <item component="ComponentInfo{in.startv.hotstar.dplus/com.hotstar.MainActivity}" drawable="disney_plus_hotstar" />
+    <item component="ComponentInfo{in.startv.hotstar.dplus/in.startv.hotstar.rocky.launch.splash.SplashActivity}" drawable="disney_plus_hotstar" />
     <item component="ComponentInfo{inc.trilokia.pubgfxtool.free/inc.trilokia.pubgfxtool.free.activities.MainActivity}" drawable="pubg_mobile" />
     <item component="ComponentInfo{inc.trilokia.pubgfxtool/inc.trilokia.pubgfxtool.activities.SplashActivity}" drawable="pubg_mobile" />
     <item component="ComponentInfo{indian.plusone.phone.launcher/indian.plusone.phone.launcher.LauncherActivity}" drawable="vivo_themes" />
