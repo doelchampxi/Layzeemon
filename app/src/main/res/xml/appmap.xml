@@ -5520,4 +5520,6 @@
     <item class="zank.remote/zank.remote.ActivityMusicController" name="mi_remote" />
     <item class="zena.dominos/com.dominos.loadingscreen.InitialLaunchActivity" name="dominos_pizza" />
     <item class="zena.dominos/zena.dominos.MainActivity" name="dominos_pizza" />
+    <item class="yuh.yuh.finelock/yuh.yuh.finelock.M" name="fine_lock" />
+    <item class="yuh.yuh.finelock/yuh.yuh.finelock.T" name="fine_lock" />
 </appmap>
