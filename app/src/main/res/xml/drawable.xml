@@ -12,6 +12,7 @@
     <item drawable="airbnb" />
     <item drawable="ajaib" />
     <item drawable="akulaku" />
+    <item drawable="al_quran_indonesia" />
     <item drawable="alfagift" />
     <item drawable="ali_express" />
     <item drawable="alibaba" />
@@ -48,6 +49,7 @@
     <item drawable="bejeweled_blitz" />
     <item drawable="bejeweled_classic" />
     <item drawable="bejeweled_stars" />
+    <item drawable="bibit" />
     <item drawable="bigo_live" />
     <item drawable="bili_bili" />
     <item drawable="bima_plus" />
@@ -77,7 +79,9 @@
     <item drawable="bus_simulator_id" />
     <item drawable="business_suite" />
     <item drawable="bybit" />
+    <item drawable="byond" />
     <category title="C" />
+    <item drawable="call_of_duty" />
     <item drawable="cam_scanner" />
     <item drawable="candy_crush_saga" />
     <item drawable="canta" />
@@ -113,6 +117,7 @@
     <item drawable="digital_korlantas" />
     <item drawable="discord" />
     <item drawable="disney_plus" />
+    <item drawable="disney_plus_hotstar" />
     <item drawable="dola" />
     <item drawable="dolphin_emulator" />
     <item drawable="dominos_pizza" />
@@ -303,6 +308,7 @@
     <item drawable="kalender_saya" />
     <item drawable="kee_pass_dx" />
     <item drawable="kfcku" />
+    <item drawable="kick" />
     <item drawable="kids_learn" />
     <item drawable="kids_puzzles_2" />
     <item drawable="kindle" />
@@ -344,8 +350,10 @@
     <item drawable="lightroom" />
     <item drawable="limbo" />
     <item drawable="line" />
+    <item drawable="line_bank" />
     <item drawable="lingokids" />
     <item drawable="link_aja" />
+    <item drawable="linkedin" />
     <item drawable="litmatch" />
     <item drawable="little_nightmares" />
     <item drawable="livin" />
@@ -357,6 +365,7 @@
     <item drawable="ludo_king" />
     <item drawable="lumo" />
     <category title="M" />
+    <item drawable="m_pajak" />
     <item drawable="ma_xstream" />
     <item drawable="magic_chess_go_go" />
     <item drawable="magic_tiles3" />
@@ -443,6 +452,7 @@
     <item drawable="notesnook" />
     <item drawable="notion" />
     <item drawable="novel_toon" />
+    <item drawable="nu_online" />
     <item drawable="nusuk" />
     <item drawable="nuvio" />
     <category title="O" />
@@ -506,6 +516,7 @@
     <item drawable="play_books" />
     <item drawable="play_games" />
     <item drawable="play_store" />
+    <item drawable="pln_mobile" />
     <item drawable="poco_launcher" />
     <item drawable="pointillist" />
     <item drawable="poweramp" />
@@ -594,6 +605,7 @@
     <item drawable="samsung_tv_plus" />
     <item drawable="samsung_voice_recorder" />
     <item drawable="samsung_wallet" />
+    <item drawable="satusehat" />
     <item drawable="school_party_craft" />
     <item drawable="scribd" />
     <item drawable="sd_maid_se" />
@@ -738,6 +750,7 @@
     <item drawable="warp" />
     <item drawable="waterfox" />
     <item drawable="wattpad" />
+    <item drawable="waze" />
     <item drawable="we_chat" />
     <item drawable="we_play" />
     <item drawable="we_tv" />
