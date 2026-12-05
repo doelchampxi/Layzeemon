@@ -229,6 +229,7 @@
     <item class="co.benx.weverse/co.benx.weverse.home.MainActivityAlias" name="weverse" />
     <item class="co.benx.weverse/co.benx.weverse.ui.scene.splash.SplashActivity" name="weverse" />
     <item class="co.edgesecure.app/co.edgesecure.app.MainActivity" name="edge" />
+    <item class="co.id.bankbsi.superapp/co.id.bankbsi.superapp.screen.splashscreen.SplashScreenActivity" name="byond" />
     <item class="co.vulcanlabs.lgremote/co.vulcanlabs.lgremote.views.splash.SplashActivity" name="mi_remote" />
     <item class="codematics.android.smarttv.wifi.remote.tvremote/codematics.android.smarttv.wifi.remote.tvremote._LogoScreen" name="mi_remote" />
     <item class="codematics.universal.tv.remote.control/codematics.universal.tv.remote.control.activities._LogoScreen" name="mi_remote" />
@@ -392,6 +393,7 @@
     <item class="com.and.games505.TerrariaPaid/com.unity3d.player.UnityPlayerActivity" name="terraria" />
     <item class="com.and.games505.TerrariaPaid/com.zhizhuang.MainActivity" name="terraria" />
     <item class="com.and.games505.TerrariaPaid/io.unity3d.sdk.droid.UnityPlayerLauncher" name="terraria" />
+    <item class="com.andi.alquran.id/com.andi.alquran.ActivityHome" name="al_quran_indonesia" />
     <item class="com.andregal.android.poolbilliard/com.andregal.android.poolbilliard.GameActivity" name="icon_8_ball_pool" />
     <item class="com.androeed.installer_com.tencent.ig/com.saves.container.MainActivity" name="pubg_mobile" />
     <item class="com.android.VideoPlayer/com.android.VideoPlayer.VideoPlayer" name="vivo_video" />
@@ -1100,6 +1102,10 @@
     <item class="com.bergel.tauros/com.bergel.tauros.module_home.HomeActivityNew" name="loklok" />
     <item class="com.bergel.tauros/com.loklok.flash.android.MainActivity" name="loklok" />
     <item class="com.bhgame.app.poolclash/com.google.firebase.MessagingUnityPlayerActivity" name="icon_8_ball_pool" />
+    <item class="com.bibit.bibitid/com.bibit.bibitid.features.main.MainActivity" name="bibit" />
+    <item class="com.bibit.bibitid/com.bibit.bibitid.features.navigation.NavigationActivity" name="bibit" />
+    <item class="com.bibit.bibitid/com.bibit.bibitid.features.webview.MainActivity" name="bibit" />
+    <item class="com.bibit.bibitid/com.bibit.bibitid.ui.BibitActivity" name="bibit" />
     <item class="com.bigwinepot.nwdn.international/com.bendingspoons.remini.MainActivity" name="remini" />
     <item class="com.bigwinepot.nwdn.international/com.bendingspoons.remini.wfqYU" name="remini" />
     <item class="com.bigwinepot.nwdn.international/com.bigwinepot.nwdn.MainActivity" name="remini" />
@@ -1702,6 +1708,9 @@
     <item class="com.gamovation.chessclubpilot/com.singular.unitybridge.SingularUnityActivity" name="chess" />
     <item class="com.gamovation.chessclubpilot/com.unity3d.player.UnityPlayerActivity" name="chess" />
     <item class="com.gardockt.termuxterminalwidget/com.gardockt.termuxterminalwidget.MainActivity" name="termux" />
+    <item class="com.garena.game.codm/com.tencent.tmgp.cod.CODMPrivatePermissionActivity" name="call_of_duty" />
+    <item class="com.garena.game.codm/com.tencent.tmgp.cod.CODMainActivity" name="call_of_duty" />
+    <item class="com.garena.game.codm/com.tencent.tmgp.cod.PermissionGrantActivity" name="call_of_duty" />
     <item class="com.garmin.android.apps.connectmobile/com.garmin.android.apps.connectmobile.GCMActivityStartup" name="garmin_connect" />
     <item class="com.garmr.zygos/com.loklok.flash.android.MainActivity" name="loklok" />
     <item class="com.gbinsta.android/com.OM7753.gold.icon1" name="instagram" />
@@ -2079,6 +2088,8 @@
     <item class="com.ichi2.anki/com.ichi2.anki.DeckPicker" name="anki_droid" />
     <item class="com.ichi2.anki/com.ichi2.anki.IntentHandler" name="anki_droid" />
     <item class="com.ichi2.anki/com.ichi2.anki.StudyOptions" name="anki_droid" />
+    <item class="com.icon.pln123/com.icon.pln123.MainActivity" name="pln_mobile" />
+    <item class="com.icon.pln123/io.flutter.embedding.android.FlutterActivity" name="pln_mobile" />
     <item class="com.ihippo.kpop.music/com.ihippo.kpop.music.XRadioSplashActivity" name="radio" />
     <item class="com.ikea.alfuttaim.store/com.ikea.kompis.SplashActivity" name="ikea" />
     <item class="com.ikea.egypt.store/com.ikea.kompis.SplashActivity" name="ikea" />
@@ -2244,6 +2255,8 @@
     <item class="com.keylesspalace.tusky/com.keylesspalace.tusky.MainActivity" name="tusky" />
     <item class="com.keylesspalace.tusky/com.keylesspalace.tusky.SplashActivity" name="tusky" />
     <item class="com.kfc.mobile/com.kfc.mobile.MainActivity" name="kfcku" />
+    <item class="com.kick.mobile/com.kick.mobile.MainActivity" name="kick" />
+    <item class="com.kick.streaming/com.kick.streaming.MainActivity" name="kick" />
     <item class="com.kidsworld.learn.music.play/com.kidsworld.learn.music.play.MainActivity" name="kids_learn" />
     <item class="com.kigle.cocobi.dentist/com.unity3d.player.UnityPlayerActivity" name="dentist" />
     <item class="com.kiloo.subwaysurf/cn.releasedata.ReleaseDataActivity.SplashActivityKing" name="subway_surfers" />
@@ -2352,6 +2365,7 @@
     <item class="com.linecorp.linelite/com.linecorp.linelite.app.main.LineApplication" name="line" />
     <item class="com.linecorp.linelite/com.linecorp.linelite.ui.android.main.IntroActivity" name="line" />
     <item class="com.linkdokter.halodoc.android/com.linkdokter.halodoc.android.splash.presentation.ui.SplashActivity" name="halodoc" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity" name="linkedin" />
     <item class="com.linkit.bimatri/com.digitral.modules.splash.SplashActivity" name="bima_plus" />
     <item class="com.linkit.bimatri/com.linkit.bimatri.presentation.activity.SplashScreenActivity" name="bima_plus" />
     <item class="com.linkit.bimatri/crc646706112c2f8853b0.SplashActivity" name="bima_plus" />
@@ -3635,6 +3649,8 @@
     <item class="com.teamseries.lotus/com.teamseries.lotus.MainActivityVer2" name="netflix" />
     <item class="com.teamseries.lotus/com.teamseries.lotus.SplashActivity" name="netflix" />
     <item class="com.telkom.mwallet/com.linkaja.customer.MainActivity" name="link_aja" />
+    <item class="com.telkom.tracencare/com.telkom.tracencare.MainActivity" name="satusehat" />
+    <item class="com.telkom.tracencare/com.telkom.tracencare.ui.MainActivity" name="satusehat" />
     <item class="com.telkomsel.telkomselcm/com.telkomsel.mytelkomsel.view.splash.SplashActivity" name="my_telkomsel" />
     <item class="com.telkomsel.telkomselcm/com.telkomsel.mytelkomsel.view.splash.SplashActivityRevamp" name="my_telkomsel" />
     <item class="com.telkomsel.telkomselcm/com.telkomsel.mytelkomsel.view.splash.ui.SplashActivityRevamp" name="my_telkomsel" />
@@ -4005,6 +4021,7 @@
     <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.start.activity.RootHostActivity" name="trust_wallet" />
     <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.start.activity.StartActivity" name="trust_wallet" />
     <item class="com.warptec.escradio/de.konsole_labs.webapp.library.activity.MainActivity" name="radio" />
+    <item class="com.waze/com.waze.FreeMapAppActivity" name="waze" />
     <item class="com.wbd.stream/com.wbd.fuse.appcore.FuseActivity" name="max" />
     <item class="com.wbd.stream/com.wbd.stream.MainActivity" name="max" />
     <item class="com.wbd.stream/com.wbd.stream.VPLActivity" name="max" />
@@ -4465,11 +4482,14 @@
     <item class="id.co.cimbniaga.mobile.android/id.co.cimbniaga.mobile.android.OCTOMobileX" name="octo" />
     <item class="id.co.ikea.android/com.bitbox.ikea.id.indonesia.MainActivity" name="ikea" />
     <item class="id.co.ikea.android/id.co.ikea.flutter.android.MainActivity" name="ikea" />
+    <item class="id.co.linebank/com.linebank.feature.MainActivity" name="line_bank" />
     <item class="id.dana/id.dana.onboarding.splash.DanaSplashActivity" name="dana" />
     <item class="id.dana/id.dana.onboarding.splash.LauncherActivity" name="dana" />
     <item class="id.dana/id.dana.onboarding.splash.SplashActivity" name="dana" />
     <item class="id.flip/id.flip.MainActivity" name="flip" />
     <item class="id.go.kemensos.pelaporan/id.go.kemensos.pelaporan.MainActivity" name="cek_bansos" />
+    <item class="id.go.pajak.djp/id.go.pajak.djp.MainActivity" name="m_pajak" />
+    <item class="id.or.nu.app/id.or.nu.app.MainActivity" name="nu_online" />
     <item class="id.qoin.korlantas.user/id.qoin.korlantas.user.MainActivity" name="digital_korlantas" />
     <item class="id.tix.android/id.tix.android.splash.view.SplashActivity" name="tixid" />
     <item class="il.co.dominos.android/il.co.dominos.android.MainActivity" name="dominos_pizza" />
@@ -4491,6 +4511,8 @@
     <item class="in.redbus.android/in.redbus.android.root.splashScreen.MainActivity" name="red_bus" />
     <item class="in.redbus.android/in.redbus.android.root.splashScreen.MainActivityDefault" name="red_bus" />
     <item class="in.remotify.www.sitidigitalremotecontrol/in.remotify.www.sitidigitalremotecontrol.dispatcher_activity" name="mi_remote" />
+    <item class="in.startv.hotstar.dplus/com.hotstar.MainActivity" name="disney_plus_hotstar" />
+    <item class="in.startv.hotstar.dplus/in.startv.hotstar.rocky.launch.splash.SplashActivity" name="disney_plus_hotstar" />
     <item class="inc.trilokia.pubgfxtool.free/inc.trilokia.pubgfxtool.free.activities.MainActivity" name="pubg_mobile" />
     <item class="inc.trilokia.pubgfxtool/inc.trilokia.pubgfxtool.activities.SplashActivity" name="pubg_mobile" />
     <item class="indian.plusone.phone.launcher/indian.plusone.phone.launcher.LauncherActivity" name="vivo_themes" />
