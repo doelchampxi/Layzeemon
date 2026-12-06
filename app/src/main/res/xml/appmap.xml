@@ -3667,7 +3667,6 @@
     <item class="com.teamseries.lotus/com.teamseries.lotus.MainActivityVer2" name="netflix" />
     <item class="com.teamseries.lotus/com.teamseries.lotus.SplashActivity" name="netflix" />
     <item class="com.telkom.mwallet/com.linkaja.customer.MainActivity" name="link_aja" />
-    <item class="com.telkom.mwallet/com.linkaja.customer.MainActivity" name="linkaja" />
     <item class="com.telkom.tracencare/com.telkom.tracencare.MainActivity" name="satusehat" />
     <item class="com.telkom.tracencare/com.telkom.tracencare.ui.MainActivity" name="satusehat" />
     <item class="com.telkomsel.telkomselcm/com.telkomsel.mytelkomsel.view.splash.SplashActivity" name="my_telkomsel" />
@@ -3699,7 +3698,6 @@
     <item class="com.tencent.qqlivei18n/com.google.android.archive.ReactivateActivity" name="we_tv" />
     <item class="com.tencent.qqlivei18n/com.ktcp.video.activity.MainActivity" name="we_tv" />
     <item class="com.tencent.qqlivei18n/com.tencent.qqliveinternational.base.MainActivity" name="we_tv" />
-    <item class="com.tencent.qqlivei18n/com.tencent.qqliveinternational.base.MainActivity" name="wetv" />
     <item class="com.tencent.tmgp.bilibili.deadcells.mobile/com.bilibili.deadcells.mobile.SplashActivity" name="dead_cells" />
     <item class="com.tencent.tmgp.pubgmhd/com.epicgames.ue4.SplashActivity" name="pubg_mobile" />
     <item class="com.tencent.tmgp.sgame/com.putaolab.ptsdk.activity.PTMainActivity" name="honor_of_kings" />
