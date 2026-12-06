@@ -3667,7 +3667,6 @@
     <item component="ComponentInfo{com.teamseries.lotus/com.teamseries.lotus.MainActivityVer2}" drawable="netflix" />
     <item component="ComponentInfo{com.teamseries.lotus/com.teamseries.lotus.SplashActivity}" drawable="netflix" />
     <item component="ComponentInfo{com.telkom.mwallet/com.linkaja.customer.MainActivity}" drawable="link_aja" />
-    <item component="ComponentInfo{com.telkom.mwallet/com.linkaja.customer.MainActivity}" drawable="linkaja" />
     <item component="ComponentInfo{com.telkom.tracencare/com.telkom.tracencare.MainActivity}" drawable="satusehat" />
     <item component="ComponentInfo{com.telkom.tracencare/com.telkom.tracencare.ui.MainActivity}" drawable="satusehat" />
     <item component="ComponentInfo{com.telkomsel.telkomselcm/com.telkomsel.mytelkomsel.view.splash.SplashActivity}" drawable="my_telkomsel" />
@@ -3699,7 +3698,6 @@
     <item component="ComponentInfo{com.tencent.qqlivei18n/com.google.android.archive.ReactivateActivity}" drawable="we_tv" />
     <item component="ComponentInfo{com.tencent.qqlivei18n/com.ktcp.video.activity.MainActivity}" drawable="we_tv" />
     <item component="ComponentInfo{com.tencent.qqlivei18n/com.tencent.qqliveinternational.base.MainActivity}" drawable="we_tv" />
-    <item component="ComponentInfo{com.tencent.qqlivei18n/com.tencent.qqliveinternational.base.MainActivity}" drawable="wetv" />
     <item component="ComponentInfo{com.tencent.tmgp.bilibili.deadcells.mobile/com.bilibili.deadcells.mobile.SplashActivity}" drawable="dead_cells" />
     <item component="ComponentInfo{com.tencent.tmgp.pubgmhd/com.epicgames.ue4.SplashActivity}" drawable="pubg_mobile" />
     <item component="ComponentInfo{com.tencent.tmgp.sgame/com.putaolab.ptsdk.activity.PTMainActivity}" drawable="honor_of_kings" />
