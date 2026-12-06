@@ -4,6 +4,8 @@
     <category title="A" />
     <item drawable="ab_friends" />
     <item drawable="access_by_kai" />
+    <item drawable="accrescent" />
+    <item drawable="acode" />
     <item drawable="activity_launcher" />
     <item drawable="adidas_running" />
     <item drawable="adobe_express" />
@@ -24,6 +26,8 @@
     <item drawable="amaze" />
     <item drawable="amazon_shopping" />
     <item drawable="among_us" />
+    <item drawable="andropen_office" />
+    <item drawable="anicraft" />
     <item drawable="anki_droid" />
     <item drawable="antenna_pod" />
     <item drawable="anteraja" />
@@ -88,6 +92,7 @@
     <item drawable="bybit" />
     <item drawable="byond" />
     <category title="C" />
+    <item drawable="cadcraft" />
     <item drawable="call_of_duty" />
     <item drawable="cam_scanner" />
     <item drawable="candy_crush_saga" />
@@ -111,6 +116,7 @@
     <item drawable="cnn_indonesia" />
     <item drawable="cod_mobile" />
     <item drawable="coinbase_wallet" />
+    <item drawable="collabora_office" />
     <item drawable="color_note" />
     <item drawable="command_and_conquer_rivals" />
     <item drawable="concat" />
@@ -122,10 +128,12 @@
     <item drawable="dana" />
     <item drawable="dbank_pro" />
     <item drawable="dead_cells" />
+    <item drawable="deckcraft" />
     <item drawable="deep_l" />
     <item drawable="deep_seek" />
     <item drawable="deezer" />
     <item drawable="dentist" />
+    <item drawable="designcraft" />
     <item drawable="detik" />
     <item drawable="digital_korlantas" />
     <item drawable="discord" />
@@ -157,6 +165,7 @@
     <item drawable="easycash" />
     <item drawable="edge" />
     <item drawable="edits" />
+    <item drawable="effectcraft" />
     <item drawable="element" />
     <item drawable="elevenlabs" />
     <item drawable="ensu" />
@@ -179,6 +188,8 @@
     <item drawable="feeder" />
     <item drawable="fender_tune" />
     <item drawable="fennec" />
+    <item drawable="figcraft" />
+    <item drawable="filmcraft" />
     <item drawable="find_my_device" />
     <item drawable="firefox" />
     <item drawable="firefox_focus" />
@@ -189,6 +200,7 @@
     <item drawable="flick_reels" />
     <item drawable="flip" />
     <item drawable="floris_board" />
+    <item drawable="flow" />
     <item drawable="fluffy_chat" />
     <item drawable="fly_garuda" />
     <item drawable="football_league" />
@@ -264,6 +276,7 @@
     <item drawable="grab" />
     <item drawable="granny" />
     <item drawable="green_sm" />
+    <item drawable="gridcraft" />
     <item drawable="grok" />
     <category title="H" />
     <item drawable="hago" />
@@ -322,6 +335,7 @@
     <item drawable="jobstreet" />
     <item drawable="joox" />
     <item drawable="joplin" />
+    <item drawable="just_video_player" />
     <category title="K" />
     <item drawable="k9" />
     <item drawable="kahoot" />
@@ -344,7 +358,9 @@
     <item drawable="klik_film" />
     <item drawable="klik_indomaret" />
     <item drawable="ko_reader" />
+    <item drawable="koda" />
     <item drawable="kodi" />
+    <item drawable="komi_store" />
     <item drawable="komoot" />
     <item drawable="kompas" />
     <item drawable="koodo_reader" />
@@ -404,6 +420,8 @@
     <item drawable="mamikos" />
     <item drawable="maps" />
     <item drawable="markor" />
+    <item drawable="material_files" />
+    <item drawable="materialcraft" />
     <item drawable="max" />
     <item drawable="maxim" />
     <item drawable="mc_donalds" />
@@ -505,7 +523,9 @@
     <item drawable="olx" />
     <item drawable="ome_tv" />
     <item drawable="omi" />
+    <item drawable="omnitext" />
     <item drawable="open_camera" />
+    <item drawable="openapk" />
     <item drawable="openlib" />
     <item drawable="opera" />
     <item drawable="opera_mini" />
@@ -539,6 +559,7 @@
     <item drawable="paper_io2" />
     <item drawable="paxel" />
     <item drawable="pay_pal" />
+    <item drawable="pdfcraft" />
     <item drawable="pegadaian_digital" />
     <item drawable="peggle_blast" />
     <item drawable="penup" />
@@ -547,11 +568,14 @@
     <item drawable="phantom" />
     <item drawable="phoenix_browser" />
     <item drawable="phone_manager" />
+    <item drawable="photocraft" />
     <item drawable="picsart" />
     <item drawable="pine_drama" />
     <item drawable="pinhome" />
     <item drawable="pinterest" />
     <item drawable="pintu" />
+    <item drawable="pipepipe" />
+    <item drawable="pixel_player" />
     <item drawable="pixiv" />
     <item drawable="pizza_ready" />
     <item drawable="plants_vs_zombies" />
@@ -700,9 +724,12 @@
     <item drawable="soccer_superstar" />
     <item drawable="sofascore" />
     <item drawable="solar_system" />
+    <item drawable="solidcraft" />
     <item drawable="sound_cloud" />
+    <item drawable="soundcraft" />
     <item drawable="spotify" />
     <item drawable="spotube" />
+    <item drawable="squircle_ce" />
     <item drawable="star_maker" />
     <item drawable="star_walk_kids_2" />
     <item drawable="star_wars_galaxy_of_heroes" />
@@ -738,6 +765,7 @@
     <item drawable="tera_box" />
     <item drawable="termux" />
     <item drawable="terraria" />
+    <item drawable="texturecraft" />
     <item drawable="the_clear_quran" />
     <item drawable="the_sims_free_play" />
     <item drawable="theme_park" />
@@ -783,6 +811,7 @@
     <item drawable="urban_vpn" />
     <category title="V" />
     <item drawable="v_appstore" />
+    <item drawable="vectorcraft" />
     <item drawable="via_browser" />
     <item drawable="viber" />
     <item drawable="vidio" />
@@ -830,6 +859,7 @@
     <item drawable="winamp" />
     <item drawable="wink" />
     <item drawable="wondr" />
+    <item drawable="wordcraft" />
     <item drawable="worms_zone" />
     <item drawable="wps_office" />
     <item drawable="wuthering_waves" />
@@ -840,6 +870,7 @@
     <item drawable="x_share" />
     <item drawable="x_theme" />
     <item drawable="xbox" />
+    <item drawable="xed_editor" />
     <item drawable="xiaomi_community" />
     <item drawable="xos_launcher" />
     <item drawable="xtra" />
