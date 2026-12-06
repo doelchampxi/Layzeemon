@@ -2,6 +2,8 @@
 <resources>
     <color name="bg_ab_friends">#2E3138</color>
     <color name="bg_access_by_kai">#2E3138</color>
+    <color name="bg_accrescent">#2E3138</color>
+    <color name="bg_acode">#2E3138</color>
     <color name="bg_adidas_running">#2E3138</color>
     <color name="bg_adobe_express">#2E3138</color>
     <color name="bg_aegis">#2E3138</color>
@@ -21,6 +23,8 @@
     <color name="bg_amaze">#2E3138</color>
     <color name="bg_amazon_shopping">#2E3138</color>
     <color name="bg_among_us">#2E3138</color>
+    <color name="bg_andropen_office">#2E3138</color>
+    <color name="bg_anicraft">#2E3138</color>
     <color name="bg_anki_droid">#2E3138</color>
     <color name="bg_antenna_pod">#2E3138</color>
     <color name="bg_anteraja">#2E3138</color>
@@ -76,6 +80,7 @@
     <color name="bg_business_suite">#2E3138</color>
     <color name="bg_by_u">#2E3138</color>
     <color name="bg_byond">#2E3138</color>
+    <color name="bg_cadcraft">#2E3138</color>
     <color name="bg_call_of_duty">#2E3138</color>
     <color name="bg_cam_scanner">#2E3138</color>
     <color name="bg_candy_crush_saga">#2E3138</color>
@@ -97,6 +102,7 @@
     <color name="bg_claude">#2E3138</color>
     <color name="bg_cnn_indonesia">#2E3138</color>
     <color name="bg_cod_mobile">#2E3138</color>
+    <color name="bg_collabora_office">#2E3138</color>
     <color name="bg_color_note">#2E3138</color>
     <color name="bg_command_and_conquer_rivals">#2E3138</color>
     <color name="bg_conversations">#2E3138</color>
@@ -105,10 +111,12 @@
     <color name="bg_dana">#2E3138</color>
     <color name="bg_dbank_pro">#2E3138</color>
     <color name="bg_dead_cells">#2E3138</color>
+    <color name="bg_deckcraft">#2E3138</color>
     <color name="bg_deep_l">#2E3138</color>
     <color name="bg_deep_seek">#2E3138</color>
     <color name="bg_deezer">#2E3138</color>
     <color name="bg_dentist">#2E3138</color>
+    <color name="bg_designcraft">#2E3138</color>
     <color name="bg_detik">#2E3138</color>
     <color name="bg_digital_korlantas">#2E3138</color>
     <color name="bg_disney_plus">#2E3138</color>
@@ -136,6 +144,7 @@
     <color name="bg_easycash">#2E3138</color>
     <color name="bg_edge">#2E3138</color>
     <color name="bg_edits">#2E3138</color>
+    <color name="bg_effectcraft">#2E3138</color>
     <color name="bg_element">#2E3138</color>
     <color name="bg_elevenlabs">#2E3138</color>
         <color name="bg_ensu">#2E3138</color>
@@ -153,6 +162,8 @@
     <color name="bg_feeder">#2E3138</color>
     <color name="bg_fender_tune">#2E3138</color>
     <color name="bg_fennec">#2E3138</color>
+    <color name="bg_figcraft">#2E3138</color>
+    <color name="bg_filmcraft">#2E3138</color>
     <color name="bg_find_my_device">#2E3138</color>
     <color name="bg_fine_lock">#2E3138</color>
     <color name="bg_firefox">#2E3138</color>
@@ -162,6 +173,7 @@
     <color name="bg_flick_reels">#2E3138</color>
     <color name="bg_flip">#2E3138</color>
     <color name="bg_floris_board">#2E3138</color>
+    <color name="bg_flow">#2E3138</color>
     <color name="bg_fluffy_chat">#2E3138</color>
     <color name="bg_fly_garuda">#2E3138</color>
     <color name="bg_football_league">#2E3138</color>
@@ -235,6 +247,7 @@
     <color name="bg_grab">#2E3138</color>
     <color name="bg_granny">#2E3138</color>
     <color name="bg_green_sm">#2E3138</color>
+    <color name="bg_gridcraft">#2E3138</color>
     <color name="bg_hago">#2E3138</color>
     <color name="bg_halodoc">#2E3138</color>
     <color name="bg_hay_day">#2E3138</color>
@@ -288,6 +301,7 @@
     <color name="bg_jmo">#2E3138</color>
     <color name="bg_jobstreet">#2E3138</color>
     <color name="bg_joox">#2E3138</color>
+    <color name="bg_just_video_player">#2E3138</color>
     <color name="bg_k9">#2E3138</color>
     <color name="bg_kahoot">#2E3138</color>
     <color name="bg_kakao_page">#2E3138</color>
@@ -309,7 +323,9 @@
     <color name="bg_klik_film">#2E3138</color>
     <color name="bg_klik_indomaret">#2E3138</color>
     <color name="bg_ko_reader">#2E3138</color>
+    <color name="bg_koda">#2E3138</color>
     <color name="bg_kodi">#2E3138</color>
+    <color name="bg_komi_store">#2E3138</color>
     <color name="bg_komoot">#2E3138</color>
     <color name="bg_kompas">#2E3138</color>
         <color name="bg_koodo_reader">#2E3138</color>
@@ -357,6 +373,8 @@
     <color name="bg_mamikos">#2E3138</color>
     <color name="bg_maps">#2E3138</color>
     <color name="bg_markor">#2E3138</color>
+    <color name="bg_material_files">#2E3138</color>
+    <color name="bg_materialcraft">#2E3138</color>
     <color name="bg_max">#2E3138</color>
     <color name="bg_maxim">#2E3138</color>
     <color name="bg_mc_donalds">#2E3138</color>
@@ -443,7 +461,9 @@
     <color name="bg_olx">#2E3138</color>
     <color name="bg_ome_tv">#2E3138</color>
     <color name="bg_omi">#2E3138</color>
+    <color name="bg_omnitext">#2E3138</color>
     <color name="bg_open_camera">#2E3138</color>
+    <color name="bg_openapk">#2E3138</color>
         <color name="bg_openlib">#2E3138</color>
 <color name="bg_opera">#2E3138</color>
     <color name="bg_opera_mini">#2E3138</color>
@@ -475,6 +495,7 @@
     <color name="bg_paper_io2">#2E3138</color>
     <color name="bg_paxel">#2E3138</color>
     <color name="bg_pay_pal">#2E3138</color>
+    <color name="bg_pdfcraft">#2E3138</color>
     <color name="bg_pegadaian_digital">#2E3138</color>
     <color name="bg_peggle_blast">#2E3138</color>
     <color name="bg_penup">#2E3138</color>
@@ -482,10 +503,13 @@
     <color name="bg_perplexity">#2E3138</color>
     <color name="bg_phoenix_browser">#2E3138</color>
     <color name="bg_phone_manager">#2E3138</color>
+    <color name="bg_photocraft">#2E3138</color>
     <color name="bg_picsart">#2E3138</color>
     <color name="bg_pine_drama">#2E3138</color>
     <color name="bg_pinhome">#2E3138</color>
     <color name="bg_pinterest">#2E3138</color>
+    <color name="bg_pipepipe">#2E3138</color>
+    <color name="bg_pixel_player">#2E3138</color>
     <color name="bg_pixiv">#2E3138</color>
     <color name="bg_pizza_ready">#2E3138</color>
     <color name="bg_plants_vs_zombies">#2E3138</color>
@@ -626,8 +650,11 @@
     <color name="bg_soccer_superstar">#2E3138</color>
     <color name="bg_sofascore">#2E3138</color>
     <color name="bg_solar_system">#2E3138</color>
+    <color name="bg_solidcraft">#2E3138</color>
     <color name="bg_sound_cloud">#2E3138</color>
+    <color name="bg_soundcraft">#2E3138</color>
     <color name="bg_spotube">#2E3138</color>
+    <color name="bg_squircle_ce">#2E3138</color>
     <color name="bg_star_maker">#2E3138</color>
     <color name="bg_star_walk_kids_2">#2E3138</color>
     <color name="bg_star_wars_galaxy_of_heroes">#2E3138</color>
@@ -661,6 +688,7 @@
     <color name="bg_tera_box">#2E3138</color>
     <color name="bg_termux">#2E3138</color>
     <color name="bg_terraria">#2E3138</color>
+    <color name="bg_texturecraft">#2E3138</color>
     <color name="bg_the_clear_quran">#2E3138</color>
     <color name="bg_the_sims_free_play">#2E3138</color>
     <color name="bg_theme_park">#2E3138</color>
@@ -695,6 +723,7 @@
     <color name="bg_uniqlo">#2E3138</color>
     <color name="bg_uno">#2E3138</color>
     <color name="bg_v_appstore">#2E3138</color>
+    <color name="bg_vectorcraft">#2E3138</color>
     <color name="bg_via_browser">#2E3138</color>
     <color name="bg_viber">#2E3138</color>
     <color name="bg_vidio">#2E3138</color>
@@ -737,6 +766,7 @@
     <color name="bg_wild_rift">#2E3138</color>
     <color name="bg_wink">#2E3138</color>
     <color name="bg_wondr">#2E3138</color>
+    <color name="bg_wordcraft">#2E3138</color>
     <color name="bg_worms_zone">#2E3138</color>
     <color name="bg_wps_office">#2E3138</color>
     <color name="bg_wuthering_waves">#2E3138</color>
@@ -745,6 +775,7 @@
     <color name="bg_x_recorder">#2E3138</color>
     <color name="bg_x_share">#2E3138</color>
     <color name="bg_x_theme">#2E3138</color>
+    <color name="bg_xed_editor">#2E3138</color>
     <color name="bg_xiaomi_community">#2E3138</color>
     <color name="bg_xos_launcher">#2E3138</color>
     <color name="bg_xtra">#2E3138</color>
