@@ -3667,7 +3667,6 @@
     <AppIcon name="com.teamseries.lotus/com.teamseries.lotus.MainActivityVer2" image="netflix" />
     <AppIcon name="com.teamseries.lotus/com.teamseries.lotus.SplashActivity" image="netflix" />
     <AppIcon name="com.telkom.mwallet/com.linkaja.customer.MainActivity" image="link_aja" />
-    <AppIcon name="com.telkom.mwallet/com.linkaja.customer.MainActivity" image="linkaja" />
     <AppIcon name="com.telkom.tracencare/com.telkom.tracencare.MainActivity" image="satusehat" />
     <AppIcon name="com.telkom.tracencare/com.telkom.tracencare.ui.MainActivity" image="satusehat" />
     <AppIcon name="com.telkomsel.telkomselcm/com.telkomsel.mytelkomsel.view.splash.SplashActivity" image="my_telkomsel" />
@@ -3699,7 +3698,6 @@
     <AppIcon name="com.tencent.qqlivei18n/com.google.android.archive.ReactivateActivity" image="we_tv" />
     <AppIcon name="com.tencent.qqlivei18n/com.ktcp.video.activity.MainActivity" image="we_tv" />
     <AppIcon name="com.tencent.qqlivei18n/com.tencent.qqliveinternational.base.MainActivity" image="we_tv" />
-    <AppIcon name="com.tencent.qqlivei18n/com.tencent.qqliveinternational.base.MainActivity" image="wetv" />
     <AppIcon name="com.tencent.tmgp.bilibili.deadcells.mobile/com.bilibili.deadcells.mobile.SplashActivity" image="dead_cells" />
     <AppIcon name="com.tencent.tmgp.pubgmhd/com.epicgames.ue4.SplashActivity" image="pubg_mobile" />
     <AppIcon name="com.tencent.tmgp.sgame/com.putaolab.ptsdk.activity.PTMainActivity" image="honor_of_kings" />
