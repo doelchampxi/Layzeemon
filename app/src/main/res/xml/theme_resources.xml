@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Theme version="1">
+    <AppIcon name="InfinityLoop1309.NewPipeEnhanced/org.schabi.newpipe.MainActivity" image="pipepipe" />
     <AppIcon name="abc.smapi.gameloader/crc64e91f1276c636690c.LauncherActivity" image="stardew_valley" />
     <AppIcon name="abdelrahman.wifianalyzerpro/abdelrahman.wifianalyzerpro.MainActivity" image="wifi_analyzer" />
     <AppIcon name="ae.com.mcdonalds.delivery/sg.com.steria.mcdonalds.activity.home.StartupActivity" image="mc_donalds" />
@@ -16,6 +17,7 @@
     <AppIcon name="anddea.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity" image="you_tube_music" />
     <AppIcon name="anddea.youtube/anddea.youtube.morphe_original_1" image="you_tube" />
     <AppIcon name="anddea.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity" image="you_tube" />
+    <AppIcon name="app.accrescent.client/app.accrescent.client.ui.MainActivity" image="accrescent" />
     <AppIcon name="app.alextran.immich/app.alextran.immich.MainActivity" image="immich" />
     <AppIcon name="app.bpjs.mobile/io.flutter.embedding.android.FlutterFragmentActivity" image="mobile_jkn" />
     <AppIcon name="app.concat.editor/android.app.NativeActivity" image="concat" />
@@ -92,6 +94,7 @@
     <AppIcon name="app.morphe.manager/app.revanced.manager.MainActivity_Dark_2" image="morphe" />
     <AppIcon name="app.morphe.manager/app.revanced.manager.MainActivity_Dark_3" image="morphe" />
     <AppIcon name="app.morphe.manager/app.revanced.manager.MainActivity_Default" image="morphe" />
+    <AppIcon name="app.omnitext/app.omnitext.MainActivity" image="omnitext" />
     <AppIcon name="app.online.ethiopia.radio1/nemosofts.voxradio.activity.LauncherActivity" image="radio" />
     <AppIcon name="app.online.uganda.radio1/nemosofts.voxradio.activity.LauncherActivity" image="radio" />
     <AppIcon name="app.organicmaps.beta/app.organicmaps.DownloadResourcesActivity" image="organic_maps" />
@@ -951,6 +954,7 @@
     <AppIcon name="com.android.youtube.music.premium/com.google.android.apps.youtube.music.activities.MusicActivity" image="you_tube_music" />
     <AppIcon name="com.android.youtube.premium/com.android.youtube.premium.morphe_original_5" image="you_tube" />
     <AppIcon name="com.android.youtube.premium/com.google.android.youtube.app.honeycomb.Shell$HomeActivity" image="you_tube" />
+    <AppIcon name="com.andropenoffice/aoo.android.X11Activity" image="andropen_office" />
     <AppIcon name="com.angkorworld.note/com.angkorworld.memo.activities.MainActivity" image="samsung_notes" />
     <AppIcon name="com.ansangha.drchess/com.ansangha.drchess.GameActivity" image="chess" />
     <AppIcon name="com.antena3.ondaceroradio/com.antena3.ondaceroradio.ui.startup.splash.SplashActivity" image="radio" />
@@ -1024,6 +1028,22 @@
     <AppIcon name="com.aptition.z2.receiptcamera/com.aptition.z2.receiptcamera.MainActivity" image="pointillist" />
     <AppIcon name="com.armanmaurya.internetradio/com.armanmaurya.internetradio.MainActivity" image="radio" />
     <AppIcon name="com.armanmaurya.internetradio/com.armanmaurya.internetradio.ui.mobile.MobileActivity" image="radio" />
+    <AppIcon name="com.artcraft.anicraft/com.artcraft.anicraft.AniCraftActivity" image="anicraft" />
+    <AppIcon name="com.artcraft.cadcraft/com.artcraft.cadcraft.CadCraftActivity" image="cadcraft" />
+    <AppIcon name="com.artcraft.deckcraft/com.artcraft.deckcraft.DeckCraftActivity" image="deckcraft" />
+    <AppIcon name="com.artcraft.designcraft/com.artcraft.designcraft.DesignCraftActivity" image="designcraft" />
+    <AppIcon name="com.artcraft.effectcraft/com.artcraft.effectcraft.EffectCraftActivity" image="effectcraft" />
+    <AppIcon name="com.artcraft.figcraft/com.artcraft.figcraft.FigCraftActivity" image="figcraft" />
+    <AppIcon name="com.artcraft.filmcraft/com.artcraft.filmcraft.FilmCraftActivity" image="filmcraft" />
+    <AppIcon name="com.artcraft.gridcraft/com.artcraft.gridcraft.GridCraftActivity" image="gridcraft" />
+    <AppIcon name="com.artcraft.materialcraft/com.artcraft.materialcraft.MaterialCraftActivity" image="materialcraft" />
+    <AppIcon name="com.artcraft.pdfcraft/com.artcraft.pdfcraft.PdfCraftActivity" image="pdfcraft" />
+    <AppIcon name="com.artcraft.photocraft/com.artcraft.photocraft.PhotoCraftActivity" image="photocraft" />
+    <AppIcon name="com.artcraft.solidcraft/com.artcraft.solidcraft.SolidCraftActivity" image="solidcraft" />
+    <AppIcon name="com.artcraft.soundcraft/com.artcraft.soundcraft.SoundCraftActivity" image="soundcraft" />
+    <AppIcon name="com.artcraft.texturecraft/com.artcraft.texturecraft.TextureCraftActivity" image="texturecraft" />
+    <AppIcon name="com.artcraft.vectorcraft/com.artcraft.vectorcraft.VectorCraftActivity" image="vectorcraft" />
+    <AppIcon name="com.artcraft.wordcraft/com.artcraft.wordcraft.WordCraftActivity" image="wordcraft" />
     <AppIcon name="com.artem.scotepio/com.artem.scotepio.module_home.HomeActivityNew" image="loklok" />
     <AppIcon name="com.artem.scotepio/com.loklok.flash.android.MainActivity" image="loklok" />
     <AppIcon name="com.artem.scotepio/com.loklok.flash.android.module_home.HomeActivityNew" image="loklok" />
@@ -1150,6 +1170,7 @@
     <AppIcon name="com.bittorrent.client/com.bittorrent.app.main.MainActivity" image="bit_torrent" />
     <AppIcon name="com.bittorrent.client/com.bittorrent.client.EntryActivity" image="bit_torrent" />
     <AppIcon name="com.bittorrent.client/com.bittorrent.client.Main" image="bit_torrent" />
+    <AppIcon name="com.blacksquircle.ui/com.blacksquircle.ui.application.MainActivity" image="squircle_ce" />
     <AppIcon name="com.blackview.systemmanager/com.blackview.systemmanager.MainActivity" image="phone_manager" />
     <AppIcon name="com.blackview.wallpaper/com.blackview.wallpaper.activity.MainActivity" image="vivo_themes" />
     <AppIcon name="com.blackview.wallpaper/com.blackview.wallpaper.activity.SplashActivity" image="vivo_themes" />
@@ -1186,6 +1207,7 @@
     <AppIcon name="com.boost.universal.remote/com.boost.universal.remote.ui.SplashActivity" image="mi_remote" />
     <AppIcon name="com.bpjstku/com.bpjstku.presentation.splash.SplashscreenActivity" image="jmo" />
     <AppIcon name="com.brave.browser/com.google.android.apps.chrome.Main" image="brave" />
+    <AppIcon name="com.brouken.player/com.brouken.player.PlayerActivity" image="just_video_player" />
     <AppIcon name="com.bstar.intl/tv.danmaku.bili.MainActivityV2" image="bili_bili" />
     <AppIcon name="com.bstar.intl/tv.danmaku.bili.MainActivityV2" image="bstation" />
     <AppIcon name="com.bstar.intl/tv.danmaku.bili.ui.splash.SplashActivity" image="bili_bili" />
@@ -1284,6 +1306,8 @@
     <AppIcon name="com.cnvcs.chess/com.cnvcs.App" image="chess" />
     <AppIcon name="com.co.dominos/com.dominos.loadingscreen.InitialLaunchActivity" image="dominos_pizza" />
     <AppIcon name="com.codigames.idle.theme.park.tycoon/com.google.firebase.MessagingUnityPlayerActivity" image="theme_park" />
+    <AppIcon name="com.collabora.libreoffice.snapshot/org.libreoffice.androidapp.ui.LibreOfficeUIActivity" image="collabora_office" />
+    <AppIcon name="com.collabora.libreoffice/com.collabora.libreoffice.LibreOfficeMainActivity" image="collabora_office" />
     <AppIcon name="com.coloros.alarmclock/com.coloros.alarmclock.AlarmClock" image="oppo_clock" />
     <AppIcon name="com.coloros.alarmclock/com.oplus.alarmclock.AlarmClock" image="oppo_clock" />
     <AppIcon name="com.coloros.backuprestore/com.coloros.backuprestore.activity.BootActivity" image="oppo_clone_phone" />
@@ -1410,6 +1434,7 @@
     <AppIcon name="com.disneyplus.mea/com.hotstar.MainActivity" image="disney_plus" />
     <AppIcon name="com.disneyplus.ph/com.hotstar.MainActivity" image="disney_plus" />
     <AppIcon name="com.dj.quotepulse/com.dj.quotepulse.Icon0" image="whats_app" />
+    <AppIcon name="com.dkanada.openapk/com.dkanada.openapk.activities.MainActivity" image="openapk" />
     <AppIcon name="com.dkxqzbfkjt.pocketchess/com.unity3d.player.UnityPlayerActivity" image="chess" />
     <AppIcon name="com.dlg/com.duolingo.app.PreStreakSaver4Launcher" image="duolingo" />
     <AppIcon name="com.dlg/com.duolingo.app.StreakSaverLauncher2" image="duolingo" />
@@ -1693,6 +1718,9 @@
     <AppIcon name="com.fougerouse.cyrille.orangeboxremote/com.fougerouse.cyrille.orangeboxremote.MainActivity" image="mi_remote" />
     <AppIcon name="com.fourchars.lmpfree/gui.SplashScreenActivity3" image="radio" />
     <AppIcon name="com.fourchars.lmpfree/gui.SplashScreenActivity7" image="radio" />
+    <AppIcon name="com.foxdebug.acode/com.foxdebug.acode.MainActivity" image="acode" />
+    <AppIcon name="com.foxdebug.acodefree/com.foxdebug.acodefree.MainActivity" image="acode" />
+    <AppIcon name="com.foxdebug.acodefree/com.foxdebug.acodefree.MainActivityIconDefault" image="acode" />
     <AppIcon name="com.free.music.downloader.eron/com.kunminx.musipro34.K_WelcomeActivity" image="apple_music" />
     <AppIcon name="com.freemusic.offline.bus/com.project.gugu.music.ui.activity.SplashActivity" image="apple_music" />
     <AppIcon name="com.freereels.app/com.dramawave.app.splash.SplashActivity" image="free_reels" />
@@ -2406,6 +2434,7 @@
     <AppIcon name="com.looker.droidify.debug/com.looker.droidify.MainActivity" image="droidify" />
     <AppIcon name="com.looker.droidify/com.looker.droidify.MainActivity" image="droidify" />
     <AppIcon name="com.looker.droidify/com.looker.droidify.ui.activities.MainActivityX" image="neo_store" />
+    <AppIcon name="com.lostf1sh.pixelplayeross/com.lostf1sh.pixelplayeross.MainActivity" image="pixel_player" />
     <AppIcon name="com.lucian.musca.chess.analyzeyourchess/com.lucian.musca.chess.analyzeyourchess.MainActivity" image="chess" />
     <AppIcon name="com.lucian.musca.chess.engines/com.lucian.musca.chess.engines.MainActivity" image="chess" />
     <AppIcon name="com.lucian.musca.chess.puzzle/com.lucian.musca.chess.puzzle.PuzzleActivity" image="chess" />
@@ -3199,6 +3228,7 @@
     <AppIcon name="com.riotgames.mobile.leagueconnect/com.riotgames.mobile.leagueconnect.ui.MainActivity" image="riot_mobile" />
     <AppIcon name="com.riotgames.mobile.leagueconnect/com.riotgames.mobile.leagueconnect.ui.SplashActivity" image="riot_mobile" />
     <AppIcon name="com.risa.umbra/com.risa.umbra.module_home.HomeActivityNew" image="loklok" />
+    <AppIcon name="com.rk.xededitor/com.rk.activities.main.MainActivity" image="xed_editor" />
     <AppIcon name="com.roblox.client.samsunggalaxy/com.roblox.client.startup.ActivitySplash" image="roblox" />
     <AppIcon name="com.roblox.client.samsunggalaxy/com.roblox.client.startup.LauncherAliasClassic" image="roblox" />
     <AppIcon name="com.roblox.client.samsunggalaxy/com.roblox.client.startup.LauncherAliasMain" image="roblox" />
@@ -3729,6 +3759,7 @@
     <AppIcon name="com.theme.blackwhite/com.black.white.theme.activity.SplashActivity" image="vivo_themes" />
     <AppIcon name="com.theme.pocco.computer.theme/com.centsol.activities.SplashActivity" image="vivo_themes" />
     <AppIcon name="com.theme.vivos10.computer.theme/com.centsol.activities.SplashActivity" image="vivo_themes" />
+    <AppIcon name="com.theveloper.pixelplay/com.theveloper.pixelplay.MainActivity" image="pixel_player" />
     <AppIcon name="com.thisisglobal.player.xfm/com.thisisglobal.guacamole.main.views.SplashActivity" image="radio" />
     <AppIcon name="com.tiket.gits/com.tiket.gits.HomeSplashActivity" image="tiket_com" />
     <AppIcon name="com.tiktok.lite.go/com.ss.android.ugc.aweme.main.homepage.MainActivity" image="tik_tok_lite" />
@@ -4603,6 +4634,8 @@
     <AppIcon name="io.faceapp/io.faceapp.MainActivity" image="face_app" />
     <AppIcon name="io.faceapp/io.faceapp.MainActivityIconDefault" image="face_app" />
     <AppIcon name="io.faceapp/io.faceapp.MainActivityIconVariant4" image="face_app" />
+    <AppIcon name="io.github.aedev.flow/io.github.aedev.flow.IconFlowRed" image="flow" />
+    <AppIcon name="io.github.aedev.flow/io.github.aedev.flow.MainActivity" image="flow" />
     <AppIcon name="io.github.artcraftandroid.lightcraft/ai.storyteller.lightcraft.MainActivity" image="lightcraft" />
     <AppIcon name="io.github.forkmaintainers.iceraven/io.github.forkmaintainers.iceraven.App" image="iceraven" />
     <AppIcon name="io.github.forkmaintainers.iceraven/io.github.forkmaintainers.iceraven.AppGradientSunset" image="iceraven" />
@@ -4678,6 +4711,7 @@
     <AppIcon name="jp.pxv.android/jp.pxv.android.activity.HomeActivity" image="pixiv" />
     <AppIcon name="jp.pxv.android/jp.pxv.android.activity.RoutingActivity" image="pixiv" />
     <AppIcon name="jwtc.android.chess/jwtc.android.chess.start" image="chess" />
+    <AppIcon name="kodaforkustom.droidbeauty.pack/kodaforkustom.droidbeauty.pack.MainActivity" image="koda" />
     <AppIcon name="kr.co.rinasoft.yktime/kr.co.rinasoft.yktime.c2.LicenseCheckActivity" image="flip" />
     <AppIcon name="kr.co.rinasoft.yktime/kr.co.rinasoft.yktime.intro.IntroActivity" image="flip" />
     <AppIcon name="kz.slando/pl.olx.activities.OlxMainActivity" image="olx" />
@@ -4714,6 +4748,7 @@
     <AppIcon name="me.wangyw15.balatro/com.releasedata.ReleaseDataActivity.SplashActivityKing" image="balatro" />
     <AppIcon name="me.zepeto.main/me.zepeto.main.MainActivity" image="zepeto" />
     <AppIcon name="me.zepeto.main/zepeto.activity.ZepetoUnityPlayerActivity" image="zepeto" />
+    <AppIcon name="me.zhanghai.android.files/me.zhanghai.android.files.filelist.FileListActivity" image="material_files" />
     <AppIcon name="media.audioplayer.musicplayer/com.ijoysoft.music.activity.WelcomeActivity" image="apple_music" />
     <AppIcon name="media.mp3player.musicplayer/com.ijoysoft.music.activity.WelcomeActivity" image="apple_music" />
     <AppIcon name="media.music.mp3player.musicplayer/media.music.mp3player.musicplayer.ui.main.MainMPActivity" image="apple_music" />
@@ -5588,6 +5623,7 @@
     <AppIcon name="xiaomi.mi.tv.remote.xiaomismarttvremote/xiaomi.mi.tv.remote.xiaomismarttvremote.control.activities.SplashActivity" image="mi_remote" />
     <AppIcon name="yt.morphe.noname.exe/yt.morphe.noname.exe.morphe_black_2" image="morphe" />
     <AppIcon name="zank.remote/zank.remote.ActivityMusicController" image="mi_remote" />
+    <AppIcon name="zed.rainxch.githubstore/zed.rainxch.githubstore.MainActivity" image="komi_store" />
     <AppIcon name="zena.dominos/com.dominos.loadingscreen.InitialLaunchActivity" image="dominos_pizza" />
     <AppIcon name="zena.dominos/zena.dominos.MainActivity" image="dominos_pizza" />
     <AppIcon name="yuh.yuh.finelock/yuh.yuh.finelock.M" image="fine_lock" />
