@@ -1730,6 +1730,7 @@
     <item class="com.fsck.k9/com.fsck.k9.activity.MainActivity" name="k9" />
     <item class="com.fsck.k9/com.fsck.k9.activity.MessageCompose" name="k9" />
     <item class="com.fsck.k9/com.fsck.k9.activity.MessageList" name="k9" />
+    <item class="com.fsck.k9/net.thunderbird.app.common.MainActivity" name="k9" />
     <item class="com.fsilva.marcelo.lostminer/com.fsilva.marcelo.lostminer.LostMiner" name="minecraft" />
     <item class="com.fta.rctitv/com.fta.rctitv.ui.splashscreen.SplashScreenActivity" name="rcti_plus" />
     <item class="com.funbase.xradio/com.funbase.xradio.activity.SplashActivity" name="radio" />
