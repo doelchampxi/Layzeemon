@@ -593,10 +593,17 @@ public class Database extends SQLiteOpenHelper {
             return;
         }
 
-        final String inPart = "\"" + TextUtils.join("\", \"", drawableNames) + "\"";
+        if (drawableNames == null || drawableNames.isEmpty()) return;
 
-        mDatabase.get().mSQLiteDatabase.execSQL("DELETE FROM " + TABLE_BOOKMARKED_ICONS +
-                " WHERE " + KEY_NAME + " IN (" + inPart + ")");
+        StringBuilder placeholders = new StringBuilder();
+        for (int i = 0; i < drawableNames.size(); i++) {
+            if (i > 0) placeholders.append(", ");
+            placeholders.append("?");
+        }
+
+        mDatabase.get().mSQLiteDatabase.delete(TABLE_BOOKMARKED_ICONS,
+                KEY_NAME + " IN (" + placeholders + ")",
+                drawableNames.toArray(new String[0]));
     }
 
     public boolean isIconBookmarked(String drawableName) {
