@@ -668,6 +668,7 @@ public class LauncherHelper {
                 final Intent activityIntent = getActivity(context, launcherPackageName);
                 final Intent broadcastIntent = getBroadcast(context);
                 if (broadcastIntent != null) {
+                    broadcastIntent.setPackage(launcherPackageName);
                     context.sendBroadcast(broadcastIntent);
                 }
                 context.startActivity(activityIntent);
