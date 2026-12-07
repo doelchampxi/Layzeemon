@@ -88,7 +88,7 @@ public class ReportBugsHelper {
     public static File buildBrokenAppFilter(@NonNull Context context) {
         try {
             HashMap<String, String> activities = RequestHelper.getAppFilter(context, RequestHelper.Key.ACTIVITY);
-            File brokenAppFilter = new File(context.getCacheDir(), BROKEN_APPFILTER);
+            File brokenAppFilter = new File(RequestHelper.getSharedDir(context), BROKEN_APPFILTER);
             Writer writer = new BufferedWriter(new OutputStreamWriter(
                     new FileOutputStream(brokenAppFilter), StandardCharsets.UTF_8));
 
@@ -128,7 +128,7 @@ public class ReportBugsHelper {
             List<Icon> iconList = IconsHelper.getIconsList(context);
             List<Icon> icons = new ArrayList<>();
 
-            File brokenDrawables = new File(context.getCacheDir(), BROKEN_DRAWABLES);
+            File brokenDrawables = new File(RequestHelper.getSharedDir(context), BROKEN_DRAWABLES);
             Writer writer = new BufferedWriter(new OutputStreamWriter(
                     new FileOutputStream(brokenDrawables), StandardCharsets.UTF_8));
 
@@ -175,7 +175,7 @@ public class ReportBugsHelper {
     @Nullable
     public static File buildActivityList(@NonNull Context context) {
         try {
-            File activityList = new File(context.getCacheDir(), ACTIVITY_LIST);
+            File activityList = new File(RequestHelper.getSharedDir(context), ACTIVITY_LIST);
             Writer out = new BufferedWriter(new OutputStreamWriter(
                     new FileOutputStream(activityList), StandardCharsets.UTF_8));
 
@@ -220,7 +220,7 @@ public class ReportBugsHelper {
         try {
             if (stackTrace.isEmpty()) return null;
 
-            File crashLog = new File(context.getCacheDir(), CRASHLOG);
+            File crashLog = new File(RequestHelper.getSharedDir(context), CRASHLOG);
             String deviceInfo = DeviceHelper.getDeviceInfoForCrashReport(context);
             Writer out = new BufferedWriter(new OutputStreamWriter(
                     new FileOutputStream(crashLog), StandardCharsets.UTF_8));
