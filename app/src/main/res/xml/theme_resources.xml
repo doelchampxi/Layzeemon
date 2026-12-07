@@ -1730,6 +1730,7 @@
     <AppIcon name="com.fsck.k9/com.fsck.k9.activity.MainActivity" image="k9" />
     <AppIcon name="com.fsck.k9/com.fsck.k9.activity.MessageCompose" image="k9" />
     <AppIcon name="com.fsck.k9/com.fsck.k9.activity.MessageList" image="k9" />
+    <AppIcon name="com.fsck.k9/net.thunderbird.app.common.MainActivity" image="k9" />
     <AppIcon name="com.fsilva.marcelo.lostminer/com.fsilva.marcelo.lostminer.LostMiner" image="minecraft" />
     <AppIcon name="com.fta.rctitv/com.fta.rctitv.ui.splashscreen.SplashScreenActivity" image="rcti_plus" />
     <AppIcon name="com.funbase.xradio/com.funbase.xradio.activity.SplashActivity" image="radio" />
