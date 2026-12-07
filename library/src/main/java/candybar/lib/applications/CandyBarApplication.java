@@ -17,6 +17,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 
+import candybar.lib.BuildConfig;
 import candybar.lib.R;
 import candybar.lib.activities.CandyBarCrashReport;
 import candybar.lib.databases.Database;
@@ -72,7 +73,7 @@ public abstract class CandyBarApplication extends Application {
 
         // Enable or disable logging
         LogUtil.setLoggingTag(getString(R.string.app_name));
-        LogUtil.setLoggingEnabled(true);
+        LogUtil.setLoggingEnabled(BuildConfig.DEBUG);
 
         mConfiguration = onInit();
         mDrawableClass = getDrawableClass();
