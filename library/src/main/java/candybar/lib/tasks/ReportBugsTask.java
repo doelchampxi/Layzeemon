@@ -95,7 +95,7 @@ public class ReportBugsTask extends AsyncTaskBase {
                 File crashLog = ReportBugsHelper.buildCrashLog(mContext.get(), stackTrace);
                 if (crashLog != null) files.add(crashLog.toString());
 
-                mZipPath = FileHelper.createZip(files, new File(mContext.get().getCacheDir(),
+                mZipPath = FileHelper.createZip(files, new File(RequestHelper.getSharedDir(mContext.get()),
                         RequestHelper.getGeneratedZipName(ReportBugsHelper.REPORT_BUGS)));
                 return true;
             } catch (Exception e) {
@@ -127,9 +127,13 @@ public class ReportBugsTask extends AsyncTaskBase {
                 File zip = new File(mZipPath);
                 if (zip.exists()) {
                     Uri uri = getUriFromFile(mContext.get(), mContext.get().getPackageName(), zip);
-                    if (uri == null) uri = Uri.fromFile(zip);
-                    intent.putExtra(Intent.EXTRA_STREAM, uri);
-                    intent.setFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                    if (uri == null) {
+                        LogUtil.e("Unable to share bug report zip: FileProvider returned null for " + zip);
+                        Toast.makeText(mContext.get(), R.string.report_bugs_failed, Toast.LENGTH_LONG).show();
+                    } else {
+                        intent.putExtra(Intent.EXTRA_STREAM, uri);
+                        intent.setFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                    }
                 }
             }
 
