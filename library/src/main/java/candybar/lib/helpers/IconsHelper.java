@@ -245,7 +245,7 @@ public class IconsHelper {
                         private void handleResult(Bitmap bitmap) {
                             Intent intent = new Intent();
                             if (bitmap != null) {
-                                File file = new File(context.getCacheDir(), icon.getTitle() + ".png");
+                                File file = new File(RequestHelper.getSharedDir(context), icon.getTitle() + ".png");
                                 FileOutputStream outStream;
                                 try {
                                     outStream = new FileOutputStream(file);
@@ -254,10 +254,14 @@ public class IconsHelper {
                                     outStream.close();
 
                                     Uri uri = getUriFromFile(context, context.getPackageName(), file);
-                                    if (uri == null) uri = Uri.fromFile(file);
-                                    intent.putExtra(Intent.EXTRA_STREAM, uri);
-                                    intent.setData(uri);
-                                    intent.setFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                                    if (uri == null) {
+                                        LogUtil.e("Unable to share icon: FileProvider returned null for " + file);
+                                        bitmap = null;
+                                    } else {
+                                        intent.putExtra(Intent.EXTRA_STREAM, uri);
+                                        intent.setData(uri);
+                                        intent.setFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                                    }
                                 } catch (Exception | OutOfMemoryError e) {
                                     LogUtil.e(Log.getStackTraceString(e));
                                 }
