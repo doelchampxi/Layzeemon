@@ -6,6 +6,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
 import android.util.Log;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -193,9 +194,15 @@ public class IconRequestBuilderTask extends AsyncTaskBase {
             File zip = new File(CandyBarApplication.sZipPath);
             if (zip.exists()) {
                 Uri uri = FileHelper.getUriFromFile(mContext.get(), mContext.get().getPackageName(), zip);
-                if (uri == null) uri = Uri.fromFile(zip);
-                intent.putExtra(Intent.EXTRA_STREAM, uri);
-                intent.setFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                if (uri == null) {
+                    LogUtil.e("Unable to share icon request zip: FileProvider returned null for " + zip);
+                    if (mContext.get() != null) {
+                        Toast.makeText(mContext.get(), R.string.request_build_failed, Toast.LENGTH_LONG).show();
+                    }
+                } else {
+                    intent.putExtra(Intent.EXTRA_STREAM, uri);
+                    intent.setFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                }
             }
         }
 
