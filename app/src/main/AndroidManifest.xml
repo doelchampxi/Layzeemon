@@ -27,7 +27,8 @@
     <application
     tools:ignore="GoogleAppIndexingWarning,GoogleAppIndexingUrlError"
     android:name=".applications.LayzeeIconApp"
-    android:allowBackup="true"
+    android:networkSecurityConfig="@xml/network_config"
+    android:allowBackup="false"
     android:icon="@mipmap/ic_launcher"
    
     android:label="@string/app_name"
