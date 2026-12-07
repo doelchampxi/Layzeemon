@@ -13,6 +13,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.StringRes;
 
 import com.danimahardhika.android.helpers.core.ColorHelper;
+import com.danimahardhika.android.helpers.core.FileHelper;
 import com.danimahardhika.android.helpers.core.utils.LogUtil;
 import com.danimahardhika.android.helpers.permission.PermissionHelper;
 import com.danimahardhika.cafebar.CafeBar;
@@ -80,11 +81,12 @@ public class WallpaperDownloader {
                 .content(textRes)
                 .neutralText(R.string.open)
                 .onNeutral(cafeBar -> {
-                    Uri uri = Build.VERSION.SDK_INT >= Build.VERSION_CODES.N
-                            ? Uri.parse(target.toString())
-                            : Uri.fromFile(target);
+                    // Files outside the FileProvider paths cannot be shared;
+                    // fail closed instead of handing out a raw file:// URI.
+                    Uri uri = FileHelper.getUriFromFile(mContext, mContext.getPackageName(), target);
 
                     if (uri == null) {
+                        LogUtil.e("WallpaperDownloader: unable to share file " + target);
                         cafeBar.dismiss();
                         return;
                     }
