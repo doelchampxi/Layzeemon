@@ -1,15 +1,11 @@
 package candybar.lib.helpers;
 
-import static candybar.lib.helpers.DrawableHelper.getPackageIcon;
-import static candybar.lib.helpers.DrawableHelper.toBitmap;
 
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
-import android.graphics.Bitmap;
-import android.util.Base64;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
@@ -19,14 +15,11 @@ import com.afollestad.materialdialogs.MaterialDialog;
 import com.danimahardhika.android.helpers.core.TimeHelper;
 import com.danimahardhika.android.helpers.core.utils.LogUtil;
 
-import org.json.JSONException;
-import org.json.JSONObject;
 import org.xmlpull.v1.XmlPullParser;
 
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;
 import java.io.BufferedWriter;
-import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
@@ -40,7 +33,6 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
-import java.util.Objects;
 import java.util.regex.Matcher;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipOutputStream;
@@ -84,6 +76,36 @@ public class RequestHelper {
                 new SimpleDateFormat("dd_MM_yyyy_HH_mm_ss", Locale.ENGLISH)) + ".zip";
     }
 
+    /**
+     * Directory under the app cache where files meant to be shared with other
+     * apps (icon request zips, bug report zips, crash logs, icon PNGs) are
+     * written. This is the only cache subdirectory exposed by the
+     * FileProvider, so every shared file must live here.
+     */
+    @NonNull
+    public static File getSharedDir(@NonNull Context context) {
+        File sharedDir = new File(context.getCacheDir(), "shared");
+        if (!sharedDir.exists()) {
+            //noinspection ResultOfMethodCallIgnored
+            sharedDir.mkdirs();
+        }
+        return sharedDir;
+    }
+
+    /**
+     * Escapes an installed app's display name for safe interpolation into an
+     * XML comment. App labels are attacker-controlled, so a raw label could
+     * close the comment early and inject markup into the generated file.
+     */
+    private static String escapeXmlComment(@Nullable String text) {
+        if (text == null) return "";
+        return text.replace("&", "&amp;")
+                .replace("<", "&lt;")
+                .replace(">", "&gt;")
+                .replace("\"", "&quot;")
+                .replace("--", "");
+    }
+
     public static String fixNameForRequest(String name) {
         String normalized = Normalizer.normalize(name.toLowerCase(), Normalizer.Form.NFD);
 
@@ -97,6 +119,8 @@ public class RequestHelper {
                 .replaceAll("[.\"']", "")
                 .replaceAll("[ \\[\\]{}()=!/\\\\,?°|<>;:#~+*-]", "_")
                 .replaceAll("&", "_and_");
+
+        if (normalized.isEmpty()) normalized = "_";
 
         if (Character.isDigit(normalized.charAt(0))) normalized = "_" + normalized;
         normalized = normalized.replaceAll("_+", "_");
@@ -115,7 +139,7 @@ public class RequestHelper {
                 return null;
             }
 
-            File file = new File(context.getCacheDir().toString(), xmlType.getFileName());
+            File file = new File(getSharedDir(context), xmlType.getFileName());
             String UTF8 = "UTF8";
             Writer writer = new BufferedWriter(new OutputStreamWriter(
                     new FileOutputStream(file), UTF8));
@@ -130,127 +154,6 @@ public class RequestHelper {
             return file;
         } catch (IOException e) {
             LogUtil.e(Log.getStackTraceString(e));
-        }
-        return null;
-    }
-
-    public static String buildJsonForPacific(@NonNull List<Request> requests) {
-        StringBuilder sb = new StringBuilder();
-        boolean isFirst = true;
-
-        sb.append("{ \"components\": [\n");
-        for (Request request : requests) {
-            if (!isFirst) sb.append(",\n");
-            sb.append(String.format("{ \"name\": \"%s\", \"pkg\": \"%s\", \"componentInfo\": \"%s\", \"drawable\": \"%s\" }",
-                    request.getName(),
-                    request.getPackageName(),
-                    request.getActivity(),
-                    fixNameForRequest(request.getName())));
-            isFirst = false;
-        }
-        sb.append("]}");
-
-        return sb.toString();
-    }
-
-    public static String buildJsonForMyAP(@NonNull Context context, @NonNull List<Request> requests) {
-        StringBuilder sb = new StringBuilder();
-        boolean isFirst = true;
-
-        sb.append("{ \"projectUID\": \"ENTER UID\",");
-        sb.append("\"icons\" : [");
-        for (Request request : requests) {
-            Bitmap appBitmap = toBitmap(getPackageIcon(context, request.getActivity()));
-            ByteArrayOutputStream baos = new ByteArrayOutputStream();
-            assert appBitmap != null;
-            appBitmap.compress(Bitmap.CompressFormat.PNG, 100, baos);
-            String base64Icon = Base64.encodeToString(baos.toByteArray(), Base64.DEFAULT);
-
-            if (!isFirst) sb.append(",\n");
-            sb
-                    .append("\"name\": \"").append(request.getName()).append("\",")
-                    .append("\"packageName\": \"").append(request.getPackageName()).append("\",")
-                    .append("\"imageStr\": \"").append(base64Icon).append("\",")
-                    .append("\"activities\": [\"").append(request.getActivity()).append("\"]");
-            isFirst = false;
-        }
-        sb.append("]}");
-
-        return sb.toString();
-    }
-
-    public static String getRegularPacificApiKey(Context context) {
-        return context.getResources().getString(R.string.regular_request_pacific_api_key);
-    }
-
-    public static boolean isRegularPacificEnabled(Context context) {
-        return !context.getResources().getString(R.string.regular_request_method).isEmpty()
-                ? context.getResources().getString(R.string.regular_request_method).contentEquals("pacific")
-                // Use fallback method to check if pacific is enabled
-                : !getRegularPacificApiKey(context).isEmpty();
-    }
-
-    public static String getPremiumPacificApiKey(Context context) {
-        String pacificApiKey = context.getResources().getString(R.string.premium_request_pacific_api_key);
-        // Fallback to regular request's api key
-        if (pacificApiKey.isEmpty()) pacificApiKey = getRegularPacificApiKey(context);
-
-        return pacificApiKey;
-    }
-
-    public static boolean isPremiumPacificEnabled(Context context) {
-        return !context.getResources().getString(R.string.premium_request_method).isEmpty()
-                ? context.getResources().getString(R.string.premium_request_method).contentEquals("pacific")
-                // Fallback to regular request's method
-                : !context.getResources().getString(R.string.regular_request_method).isEmpty()
-                ? context.getResources().getString(R.string.regular_request_method).contentEquals("pacific")
-                // Use fallback method to check if pacific is enabled
-                : !getRegularPacificApiKey(context).isEmpty();
-    }
-
-    public static String sendPacificRequest(List<Request> requests, List<String> iconFiles, File directory, String apiKey) {
-        CandyBarApplication.getConfiguration().getAnalyticsHandler().logEvent(
-                "click",
-                new HashMap<>() {{
-                    put("section", "icon_request");
-                    put("action", "submit");
-                    put("item", "pacific");
-                    put("number_of_icons", requests.size());
-                }}
-        );
-        okhttp3.RequestBody okRequestBody = new okhttp3.MultipartBody.Builder()
-                .setType(okhttp3.MultipartBody.FORM)
-                .addFormDataPart("apps", buildJsonForPacific(requests))
-                .addFormDataPart("archive", "icons.zip", okhttp3.RequestBody.create(
-                        Objects.requireNonNull(getZipFile(iconFiles, directory.toString(), "icons.zip")),
-                        okhttp3.MediaType.parse("application/zip")))
-                .build();
-
-        okhttp3.Request okRequest = new okhttp3.Request.Builder()
-                .url("https://pacificmanager.app/v1/request")
-                .addHeader("TokenID", apiKey)
-                .addHeader("Accept", "application/json")
-                .addHeader("User-Agent", "afollestad/icon-request")
-                .post(okRequestBody)
-                .build();
-
-        okhttp3.OkHttpClient okHttpClient = new okhttp3.OkHttpClient();
-
-        try {
-            JSONObject responseJson;
-            try (okhttp3.Response response = okHttpClient.newCall(okRequest).execute()) {
-                boolean success = response.code() > 199 && response.code() < 300;
-                if (!success) {
-                    return "Unknown error.";
-                }
-                responseJson = new JSONObject(Objects.requireNonNull(response.body()).string());
-            }
-            if (responseJson.getString("status").equals("error")) {
-                return responseJson.getString("error");
-            }
-        } catch (IOException | JSONException ignoredException) {
-            LogUtil.e("PACIFIC_MANAGER: Error");
-            return "";
         }
         return null;
     }
@@ -561,7 +464,7 @@ public class RequestHelper {
             String fileName = request.getFileName() != null ? request.getFileName() : fixNameForRequest(request.getName());
             switch (this) {
                 case APPFILTER:
-                    return "\t<!-- " + request.getName() + " -->" +
+                    return "\t<!-- " + escapeXmlComment(request.getName()) + " -->" +
                             "\n" +
                             "\t" + context.getString(R.string.appfilter_item)
                             .replaceAll("\\{\\{component\\}\\}", Matcher.quoteReplacement(request.getActivity()))
@@ -570,14 +473,14 @@ public class RequestHelper {
                 case APPMAP:
                     String packageName = request.getPackageName() + "/";
                     String className = request.getActivity().replaceFirst(packageName, "");
-                    return "\t<!-- " + request.getName() + " -->" +
+                    return "\t<!-- " + escapeXmlComment(request.getName()) + " -->" +
                             "\n" +
                             "\t<item class=\"" + className + "\" name=\"" +
                             fileName +
                             "\"/>" +
                             "\n\n";
                 case THEME_RESOURCES:
-                    return "\t<!-- " + request.getName() + " -->" +
+                    return "\t<!-- " + escapeXmlComment(request.getName()) + " -->" +
                             "\n" +
                             "\t<AppIcon name=\"" + request.getActivity() + "\" image=\"" +
                             fileName +
