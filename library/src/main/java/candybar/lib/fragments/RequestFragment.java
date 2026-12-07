@@ -388,8 +388,6 @@ public class RequestFragment extends Fragment implements View.OnClickListener {
     private class RequestLoader extends AsyncTaskBase {
 
         private MaterialDialog dialog;
-        private boolean isPacific;
-        private String pacificApiKey;
         private boolean isCustom;
         private boolean isPremium;
         private String errorMessage;
@@ -399,13 +397,9 @@ public class RequestFragment extends Fragment implements View.OnClickListener {
             if (Preferences.get(requireActivity()).isPremiumRequest()) {
                 isPremium = true;
                 isCustom = RequestHelper.isPremiumCustomEnabled(requireActivity());
-                isPacific = RequestHelper.isPremiumPacificEnabled(requireActivity());
-                pacificApiKey = RequestHelper.getPremiumPacificApiKey(requireActivity());
             } else {
                 isPremium = false;
                 isCustom = RequestHelper.isRegularCustomEnabled(requireActivity());
-                isPacific = RequestHelper.isRegularPacificEnabled(requireActivity());
-                pacificApiKey = RequestHelper.getRegularPacificApiKey(requireActivity());
             }
 
             dialog = new MaterialDialog.Builder(requireActivity())
@@ -429,13 +423,13 @@ public class RequestFragment extends Fragment implements View.OnClickListener {
                     RequestFragment.sSelectedRequests = mAdapter.getSelectedItems();
                     List<Request> requests = mAdapter.getSelectedApps();
 
-                    File directory = requireActivity().getCacheDir();
+                    File directory = RequestHelper.getSharedDir(requireActivity());
                     List<String> files = new ArrayList<>();
 
                     for (Request request : requests) {
                         Drawable drawable = getPackageIcon(requireActivity(), request.getActivity());
                         String icon = IconsHelper.saveIcon(files, directory, drawable,
-                                isPacific ? request.getPackageName() : RequestHelper.fixNameForRequest(request.getName()),
+                                RequestHelper.fixNameForRequest(request.getName()),
                                 request::setFileName);
                         if (icon != null) files.add(icon);
                         if (isCustom) {
@@ -443,15 +437,7 @@ public class RequestFragment extends Fragment implements View.OnClickListener {
                         }
                     }
 
-                    if (isPacific) {
-                        errorMessage = RequestHelper.sendPacificRequest(requests, files, directory, pacificApiKey);
-                        if (errorMessage == null) {
-                            for (Request request : requests) {
-                                Database.get(requireActivity()).addRequest(null, request);
-                            }
-                        }
-                        return errorMessage == null;
-                    } else if (isCustom) {
+                    if (isCustom) {
                         errorMessage = RequestHelper.sendCustomRequest(requests, isPremium);
                         if (errorMessage == null) {
                             for (Request request : requests) {
@@ -510,8 +496,8 @@ public class RequestFragment extends Fragment implements View.OnClickListener {
             dialog = null;
 
             if (ok) {
-                if (isPacific || isCustom) {
-                    int toastText = isPacific ? R.string.request_pacific_success : R.string.request_custom_success;
+                if (isCustom) {
+                    int toastText = R.string.request_custom_success;
                     Toast.makeText(getActivity(), toastText, Toast.LENGTH_LONG).show();
                     ((RequestListener) getActivity()).onRequestBuilt(null, IntentChooserFragment.ICON_REQUEST);
                 } else {
@@ -521,8 +507,8 @@ public class RequestFragment extends Fragment implements View.OnClickListener {
                 mAdapter.resetSelectedItems();
                 if (mMenuItem != null) mMenuItem.setIcon(R.drawable.ic_toolbar_select_all);
             } else {
-                if (isPacific || isCustom) {
-                    int content = isPacific ? R.string.request_pacific_error : R.string.request_custom_error;
+                if (isCustom) {
+                    int content = R.string.request_custom_error;
                     new MaterialDialog.Builder(getActivity())
                             .typeface(TypefaceHelper.getMedium(getActivity()), TypefaceHelper.getRegular(getActivity()))
                             .content(content, "\"" + errorMessage + "\"")
