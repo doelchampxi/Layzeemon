@@ -209,8 +209,6 @@ public class SettingsFragment extends Fragment {
     private class PremiumRequestRebuilder extends AsyncTaskBase {
 
         private MaterialDialog dialog;
-        private boolean isPacific;
-        private String pacificApiKey;
         private boolean isCustom;
         private boolean isPremium;
         private List<Request> requests;
@@ -218,8 +216,6 @@ public class SettingsFragment extends Fragment {
 
         @Override
         protected void preRun() {
-            isPacific = RequestHelper.isPremiumPacificEnabled(requireActivity());
-            pacificApiKey = RequestHelper.getPremiumPacificApiKey(requireActivity());
             isCustom = RequestHelper.isPremiumCustomEnabled(requireActivity());
             isPremium = true;
 
@@ -240,7 +236,7 @@ public class SettingsFragment extends Fragment {
             if (!isCancelled()) {
                 try {
                     Thread.sleep(1);
-                    File directory = requireActivity().getCacheDir();
+                    File directory = RequestHelper.getSharedDir(requireActivity());
                     requests = Database.get(requireActivity()).getPremiumRequest(null);
                     if (requests.isEmpty()) return true;
 
@@ -249,7 +245,7 @@ public class SettingsFragment extends Fragment {
                     for (Request request : requests) {
                         Drawable drawable = getPackageIcon(requireActivity(), request.getActivity());
                         String icon = IconsHelper.saveIcon(files, directory, drawable,
-                                isPacific ? request.getPackageName() : RequestHelper.fixNameForRequest(request.getName()),
+                                RequestHelper.fixNameForRequest(request.getName()),
                                 request::setFileName);
                         if (icon != null) files.add(icon);
                         if (isCustom) {
@@ -257,16 +253,7 @@ public class SettingsFragment extends Fragment {
                         }
                     }
 
-                    if (isPacific) {
-                        errorMessage = RequestHelper.sendPacificRequest(requests, files, directory, pacificApiKey);
-                        if (errorMessage == null) {
-                            for (Request request : requests) {
-                                Database.get(requireActivity()).addRequest(null, request);
-                                Database.get(requireActivity()).addPremiumRequest(null, request);
-                            }
-                        }
-                        return errorMessage == null;
-                    } else if (isCustom) {
+                    if (isCustom) {
                         errorMessage = RequestHelper.sendCustomRequest(requests, isPremium);
                         if (errorMessage == null) {
                             for (Request request : requests) {
@@ -320,8 +307,8 @@ public class SettingsFragment extends Fragment {
                     return;
                 }
 
-                if (isPacific || isCustom) {
-                    int toastText = isPacific ? R.string.request_pacific_success : R.string.request_custom_success;
+                if (isCustom) {
+                    int toastText = R.string.request_custom_success;
                     Toast.makeText(getActivity(), toastText, Toast.LENGTH_LONG).show();
                     ((RequestListener) getActivity()).onRequestBuilt(null, IntentChooserFragment.REBUILD_ICON_REQUEST);
                 } else {
