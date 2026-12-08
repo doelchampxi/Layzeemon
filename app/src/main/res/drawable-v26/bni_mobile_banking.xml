@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_bni_mobile_banking" />
+    <foreground android:drawable="@drawable/bni_mobile_banking_fg" />
+    <monochrome android:drawable="@drawable/bni_mobile_banking_fgm" />
+</adaptive-icon>
