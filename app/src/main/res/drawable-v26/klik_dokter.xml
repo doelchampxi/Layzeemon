@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_klik_dokter" />
+    <foreground android:drawable="@drawable/klik_dokter_fg" />
+    <monochrome android:drawable="@drawable/klik_dokter_fgm" />
+</adaptive-icon>
