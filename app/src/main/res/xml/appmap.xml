@@ -4769,6 +4769,7 @@
     <item class="es.rtve.playradio/es.rtve.playradio.Activity.SplashActivity_" name="radio" />
     <item class="eu.darken.sdmse/com.google.android.archive.ReactivateActivity" name="sd_maid_se" />
     <item class="eu.darken.sdmse/eu.darken.sdmse.main.ui.MainActivity" name="sd_maid_se" />
+    <item class="eu.faircode.email/eu.faircode.email.ActivityMain" name="fairemail" />
     <item class="eu.faircode.netguard/eu.faircode.netguard.ActivityMain" name="net_guard" />
     <item class="eu.inmite.lag.radio.frekvence1/eu.inmite.lag.radio.evropa2.MainActivity" name="radio" />
     <item class="eu.siacs.conversations/eu.siacs.conversations.ui.ConversationActivity" name="conversations" />
