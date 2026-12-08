@@ -1485,7 +1485,7 @@
     <AppIcon name="com.dbank.mobile/com.danamon.mobile.MainActivity" image="dbank_pro" />
     <AppIcon name="com.dd3boh.outertune/com.dd3boh.outertune.MainActivity" image="outer_tune" />
     <AppIcon name="com.debank.rabbymobile/com.debank.rabbymobile.MainActivity" image="rabby" />
-    <AppIcon name="com.debank.rabbymobile/com.google.android.archive.ReactivateActivity" image="rabby_wallet" />
+    <AppIcon name="com.debank.rabbymobile/com.google.android.archive.ReactivateActivity" image="rabby" />
     <AppIcon name="com.deckerth.thomas.foobarremotecontroller2/com.deckerth.thomas.foobarremotecontroller2.TitleDetailHostActivity" image="mi_remote" />
     <AppIcon name="com.deckerth.thomas.foobarremotecontroller2/com.deckerth.thomas.foobarremotecontroller2.ui.MainActivity" image="mi_remote" />
     <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity" image="deep_l" />
