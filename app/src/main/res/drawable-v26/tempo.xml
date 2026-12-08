@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_tempo" />
+    <foreground android:drawable="@drawable/tempo_fg" />
+    <monochrome android:drawable="@drawable/tempo_fgm" />
+</adaptive-icon>
