@@ -3833,48 +3833,33 @@
     <item class="com.twitter.android.lite/com.twitter.android.lite.BrowserActivity" name="twitter" />
     <item class="com.twitter.android.lite/com.twitter.android.lite.LauncherActivity" name="twitter" />
     <item class="com.twitter.android.lite/com.twitter.android.lite.TwitterLiteActivity" name="twitter" />
+    <item class="com.twitter.android/app.morphe.extension.twitter.appicon89" name="x" />
+    <item class="com.twitter.android/app.revanced.extension.twitter.appicon26" name="x" />
     <item class="com.twitter.android/com.example.nm.TwitterLauncherMainActivity" name="x" />
-    <item class="com.twitter.android/com.example.nm.TwitterLauncherMainActivity" name="twitter" />
+    <item class="com.twitter.android/com.google.android.archive.ReactivateActivity" name="x" />
     <item class="com.twitter.android/com.twitter.android.LoginActivity" name="x" />
-    <item class="com.twitter.android/com.twitter.android.LoginActivity" name="twitter" />
     <item class="com.twitter.android/com.twitter.android.MainActivity" name="x" />
-    <item class="com.twitter.android/com.twitter.android.MainActivity" name="twitter" />
     <item class="com.twitter.android/com.twitter.android.StartActivity" name="x" />
-    <item class="com.twitter.android/com.twitter.android.StartActivity" name="twitter" />
     <item class="com.twitter.android/com.twitter.android.stub.MainActivity" name="x" />
-    <item class="com.twitter.android/com.twitter.android.stub.MainActivity" name="twitter" />
     <item class="com.twitter.android/com.twitter.applib.StartActivity" name="x" />
-    <item class="com.twitter.android/com.twitter.applib.StartActivity" name="twitter" />
+    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon1" name="x" />
     <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon10" name="x" />
-    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon10" name="twitter" />
     <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon11" name="x" />
-    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon11" name="twitter" />
     <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon12" name="x" />
-    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon12" name="twitter" />
     <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon13" name="x" />
-    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon13" name="twitter" />
     <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon14" name="x" />
-    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon14" name="twitter" />
     <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon2" name="x" />
-    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon2" name="twitter" />
+    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon25" name="x" />
     <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon3" name="x" />
-    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon3" name="twitter" />
     <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon4" name="x" />
-    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon4" name="twitter" />
     <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon5" name="x" />
-    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon5" name="twitter" />
     <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon6" name="x" />
-    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon6" name="twitter" />
     <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon7" name="x" />
-    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon7" name="twitter" />
     <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon8" name="x" />
-    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon8" name="twitter" />
     <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.seasonal_icon20" name="x" />
-    <item class="com.twitter.android/com.twitter.subscriptions.appicon.implementation.seasonal_icon20" name="twitter" />
     <item class="com.twitter.android/com.x.android.main.MainActivity" name="x" />
-    <item class="com.twitter.android/com.x.android.main.MainActivity" name="twitter" />
+    <item class="com.twitter.android/com.x.appicon.icon10" name="x" />
     <item class="com.twitter.android/com.yrwl.admanager.bytedance.SplashActivity" name="x" />
-    <item class="com.twitter.android/com.yrwl.admanager.bytedance.SplashActivity" name="twitter" />
     <item class="com.twitter.androie/com.twitter.androie.StartActivity" name="x" />
     <item class="com.twostar.flickchess/com.unity3d.player.UnityPlayerActivity" name="chess" />
     <item class="com.ubisoft.uplay/com.ubisoft.uplay.MainProxyActivity" name="ubisoft_connect" />
