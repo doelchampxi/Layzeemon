@@ -1485,7 +1485,6 @@
     <item component="ComponentInfo{com.dbank.mobile/com.danamon.mobile.MainActivity}" drawable="dbank_pro" />
     <item component="ComponentInfo{com.dd3boh.outertune/com.dd3boh.outertune.MainActivity}" drawable="outer_tune" />
     <item component="ComponentInfo{com.debank.rabbymobile/com.debank.rabbymobile.MainActivity}" drawable="rabby" />
-    <item component="ComponentInfo{com.debank.rabbymobile/com.debank.rabbymobile.MainActivity}" drawable="rabby_wallet" />
     <item component="ComponentInfo{com.debank.rabbymobile/com.google.android.archive.ReactivateActivity}" drawable="rabby_wallet" />
     <item component="ComponentInfo{com.deckerth.thomas.foobarremotecontroller2/com.deckerth.thomas.foobarremotecontroller2.TitleDetailHostActivity}" drawable="mi_remote" />
     <item component="ComponentInfo{com.deckerth.thomas.foobarremotecontroller2/com.deckerth.thomas.foobarremotecontroller2.ui.MainActivity}" drawable="mi_remote" />
