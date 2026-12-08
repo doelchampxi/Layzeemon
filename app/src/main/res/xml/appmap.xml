@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appmap>
     <item class="InfinityLoop1309.NewPipeEnhanced/org.schabi.newpipe.MainActivity" name="pipepipe" />
+    <item class="InfinityLoop1309.NewPipeEnhanced/project.pipepipe.app.MainActivity" name="pipepipe" />
     <item class="abc.smapi.gameloader/crc64e91f1276c636690c.LauncherActivity" name="stardew_valley" />
     <item class="abdelrahman.wifianalyzerpro/abdelrahman.wifianalyzerpro.MainActivity" name="wifi_analyzer" />
     <item class="ae.com.mcdonalds.delivery/sg.com.steria.mcdonalds.activity.home.StartupActivity" name="mc_donalds" />
@@ -11,11 +12,19 @@
     <item class="air.com.gambitbooks.chessstudio/air.com.gambitbooks.chessstudio.MainActivity" name="chess" />
     <item class="air.com.ubisoft.brawl.halla.platform.fighting.action.pvp/air.com.ubisoft.brawl.halla.platform.fighting.action.pvp.AIRAppEntry" name="brawlhalla" />
     <item class="air.com.ubisoft.brawl.halla.platform.fighting.action.pvp/air.com.ubisoft.brawl.halla.platform.fighting.action.pvp.AppEntry" name="brawlhalla" />
+    <item class="air.com.ubisoft.brawl.halla.platform.fighting.action.pvp/com.bmgame.install.mount" name="brawlhalla" />
     <item class="ajaib.co.id/ajaib.co.id.pages.splash.SplashActivity" name="ajaib" />
     <item class="am.radio10.app/com.tadevel.mediaapp.MainActivity" name="radio" />
     <item class="an1.Roblox.installer/com.aefyr.sai.ui.activities.MainActivity" name="roblox" />
+    <item class="anddea.youtube.music/anddea.youtube.music.morphe_original_1" name="you_tube_music" />
+    <item class="anddea.youtube.music/anddea.youtube.music.morphe_revancify_blue_3" name="you_tube_music" />
     <item class="anddea.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity" name="you_tube_music" />
     <item class="anddea.youtube/anddea.youtube.morphe_original_1" name="you_tube" />
+    <item class="anddea.youtube/anddea.youtube.morphe_revancify_blue_1" name="you_tube" />
+    <item class="anddea.youtube/anddea.youtube.morphe_revancify_blue_3" name="you_tube" />
+    <item class="anddea.youtube/anddea.youtube.morphe_youtube_1" name="you_tube" />
+    <item class="anddea.youtube/anddea.youtube.morphe_youtube_black_3" name="you_tube" />
+    <item class="anddea.youtube/com.google.android.youtube.app.honeycomb.Shell" name="you_tube" />
     <item class="anddea.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity" name="you_tube" />
     <item class="app.accrescent.client/app.accrescent.client.ui.MainActivity" name="accrescent" />
     <item class="app.alextran.immich/app.alextran.immich.MainActivity" name="immich" />
@@ -42,17 +51,23 @@
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_black_2" name="morphe" />
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_black_3" name="morphe" />
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_black_4" name="morphe" />
+    <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_black_5" name="morphe" />
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_custom_1" name="you_tube_music" />
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_custom_5" name="you_tube_music" />
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_dark_1" name="morphe" />
+    <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_dark_2" name="morphe" />
+    <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_dark_3" name="morphe" />
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_dark_5" name="morphe" />
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_light_1" name="morphe" />
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_original_1" name="you_tube_music" />
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_original_2" name="you_tube_music" />
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_original_3" name="you_tube_music" />
+    <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_original_4" name="you_tube_music" />
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_original_5" name="you_tube_music" />
+    <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_play_2" name="you_tube_music" />
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_play_3" name="you_tube_music" />
     <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_play_black_1" name="you_tube_music" />
+    <item class="app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_play_black_2" name="you_tube_music" />
     <item class="app.morphe.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity" name="you_tube_music" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_black_1" name="morphe" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_black_2" name="morphe" />
@@ -60,11 +75,16 @@
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_black_4" name="morphe" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_black_5" name="morphe" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_custom_1" name="you_tube" />
+    <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_custom_2" name="you_tube" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_custom_5" name="you_tube" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_dark_1" name="morphe" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_dark_2" name="morphe" />
+    <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_dark_3" name="morphe" />
+    <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_dark_4" name="morphe" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_light_1" name="morphe" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_light_2" name="morphe" />
+    <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_light_3" name="morphe" />
+    <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_light_4" name="morphe" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_original_1" name="you_tube" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_original_2" name="you_tube" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_original_3" name="you_tube" />
@@ -73,6 +93,7 @@
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_play_1" name="you_tube" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_play_2" name="you_tube" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_play_3" name="you_tube" />
+    <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_play_4" name="you_tube" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_play_black_1" name="you_tube" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_play_black_2" name="you_tube" />
     <item class="app.morphe.android.youtube/app.morphe.android.youtube.morphe_play_black_3" name="you_tube" />
@@ -103,15 +124,22 @@
     <item class="app.organicmaps/app.organicmaps.DownloadResourcesActivity" name="organic_maps" />
     <item class="app.organicmaps/com.mapswithme.maps.DownloadResourcesActivity" name="organic_maps" />
     <item class="app.phantom/app.phantom.MainActivity" name="phantom" />
+    <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_minimal_1" name="you_tube_music" />
+    <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_minimal_2" name="you_tube_music" />
     <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_original_1" name="you_tube_music" />
     <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_original_2" name="you_tube_music" />
     <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_original_3" name="you_tube_music" />
     <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_original_4" name="you_tube_music" />
+    <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_rounded_1" name="you_tube_music" />
     <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_rounded_2" name="you_tube_music" />
     <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_rounded_4" name="you_tube_music" />
     <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_scaled_1" name="you_tube_music" />
+    <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_scaled_2" name="you_tube_music" />
+    <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_scaled_3" name="you_tube_music" />
+    <item class="app.revanced.android.apps.youtube.music/app.revanced.android.apps.youtube.music.revanced_scaled_4" name="you_tube_music" />
     <item class="app.revanced.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity" name="you_tube_music" />
     <item class="app.revanced.android.gms/org.microg.gms.ui.MainSettingsActivity" name="micro_gre" />
+    <item class="app.revanced.android.gms/org.microg.gms.ui.SettingsActivity" name="micro_gre" />
     <item class="app.revanced.android.gms/org.microg.gms.ui.SettingsActivityLauncher" name="micro_gre" />
     <item class="app.revanced.android.photos/com.google.android.apps.photos.home.HomeActivity" name="google_photos" />
     <item class="app.revanced.android.youtube/app.revanced.android.youtube.morphe_original_1" name="you_tube" />
@@ -127,6 +155,7 @@
     <item class="app.revanced.android.youtube/app.revanced.android.youtube.revanced_rounded_2" name="you_tube" />
     <item class="app.revanced.android.youtube/app.revanced.android.youtube.revanced_rounded_3" name="you_tube" />
     <item class="app.revanced.android.youtube/app.revanced.android.youtube.revanced_rounded_4" name="you_tube" />
+    <item class="app.revanced.android.youtube/app.revanced.android.youtube.revanced_rounded_5" name="you_tube" />
     <item class="app.revanced.android.youtube/app.revanced.android.youtube.revanced_scaled_1" name="you_tube" />
     <item class="app.revanced.android.youtube/app.revanced.android.youtube.revanced_scaled_2" name="you_tube" />
     <item class="app.revanced.android.youtube/app.revanced.android.youtube.revanced_scaled_3" name="you_tube" />
@@ -134,10 +163,38 @@
     <item class="app.revanced.android.youtube/com.google.android.youtube.app.honeycomb.Shell" name="you_tube" />
     <item class="app.revanced.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity" name="you_tube" />
     <item class="app.revanced.android.youtube/com.google.android.youtube.app.honeycomb.ShellHomeActivity" name="you_tube" />
+    <item class="app.revanced.android.youtube/com.min.n.MainActivity" name="you_tube" />
     <item class="app.revenge.manager/app.revenge.manager.ui.activity.MainActivity" name="revenge_manager" />
+    <item class="app.revenge.manager/dev.beefers.vendetta.manager.ui.activity.MainActivity" name="revenge_manager" />
+    <item class="app.revenge/com.discord.main.MainAngry" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainBeanie" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainBlurpleTwilight" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainBlush" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainBrandDark" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainCamo" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainCherryBlossom" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainCircuit" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainColorWave" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainController" name="revenge" />
     <item class="app.revenge/com.discord.main.MainDefault" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainGalaxy" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainGaming" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainHoloWaves" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainInRainbows" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainManga" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainMatteDark" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainMatteLight" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainMidnightPrism" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainMushroom" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainPastel" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainPirate" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainSunset" name="revenge" />
+    <item class="app.revenge/com.discord.main.MainY2K" name="revenge" />
+    <item class="app.rex.android.youtube/com.google.android.youtube.app.honeycomb.Shell" name="you_tube" />
     <item class="app.rex.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity" name="you_tube" />
+    <item class="app.rvx.android.apps.youtube.music/app.rvx.android.apps.youtube.music.revanced_original_1" name="you_tube_music" />
     <item class="app.rvx.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity" name="you_tube_music" />
+    <item class="app.rvx.android.youtube/app.rvx.android.youtube.morphe_black_1" name="you_tube" />
     <item class="app.rvx.android.youtube/com.google.android.youtube.app.honeycomb.Shell" name="you_tube" />
     <item class="app.rvx.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity" name="you_tube" />
     <item class="app.rvx.android.youtube/com.google.android.youtube.app.honeycomb.ShellHomeActivity" name="you_tube" />
@@ -176,6 +233,7 @@
     <item class="brobata.physiboard/brobata.physiboard.MainActivity" name="termux" />
     <item class="bt.hc.huge.clock/bt.hc.huge.clock.SplashScreen" name="icon_8_ball_pool" />
     <item class="by.mc.dominos.com/by.mc.dominos.com.Dominos" name="dominos_pizza" />
+    <item class="by.mc.dominos.com/com.example.dominos_pizza_baltic.MainActivity" name="dominos_pizza" />
     <item class="ca.dominospizza/com.dominos.loadingscreen.HomeActivity" name="dominos_pizza" />
     <item class="ca.dominospizza/com.dominos.loadingscreen.InitialLaunchActivity" name="dominos_pizza" />
     <item class="ca.radioplayer.android/ca.radioplayer.android.IntroActivity" name="radio" />
@@ -183,10 +241,12 @@
     <item class="camerawatchcontroller.remoteecamerawear.cameracontrollerfromwatch/camerawatchcontroller.remoteecamerawear.cameracontrollerfromwatch.activity.SplashActivity" name="mi_remote" />
     <item class="camscanner.pdf.pro/camscanner.pdf.pro.DocMakerActivity" name="cam_scanner" />
     <item class="cc.honista.app/com.app.launcher_26" name="instagram" />
+    <item class="cc.honista.app/com.instagram.android.activity.MainTabActivity1" name="instagram" />
     <item class="center.streaming.uvb/com.radiotochka.app.ui.activities.MainActivity" name="radio" />
     <item class="ch.deletescape.lawnchair.ci/ch.deletescape.lawnchair.LawnchairLauncher" name="lawnchair" />
     <item class="ch.deletescape.lawnchair.ci/ch.deletescape.lawnchair.settings.ui.SettingsLauncherActivity" name="lawnchair" />
     <item class="ch.deletescape.lawnchair.dev/ch.deletescape.lawnchair.LawnchairLauncher" name="lawnchair" />
+    <item class="ch.deletescape.lawnchair.dev/ch.deletescape.lawnchair.settings.ui.SettingsLauncherActivity" name="lawnchair" />
     <item class="ch.deletescape.lawnchair.plah/app.lawnchair.LawnchairLauncher" name="lawnchair" />
     <item class="ch.deletescape.lawnchair.plah/ch.deletescape.lawnchair.Launcher" name="lawnchair" />
     <item class="ch.deletescape.lawnchair.plah/ch.deletescape.lawnchair.LawnchairLauncher" name="lawnchair" />
@@ -199,7 +259,11 @@
     <item class="ch.protonmail.android/ch.protonmail.android.activities.SplashActivity" name="proton_mail" />
     <item class="ch.protonmail.android/ch.protonmail.android.mailbox.presentation.MailboxActivity" name="proton_mail" />
     <item class="ch.protonmail.android/ch.protonmail.android.mailbox.presentation.ui.MailboxActivity" name="proton_mail" />
+    <item class="ch.protonvpn.android/.RoutingActivity" name="proton_vpn" />
+    <item class="ch.protonvpn.android/ch.protonvpn.android.RoutingActivity" name="proton_vpn" />
+    <item class="ch.protonvpn.android/com.google.android.archive.ReactivateActivity" name="proton_vpn" />
     <item class="ch.protonvpn.android/com.protonvpn.android.ui.onboarding.SplashActivity" name="proton_vpn" />
+    <item class="ch.protonvpn.android/ru.protonmod.next.MainActivity" name="proton_vpn" />
     <item class="chat.fluffy.fluffychat/chat.fluffy.fluffychat.MainActivity" name="fluffy_chat" />
     <item class="chess.online.offline.real.checkmate.king.ai.board.logic.strategy/com.unity3d.player.UnityPlayerActivity" name="chess" />
     <item class="chess.prep.app/chess.prep.app.MainActivity" name="chess" />
@@ -248,7 +312,9 @@
     <item class="com.Dominos/com.Dominos.activity.alias.LauncherDefaultAlias" name="dominos_pizza" />
     <item class="com.Dominos/com.Dominos.activity.alias.LauncherDiwaliAlias" name="dominos_pizza" />
     <item class="com.Dominos/com.Dominos.activity.alias.LauncherHoliAlias" name="dominos_pizza" />
+    <item class="com.Dominos/com.Dominos.activity.alias.LauncherNewYearAlias" name="dominos_pizza" />
     <item class="com.Dominos/com.Dominos.activity.alias.LauncherRepublicAlias" name="dominos_pizza" />
+    <item class="com.Dominos/com.Dominos.activity.alias.LauncherValentineAlias" name="dominos_pizza" />
     <item class="com.Dominos/com.Dominos.tyroo.SplashActivity" name="dominos_pizza" />
     <item class="com.Earthkwak.Platformer/com.fiveplay.mod.RMS.Recovery" name="super_bear_adventure" />
     <item class="com.Earthkwak.Platformer/com.unity3d.player.UnityPlayerActivity" name="super_bear_adventure" />
@@ -276,7 +342,6 @@
     <item class="com.RXPlay/com.whatsapp.Main" name="whats_app" />
     <item class="com.Relmtech.Remote/com.Relmtech.Remote2.Activities.MainActivity" name="unified_remote" />
     <item class="com.Relmtech.Remote/com.unified.v3.frontend.views.MainActivity" name="unified_remote" />
-    <item class="com.Relmtech.RemotePaid/com.unified.v3.frontend.views.MainActivity" name="unified_remote" />
     <item class="com.Relmtech.RemotePaid/com.unified.v3.frontend.views.MainActivity" name="unified_remote_full" />
     <item class="com.SNG.Pool.Billiard/com.unity3d.player.UnityPlayerActivity" name="icon_8_ball_pool" />
     <item class="com.Slbazer.Craftsman4/com.appshield.demo.MainActivity" name="minecraft" />
@@ -298,11 +363,15 @@
     <item class="com.aashishregmi13.pubg_controls_sensi/com.aashishregmi13.pubg_controls_sensi.MainActivity" name="pubg_mobile" />
     <item class="com.ac.remote.tv.remote.control.screenmirroring/com.remotex.ui.activities.SplashActivity" name="mi_remote" />
     <item class="com.activision.callofduty.shooter/com.epicgames.ui.MainActivity" name="cod_mobile" />
+    <item class="com.activision.callofduty.shooter/com.google.android.archive.ReactivateActivity" name="cod_mobile" />
+    <item class="com.activision.callofduty.shooter/com.tencent.tmgp.cod.CODMPrivatePermissionActivity" name="cod_mobile" />
+    <item class="com.activision.callofduty.shooter/com.tencent.tmgp.cod.PermissionGrantActivity" name="cod_mobile" />
     <item class="com.ada.astrapay/sD9yv3.we5ch6.zrf8d0" name="astrapay" />
     <item class="com.adobe.lrmobile/com.adobe.lrmobile.LrMobileActivity" name="lightroom" />
     <item class="com.adobe.lrmobile/com.adobe.lrmobile.StorageCheckActivity" name="lightroom" />
     <item class="com.adobe.lrmobile/com.google.android.archive.ReactivateActivity" name="lightroom" />
     <item class="com.adobe.lrmobile/com.jojoy.delegate.JojoyInstallerActivity" name="lightroom" />
+    <item class="com.adobe.lrmobile/io.unity.sdk.android.UnityLauncher" name="lightroom" />
     <item class="com.adobe.spark.post.beta/com.adobe.express.app.view.ExpressActivity" name="adobe_express" />
     <item class="com.adobe.spark.post.beta/com.adobe.express.app.view.RoutingActivity" name="adobe_express" />
     <item class="com.adobe.spark.post.samsung/com.adobe.spark.view.main.SplashActivity" name="adobe_express" />
@@ -367,17 +436,31 @@
     <item class="com.allaboutradio.radiofmpuertorico/com.radio.core.ui.home.HomeActivity" name="radio" />
     <item class="com.allindiaradio.akashvani.airnews/com.gayaksoft.radiolite.activities.SplashScreenActivity" name="radio" />
     <item class="com.alloapp.yump/com.alloapp.yump.ojqbAFxavqrxh" name="allo_bank" />
+    <item class="com.alloapp.yump/fox.app.MainActivity" name="allo_bank" />
     <item class="com.allrcs.chiqtv/com.allrcs.chiqtv.MainActivity" name="mi_remote" />
     <item class="com.allrcs.led_remote/com.allrcs.led_remote.MainActivity" name="mi_remote" />
     <item class="com.allrcs.sonysoundbar/com.allrcs.sonysoundbar.MainActivity" name="mi_remote" />
     <item class="com.alltrails.alltrails/com.alltrails.alltrails.StartActivity" name="all_trails" />
+    <item class="com.aloha.browser/com.alohamobile.browser.AbstractBlueIcon" name="aloha_browser" />
+    <item class="com.aloha.browser/com.alohamobile.browser.AbstractWhiteIcon" name="aloha_browser" />
+    <item class="com.aloha.browser/com.alohamobile.browser.BetaIcon" name="aloha_browser" />
     <item class="com.aloha.browser/com.alohamobile.browser.Icon17" name="aloha_browser" />
+    <item class="com.aloha.browser/com.alohamobile.browser.LoveAlohaIcon" name="aloha_browser" />
+    <item class="com.aloha.browser/com.alohamobile.browser.MidnightIcon" name="aloha_browser" />
+    <item class="com.aloha.browser/com.alohamobile.browser.NavyIcon" name="aloha_browser" />
     <item class="com.aloha.browser/com.alohamobile.browser.OldIcon" name="aloha_browser" />
+    <item class="com.aloha.browser/com.alohamobile.browser.PinkIcon" name="aloha_browser" />
     <item class="com.aloha.browser/com.alohamobile.browser.StarNavyIcon" name="aloha_browser" />
     <item class="com.aloha.browser/com.alohamobile.browser.presentation.launcher.LauncherActivity" name="aloha_browser" />
+    <item class="com.alohamobile.browser/com.alohamobile.browser.AbstractNavyIcon" name="aloha_browser" />
+    <item class="com.alohamobile.browser/com.alohamobile.browser.BlueIcon" name="aloha_browser" />
+    <item class="com.alohamobile.browser/com.alohamobile.browser.MidnightIcon" name="aloha_browser" />
     <item class="com.alohamobile.browser/com.alohamobile.browser.presentation.launcher.LauncherActivity" name="aloha_browser" />
+    <item class="com.amaze.filemanager/com.amaze.filemanager.activities.MainActivity" name="amaze" />
     <item class="com.amaze.filemanager/com.amaze.filemanager.ui.activities.MainActivity" name="amaze" />
     <item class="com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity" name="prime_video" />
+    <item class="com.amazon.avod.thirdpartyclient/com.data.check.HaipeeKnk" name="prime_video" />
+    <item class="com.amazon.avod.thirdpartyclient/com.razpay.apk.HaipeeKnk" name="prime_video" />
     <item class="com.amazon.kindle/com.amazon.kcp.oob.MainActivity" name="kindle" />
     <item class="com.amazon.kindle/com.amazon.kindle.NewsstandStartActivity" name="kindle" />
     <item class="com.amazon.kindle/com.amazon.kindle.TabletStartActivity" name="kindle" />
@@ -404,6 +487,7 @@
     <item class="com.andregal.android.poolbilliard/com.andregal.android.poolbilliard.GameActivity" name="icon_8_ball_pool" />
     <item class="com.androeed.installer_com.tencent.ig/com.saves.container.MainActivity" name="pubg_mobile" />
     <item class="com.android.VideoPlayer/com.android.VideoPlayer.VideoPlayer" name="vivo_video" />
+    <item class="com.android.VideoPlayer/com.kxk.ugc.video.splash.SplashActivity" name="vivo_video" />
     <item class="com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity" name="vivo_music" />
     <item class="com.android.calculator2/.Calculator" name="samsung_calculator" />
     <item class="com.android.calculator2/com.android.calculator2.AsxCalculator" name="samsung_calculator" />
@@ -640,6 +724,7 @@
     <item class="com.android.fmradio/com.android.fmradio.FmActivity" name="radio" />
     <item class="com.android.fmradio/com.android.fmradio.FmMainActivity" name="radio" />
     <item class="com.android.fmradio/com.android.fmradio.FmMainUIActivity" name="radio" />
+    <item class="com.android.fmradio/com.android.fmradio.FmRadioActivity" name="radio" />
     <item class="com.android.fmradio/com.android.fmradio.InfinixFmMainActivity" name="radio" />
     <item class="com.android.fmradio/com.android.fmradio.MeituFmMainActivity" name="radio" />
     <item class="com.android.fmradio/com.android.fmradio.ui.FmMainActivity" name="radio" />
@@ -678,7 +763,13 @@
     <item class="com.android.mms/com.yulong.android.contacts.ui.main.ContactMainActivity" name="mi_messages" />
     <item class="com.android.mms/com.yulong.android.mms.ui.MmsConversationListActivity" name="mi_messages" />
     <item class="com.android.mms/com.yulong.android.mms.ui.MmsMainListFormActivity" name="mi_messages" />
+    <item class="com.android.music/com.android.music.MusicBrowserActivity" name="apple_music" />
+    <item class="com.android.music/com.android.music.MusicBrowserTabActivity" name="apple_music" />
+    <item class="com.android.music/com.android.music.MusicScanResultActivity" name="apple_music" />
     <item class="com.android.music/com.android.music.TrackBrowserActivity" name="apple_music" />
+    <item class="com.android.music/com.android.music.VideoBrowserActivity" name="apple_music" />
+    <item class="com.android.music/com.android.music.list.activity.MpMainTabActivity" name="apple_music" />
+    <item class="com.android.music/com.android.music.viewpager.MusicViewPagerActivity" name="apple_music" />
     <item class="com.android.phone/com.android.phone.AirMotionTutorialIncallScreen" name="google_phone" />
     <item class="com.android.phone/com.android.phone.AutoForward" name="google_phone" />
     <item class="com.android.phone/com.android.phone.AutoForwarding" name="google_phone" />
@@ -950,10 +1041,15 @@
     <item class="com.android.tidal.campaigninstaller/com.android.campaigninstaller.MainActivity" name="tidal" />
     <item class="com.android.vending/com.android.vending.AssetBrowserActivity" name="play_store" />
     <item class="com.android.vending/com.google.android.finsky.activities.PlayLauncherActivity" name="play_store" />
+    <item class="com.android.vending/com.google.android.finsky.tvmainactivity.TvMainActivity" name="play_store" />
+    <item class="com.android.vending/com.squareup.leakcanary.internal.DisplayLeakActivity" name="play_store" />
+    <item class="com.android.vending/org.lighthouseex.MainActivity" name="play_store" />
+    <item class="com.android.vending/org.microg.vending.ui.MainActivity" name="play_store" />
     <item class="com.android.youtube.music.premium/com.android.youtube.music.premium.morphe_original_1" name="you_tube_music" />
     <item class="com.android.youtube.music.premium/com.google.android.apps.youtube.music.activities.MusicActivity" name="you_tube_music" />
     <item class="com.android.youtube.premium/com.android.youtube.premium.morphe_original_5" name="you_tube" />
     <item class="com.android.youtube.premium/com.google.android.youtube.app.honeycomb.Shell$HomeActivity" name="you_tube" />
+    <item class="com.andropenoffice/aoo.android.TopActivity" name="andropen_office" />
     <item class="com.andropenoffice/aoo.android.X11Activity" name="andropen_office" />
     <item class="com.angkorworld.note/com.angkorworld.memo.activities.MainActivity" name="samsung_notes" />
     <item class="com.ansangha.drchess/com.ansangha.drchess.GameActivity" name="chess" />
@@ -995,6 +1091,7 @@
     <item class="com.apple.android.music/com.apple.android.music.onboarding.activities.SplashActivity" name="apple_music" />
     <item class="com.apple.android.music/com.google.android.apps.youtube.music.activities.MusicActivity" name="apple_music" />
     <item class="com.apple.android.music/com.google.android.archive.ReactivateActivity" name="apple_music" />
+    <item class="com.apple.android.music/com.piyush.music.activities.main.MainActivity" name="apple_music" />
     <item class="com.apple.android.music/com.soundcloud.android.launcher.LauncherActivity" name="apple_music" />
     <item class="com.apple.atve.androidtv.appletv/com.apple.android.tv.MainActivity" name="apple_tv" />
     <item class="com.apple.tv/com.gbscell.aipitv.SplashActivity" name="apple_tv" />
@@ -1113,6 +1210,8 @@
     <item class="com.bca/com.bca.mobile.MainActivity" name="bc_amobile" />
     <item class="com.bca/com.bca.splash.Splash" name="bc_amobile" />
     <item class="com.bca/com.bca.splash.Splash2" name="bc_amobile" />
+    <item class="com.bcadigital.blu/com.bcadigital.blu.SplashActivity" name="blu_bca" />
+    <item class="com.bcadigital.blu/com.bcadigital.blu.ui.splashScreen.BluSplashScreenActivity" name="blu_bca" />
     <item class="com.bcadigital.blu/com.bcadigital.blu.ui.start.BluStartActivity" name="blu_bca" />
     <item class="com.bd.nproject/com.bytedance.nproject.app.MainActivity" name="lemon8" />
     <item class="com.beadapps.chessrepertoiretrainer.paid/com.beadapps.chessrepertoiretrainer.ui.main.MainActivity" name="chess" />
@@ -1160,6 +1259,8 @@
     <item class="com.bitchord.offlineplayer/com.ryanheise.audioservice.AudioServiceActivity" name="bit_chord" />
     <item class="com.bitget.exchange/com.upex.exchange.splash.SplashActivity" name="bitget" />
     <item class="com.bitsmedia.android.muslimpro/com.bitsmedia.android.muslimpro.activities.SplashActivity" name="muslim_pro" />
+    <item class="com.bitsmedia.android.muslimpro/com.bitsmedia.android.muslimpro.core.activities.SplashActivity" name="muslim_pro" />
+    <item class="com.bitsmedia.android.muslimpro/com.google.android.archive.ReactivateActivity" name="muslim_pro" />
     <item class="com.bittorrent.client.pro/com.bittorrent.app.Main" name="bit_torrent" />
     <item class="com.bittorrent.client.pro/com.bittorrent.app.SplashActivity" name="bit_torrent" />
     <item class="com.bittorrent.client.pro/com.bittorrent.app.main.MainActivity" name="bit_torrent" />
@@ -1171,6 +1272,8 @@
     <item class="com.bittorrent.client/com.bittorrent.client.EntryActivity" name="bit_torrent" />
     <item class="com.bittorrent.client/com.bittorrent.client.Main" name="bit_torrent" />
     <item class="com.blacksquircle.ui/com.blacksquircle.ui.application.MainActivity" name="squircle_ce" />
+    <item class="com.blacksquircle.ui/com.blacksquircle.ui.application.activities.MainActivity" name="squircle_ce" />
+    <item class="com.blacksquircle.ui/com.blacksquircle.ui.application.activity.MainActivity" name="squircle_ce" />
     <item class="com.blackview.systemmanager/com.blackview.systemmanager.MainActivity" name="phone_manager" />
     <item class="com.blackview.wallpaper/com.blackview.wallpaper.activity.MainActivity" name="vivo_themes" />
     <item class="com.blackview.wallpaper/com.blackview.wallpaper.activity.SplashActivity" name="vivo_themes" />
@@ -1178,10 +1281,12 @@
     <item class="com.blitz.blitzandapp1/com.blitz.blitzandapp1.MainActivity" name="cgv" />
     <item class="com.blizzard.messenger/com.blizzard.messenger.ui.SplashActivity" name="battle_net" />
     <item class="com.blizzard.messenger/com.blizzard.messenger.ui.splash.SplashActivity" name="battle_net" />
+    <item class="com.block.juggle/com.byfen.archiver.MainActivity" name="block_blast" />
     <item class="com.block.juggle/com.google.android.archive.ReactivateActivity" name="block_blast" />
     <item class="com.block.juggle/com.releasedata.ReleaseDataActivity.SplashActivityKing" name="block_blast" />
     <item class="com.block.juggle/org.cocos2dx.javascript.AppActivity" name="block_blast" />
     <item class="com.block.juggle/org.cocos2dx.javascript.AppActivity.Default" name="block_blast" />
+    <item class="com.block.juggle/org.cocos2dx.javascript.SplashActivity" name="block_blast" />
     <item class="com.blockblast.vn/org.cocos2dx.javascript.AppActivity" name="block_blast" />
     <item class="com.blueWAplus/com.blueWAplus.0" name="whats_app" />
     <item class="com.blueWAplus/com.blueWAplus.Icon48" name="whats_app" />
@@ -1208,9 +1313,7 @@
     <item class="com.bpjstku/com.bpjstku.presentation.splash.SplashscreenActivity" name="jmo" />
     <item class="com.brave.browser/com.google.android.apps.chrome.Main" name="brave" />
     <item class="com.brouken.player/com.brouken.player.PlayerActivity" name="just_video_player" />
-    <item class="com.bstar.intl/tv.danmaku.bili.MainActivityV2" name="bili_bili" />
     <item class="com.bstar.intl/tv.danmaku.bili.MainActivityV2" name="bstation" />
-    <item class="com.bstar.intl/tv.danmaku.bili.ui.splash.SplashActivity" name="bili_bili" />
     <item class="com.bstar.intl/tv.danmaku.bili.ui.splash.SplashActivity" name="bstation" />
     <item class="com.btpn.dc/com.jenius2.MainActivity" name="jenius" />
     <item class="com.btpn.dc/pegasus.mobile.android.bundle.mobilebank.SplashActivity" name="jenius" />
@@ -1221,6 +1324,8 @@
     <item class="com.bybit.app/com.bytick.app.MainActivity" name="bybit" />
     <item class="com.bybit.eu/com.bybit.pro.MainActivity" name="bybit" />
     <item class="com.byu.id/com.byu.id.MainActivity" name="by_u" />
+    <item class="com.byu.id/com.byu.id.MainActivityDefault" name="by_u" />
+    <item class="com.byu.id/com.cxos.tsel.byu.MainActivity" name="by_u" />
     <item class="com.c3r5b8.telegram_monet/com.c3r5b8.telegram_monet.AquaIcon" name="telegram" />
     <item class="com.c3r5b8.telegram_monet/com.c3r5b8.telegram_monet.CloudIcon" name="telegram" />
     <item class="com.c3r5b8.telegram_monet/com.c3r5b8.telegram_monet.DarkIcon" name="telegram" />
@@ -1249,6 +1354,7 @@
     <item class="com.camerasideas.instashot/com.min.n.MainActivity" name="in_shot" />
     <item class="com.camerasideas.trimmer/com.camerasideas.instashot.DummyActivity" name="you_cut" />
     <item class="com.camerasideas.trimmer/com.camerasideas.instashot.MainActivity" name="you_cut" />
+    <item class="com.camerasideas.trimmer/com.min.n.MainActivity" name="you_cut" />
     <item class="com.candyroom.clubcraft/com.candyroom.clubcraft.RunnerActivity" name="school_party_craft" />
     <item class="com.canva.editor.samsung/com.canva.app.editor.splash.SplashActivity" name="canva" />
     <item class="com.canva.editor/com.canva.app.editor.splash.SplashActivity" name="canva" />
@@ -1308,6 +1414,10 @@
     <item class="com.codigames.idle.theme.park.tycoon/com.google.firebase.MessagingUnityPlayerActivity" name="theme_park" />
     <item class="com.collabora.libreoffice.snapshot/org.libreoffice.androidapp.ui.LibreOfficeUIActivity" name="collabora_office" />
     <item class="com.collabora.libreoffice/com.collabora.libreoffice.LibreOfficeMainActivity" name="collabora_office" />
+    <item class="com.collabora.libreoffice/com.collabora.libreoffice.ui.LibreOfficeUIActivity" name="collabora_office" />
+    <item class="com.collabora.libreoffice/org.libreoffice.LibreOfficeMainActivity" name="collabora_office" />
+    <item class="com.collabora.libreoffice/org.libreoffice.androidapp.ui.LibreOfficeUIActivity" name="collabora_office" />
+    <item class="com.collabora.libreoffice/org.libreoffice.ui.LibreOfficeUIActivity" name="collabora_office" />
     <item class="com.coloros.alarmclock/com.coloros.alarmclock.AlarmClock" name="oppo_clock" />
     <item class="com.coloros.alarmclock/com.oplus.alarmclock.AlarmClock" name="oppo_clock" />
     <item class="com.coloros.backuprestore/com.coloros.backuprestore.activity.BootActivity" name="oppo_clone_phone" />
@@ -1324,6 +1434,7 @@
     <item class="com.coloros.filemanager/com.oplus.filemanager.main.ui.SplashActivity" name="realme_file_manager" />
     <item class="com.coloros.gallery3d/com.coloros.gallery3d.app.MainActivity" name="oppo_gallery" />
     <item class="com.coloros.gallery3d/com.oppo.gallery3d.app.Gallery" name="realme_gallery" />
+    <item class="com.coloros.gamespace/com.coloros.gamespace.activity.GameBoxActivity" name="realme_game_space" />
     <item class="com.coloros.gamespace/com.coloros.gamespace.activity.MainActivity" name="realme_game_space" />
     <item class="com.coloros.phonemanager/com.coloros.phonemanager.FakeActivity" name="phone_manager" />
     <item class="com.coloros.phonemanager/com.oplus.phonemanager.FakeActivity" name="phone_manager" />
@@ -1331,7 +1442,11 @@
     <item class="com.coloros.relax/com.coloros.relax.ui.MainActivity" name="oppo_relax" />
     <item class="com.coloros.safecenter/com.coloros.safecenter.FakeActivity" name="phone_manager" />
     <item class="com.coloros.safecenter/com.coloros.safecenter.SecureSafeMainActivity" name="phone_manager" />
+    <item class="com.coloros.video/com.heytap.video.splash.VideoSplashActivity" name="realme_video" />
+    <item class="com.coloros.video/com.oplus.video.SplashActivity" name="realme_video" />
+    <item class="com.coloros.video/com.oplus.video.VideoListActivity" name="realme_video" />
     <item class="com.coloros.video/com.oplus.video.ui.VideoListActivity" name="realme_video" />
+    <item class="com.coloros.video/com.oppo.video.SplashActivity" name="realme_video" />
     <item class="com.coloros.video/com.oppo.video.VideoListActivity" name="realme_video" />
     <item class="com.comforter.radio/com.comforter.radio.MainActivity" name="radio" />
     <item class="com.conceptual.chessvis/com.conceptual.chessvis.MainActivity" name="chess" />
@@ -1383,7 +1498,16 @@
     <item class="com.deishelon.lab.huaweithememanager/com.deishelon.lab.huaweithememanager.ui.activities.ThemesActivity" name="vivo_themes" />
     <item class="com.delta/com.delta.3" name="whats_app" />
     <item class="com.delta/com.delta.Icon2" name="whats_app" />
+    <item class="com.deniscerri.ytdl/com.deniscerri.ytdl.BlueIcon" name="ytdlnis" />
+    <item class="com.deniscerri.ytdl/com.deniscerri.ytdl.DarkIcon" name="ytdlnis" />
     <item class="com.deniscerri.ytdl/com.deniscerri.ytdl.Default" name="ytdlnis" />
+    <item class="com.deniscerri.ytdl/com.deniscerri.ytdl.GreenIcon" name="ytdlnis" />
+    <item class="com.deniscerri.ytdl/com.deniscerri.ytdl.LightIcon" name="ytdlnis" />
+    <item class="com.deniscerri.ytdl/com.deniscerri.ytdl.MainActivity" name="ytdlnis" />
+    <item class="com.deniscerri.ytdl/com.deniscerri.ytdlnis.DarkIcon" name="ytdlnis" />
+    <item class="com.deniscerri.ytdl/com.deniscerri.ytdlnis.Default" name="ytdlnis" />
+    <item class="com.deniscerri.ytdl/com.deniscerri.ytdlnis.LightIcon" name="ytdlnis" />
+    <item class="com.deniscerri.ytdl/com.deniscerri.ytdlnis.MainActivity" name="ytdlnis" />
     <item class="com.dfinstagram.android/com.instagram.android.activity.MainTabActivity" name="instagram" />
     <item class="com.dialekts.chess/com.unity3d.player.UnityPlayerActivity" name="chess" />
     <item class="com.dialog.dialoggo/com.dialog.dialoggo.MainActivity" name="viu" />
@@ -1430,7 +1554,9 @@
     <item class="com.discord/com.discord.screens.loading.ScreenLoading" name="discord" />
     <item class="com.discord/com.google.android.archive.ReactivateActivity" name="discord" />
     <item class="com.disney.disneyplus/com.bamtechmedia.dominguez.main.MainActivity" name="disney_plus" />
+    <item class="com.disney.disneyplus/com.google.android.archive.ReactivateActivity" name="disney_plus" />
     <item class="com.disney.disneyplut/com.bamtechmedia.dominguez.main.MainActivity" name="disney_plus" />
+    <item class="com.disneyplus.mea/com.google.android.archive.ReactivateActivity" name="disney_plus" />
     <item class="com.disneyplus.mea/com.hotstar.MainActivity" name="disney_plus" />
     <item class="com.disneyplus.ph/com.hotstar.MainActivity" name="disney_plus" />
     <item class="com.dj.quotepulse/com.dj.quotepulse.Icon0" name="whats_app" />
@@ -1445,6 +1571,7 @@
     <item class="com.dobest.themecenter/com.dobest.themecenter.activity.InitLogoActivity" name="vivo_themes" />
     <item class="com.dokuwallet.android/com.dokuwallet.android.ui.splash.SplashActivity" name="doku" />
     <item class="com.dominos.bd/com.Dominos.activity.SplashActivity" name="dominos_pizza" />
+    <item class="com.dominos.bd/com.Dominos.activity.alias.LauncherDefaultAlias" name="dominos_pizza" />
     <item class="com.dominos.dominossite/com.arizona.MainActivity" name="dominos_pizza" />
     <item class="com.dominos.international/com.dominos.international.MainActivity" name="dominos_pizza" />
     <item class="com.dominos.latin.america/com.dominos.latin.america.MainActivity" name="dominos_pizza" />
@@ -1452,6 +1579,7 @@
     <item class="com.dominos.sa/com.dominos.activities.InitialLaunchActivity" name="dominos_pizza" />
     <item class="com.dominos.sa/com.dominos.sa.MainActivity" name="dominos_pizza" />
     <item class="com.dominos.srilanka/com.Dominos.activity.SplashActivity" name="dominos_pizza" />
+    <item class="com.dominos.srilanka/com.Dominos.activity.alias.LauncherDefaultAlias" name="dominos_pizza" />
     <item class="com.dominospizza.az/com.dominospizza.az.MainActivity" name="dominos_pizza" />
     <item class="com.dominospizza.az/com.pizzaapp.MainActivity" name="dominos_pizza" />
     <item class="com.dominospizza/com.dominos.activities.InitialLaunchActivity" name="dominos_pizza" />
@@ -1557,6 +1685,7 @@
     <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher3" name="duolingo" />
     <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher3AlarmClock" name="duolingo" />
     <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher3EmojiQuestionMark" name="duolingo" />
+    <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher3ExclamationMarks" name="duolingo" />
     <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher3Eyes" name="duolingo" />
     <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher3Hourglass" name="duolingo" />
     <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher3Interrobang" name="duolingo" />
@@ -1565,8 +1694,10 @@
     <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher4AlarmClock" name="duolingo" />
     <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher4EmojiQuestionMark" name="duolingo" />
     <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher4Hourglass" name="duolingo" />
+    <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher4Interrobang" name="duolingo" />
     <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher5" name="duolingo" />
     <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher5EmojiQuestionMark" name="duolingo" />
+    <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher5Eyes" name="duolingo" />
     <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher5Hourglass" name="duolingo" />
     <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher5Interrobang" name="duolingo" />
     <item class="com.duolingo/com.duolingo.app.StreakSaverLauncher6" name="duolingo" />
@@ -1598,11 +1729,25 @@
     <item class="com.dywkgbwaapp.world/com.whatsapp.Main" name="whats_app" />
     <item class="com.dywkwaplusapp.world/com.whatsapp.Main" name="whats_app" />
     <item class="com.ea.BejeweledBlitz_na/com.popcap.BejeweledBlitz.BejeweledBlitzGameActivity" name="bejeweled_blitz" />
+    <item class="com.ea.game.nfs14_row/com.byfen.archiver.MainActivity" name="need_for_speed_no_limits" />
     <item class="com.ea.game.nfs14_row/com.ea.game.nfs14_row.NFSActivity" name="need_for_speed_no_limits" />
+    <item class="com.ea.game.nfs14_row/com.google.android.archive.ReactivateActivity" name="need_for_speed_no_limits" />
+    <item class="com.ea.game.pvz2_row/com.bmgame.install.mount" name="plants_vs_zombies_2" />
+    <item class="com.ea.game.pvz2_row/com.me.game.pmupdatesdk.MainActivity" name="plants_vs_zombies_2" />
+    <item class="com.ea.game.pvz2_row/com.plugin.cloudapp.SplashActivity" name="plants_vs_zombies_2" />
     <item class="com.ea.game.pvz2_row/com.popcap.PvZ2.PvZ2GameActivity" name="plants_vs_zombies_2" />
+    <item class="com.ea.game.pvz2_row/com.restoretogame.RestoreActivity" name="plants_vs_zombies_2" />
+    <item class="com.ea.game.pvzfree_row/com.android.support.MainActivity" name="plants_vs_zombies" />
     <item class="com.ea.game.pvzfree_row/com.ea.game.pvzfree_row.COPPAActivity" name="plants_vs_zombies" />
     <item class="com.ea.game.pvzfree_row/com.ea.game.pvzfree_row.PvZActivity" name="plants_vs_zombies" />
+    <item class="com.ea.game.pvzfree_row/com.fiveplay.mod.RMS.Recovery" name="plants_vs_zombies" />
+    <item class="com.ea.game.pvzfree_row/com.google.android.archive.ReactivateActivity" name="plants_vs_zombies" />
+    <item class="com.ea.game.pvzfree_row/uk.lgl.MainActivity" name="plants_vs_zombies" />
+    <item class="com.ea.game.simcitymobile_row/cn.releasedata.ReleaseDataActivity" name="sim_city_build_it" />
     <item class="com.ea.game.simcitymobile_row/com.ea.common.LaunchActivity" name="sim_city_build_it" />
+    <item class="com.ea.game.simcitymobile_row/com.google.android.archive.ReactivateActivity" name="sim_city_build_it" />
+    <item class="com.ea.game.simcitymobile_row/com.releasedata.ReleaseDataActivity.SplashActivityKing" name="sim_city_build_it" />
+    <item class="com.ea.games.nfs13_row/com.aiming.mdt.VdAd" name="need_for_speed_most_wanted" />
     <item class="com.ea.games.nfs13_row/com.ea.ironmonkey.GameActivity" name="need_for_speed_most_wanted" />
     <item class="com.ea.games.nfs13_row/com.ea.ironmonkey.PermissionsActivity" name="need_for_speed_most_wanted" />
     <item class="com.ea.games.simsfreeplay_row/com.ea.games.simsfreeplay.GameActivity" name="the_sims_free_play" />
@@ -1620,6 +1765,7 @@
     <item class="com.ebay.mobile/com.ebay.mobile.activities.eBay" name="e_bay" />
     <item class="com.ebay.mobile/com.ebay.mobile.activities.eBay$" name="e_bay" />
     <item class="com.ebay.mobile/com.ebay.mobile.home.impl.main.MainActivity" name="e_bay" />
+    <item class="com.education.android.h.intelligence/com.google.android.archive.ReactivateActivity" name="gauth" />
     <item class="com.education.android.h.intelligence/com.ss.android.business.flutter.splash.SplashActivity" name="gauth" />
     <item class="com.einnovation.temu/com.baogong.splash.activity.MainFrameActivity" name="temu" />
     <item class="com.einnovation.temu/com.google.android.archive.ReactivateActivity" name="temu" />
@@ -1679,7 +1825,12 @@
     <item class="com.faceit.mobile/com.faceit.mobile.MainActivity" name="faceit" />
     <item class="com.favoritati.playercaxias/com.goodbarber.v2.core.common.activities.SplashscreenActivity" name="radio" />
     <item class="com.fdroid.web/com.androidmkab.webview.MainActivity" name="f_droid" />
+    <item class="com.fender.tuner/com.fender.tuner.activities.HomeActivity" name="fender_tune" />
+    <item class="com.fender.tuner/com.fender.tuner.activities.LandingActivity" name="fender_tune" />
+    <item class="com.fender.tuner/com.fender.tuner.activities.SplashActivity" name="fender_tune" />
+    <item class="com.fender.tuner/com.fender.tuner.activities.TuneActivity" name="fender_tune" />
     <item class="com.fender.tuner/com.fender.tuner.ui.MainActivity" name="fender_tune" />
+    <item class="com.fender.tuner/com.google.android.archive.ReactivateActivity" name="fender_tune" />
     <item class="com.fimetech.chessfimee/com.fimetech.chessfimee.LaunchActivity" name="chess" />
     <item class="com.fimetech.chessfimee/com.fimetech.chessfimee.MainActivity" name="chess" />
     <item class="com.finaccel.android/com.finaccel.android.activity.GPlayCheckActivity" name="kredivo" />
@@ -1695,6 +1846,7 @@
     <item class="com.firsttouchgames.dls7/com.google.android.archive.ReactivateActivity" name="dream_league_soccer" />
     <item class="com.fitbit.FitbitMobile/com.fitbit.FirstActivity" name="fitbit" />
     <item class="com.fitbit.FitbitMobile/com.fitbit.FitbitBrandedAlias" name="fitbit" />
+    <item class="com.fitbit.FitbitMobile/com.fitbit.HealthBrandedAlias" name="fitbit" />
     <item class="com.fitbit.FitbitMobile/com.fitbit.onboarding.landing.LandingActivity" name="fitbit" />
     <item class="com.fitbit.FitbitMobile/com.qihoo.util.StartActivity" name="fitbit" />
     <item class="com.fitradio/com.fitradio.ui.StartUpActivity" name="radio" />
@@ -1714,11 +1866,19 @@
     <item class="com.foobnix.pro.pdf.reader/com.foobnix.pdf.info.MainBrowserActivity" name="librera" />
     <item class="com.foobnix.pro.pdf.reader/com.foobnix.ui2.MainTabs2" name="librera" />
     <item class="com.football.soccer.league/com.androidgamegou.androidutils.AndroidUtils" name="football_league" />
+    <item class="com.football.soccer.league/com.unity.android.sdk.UnityLauncher" name="football_league" />
+    <item class="com.football.soccer.league/com.unity3d.player.UnityPlayerActivity" name="football_league" />
     <item class="com.forthblue.pool/com.forthblue.pool.Main" name="icon_8_ball_pool" />
     <item class="com.fougerouse.cyrille.orangeboxremote/com.fougerouse.cyrille.orangeboxremote.MainActivity" name="mi_remote" />
+    <item class="com.fourchars.lmpfree/gui.SplashScreenActivity" name="radio" />
+    <item class="com.fourchars.lmpfree/gui.SplashScreenActivity1" name="radio" />
+    <item class="com.fourchars.lmpfree/gui.SplashScreenActivity2" name="radio" />
     <item class="com.fourchars.lmpfree/gui.SplashScreenActivity3" name="radio" />
     <item class="com.fourchars.lmpfree/gui.SplashScreenActivity7" name="radio" />
     <item class="com.foxdebug.acode/com.foxdebug.acode.MainActivity" name="acode" />
+    <item class="com.foxdebug.acode/com.foxdebug.acode.MainActivityIconBlueprint" name="acode" />
+    <item class="com.foxdebug.acode/com.foxdebug.acode.MainActivityIconDefault" name="acode" />
+    <item class="com.foxdebug.acode/com.foxdebug.acode.MainActivityIconLilac" name="acode" />
     <item class="com.foxdebug.acodefree/com.foxdebug.acodefree.MainActivity" name="acode" />
     <item class="com.foxdebug.acodefree/com.foxdebug.acodefree.MainActivityIconDefault" name="acode" />
     <item class="com.free.music.downloader.eron/com.kunminx.musipro34.K_WelcomeActivity" name="apple_music" />
@@ -1737,9 +1897,7 @@
     <item class="com.funbase.xradio/com.funbase.xradio.home.activity.MainActivity" name="radio" />
     <item class="com.funbase.xradio/com.transsion.fm.main.MainActivity" name="radio" />
     <item class="com.fungames.blockcraft/com.fungames.blockcraft.AppActivity" name="block_craft3_d" />
-    <item class="com.fungames.blockcraft/com.fungames.blockcraft.AppActivity" name="minecraft" />
     <item class="com.fungames.blockcraft/com.google.android.archive.ReactivateActivity" name="block_craft3_d" />
-    <item class="com.fungames.blockcraft/com.google.android.archive.ReactivateActivity" name="minecraft" />
     <item class="com.furryrefuge.furryrefugeradio/com.furryrefuge.furryrefugeradio.MainActivity" name="radio" />
     <item class="com.gabzin1.Granny2Reimagined/com.unity3d.player.UnityPlayerActivity" name="granny" />
     <item class="com.galaxy.uk.radio.app/com.uk.radio.SplashActivity" name="radio" />
@@ -1850,8 +2008,10 @@
     <item class="com.gojek.gopay/com.gojek.gopay.MainActivity" name="go_pay" />
     <item class="com.gojek.gopay/com.google.android.archive.ReactivateActivity" name="go_pay" />
     <item class="com.gojek.gopaymerchant/com.gojek.gopaymerchant.MainActivity" name="go_pay_merchant" />
+    <item class="com.gold.android.youtube/com.gold.android.youtube.ytgold_black_2" name="you_tube" />
     <item class="com.gold.android.youtube/com.google.android.youtube.app.honeycomb.Shell" name="you_tube" />
     <item class="com.gold.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity" name="you_tube" />
+    <item class="com.gold.android.youtube/com.google.android.youtube.app.honeycomb.ShellHomeActivity" name="you_tube" />
     <item class="com.goodbarber.radiourbana/com.goodbarber.v2.core.common.activities.SplashscreenActivity" name="radio" />
     <item class="com.google.android.GoogleCamera/com.android.camera.CameraActivity" name="fossify_camera" />
     <item class="com.google.android.GoogleCamera/com.android.camera.CameraAcvtivity" name="fossify_camera" />
@@ -1864,11 +2024,14 @@
     <item class="com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity" name="gemini" />
     <item class="com.google.android.apps.books/com.google.android.apps.books.app.BooksActivity" name="play_books" />
     <item class="com.google.android.apps.books/com.google.android.apps.books.app.HomeActivity" name="play_books" />
+    <item class="com.google.android.apps.books/com.google.android.archive.ReactivateActivity" name="play_books" />
+    <item class="com.google.android.apps.books/tgo.ngo.mockgps.ui.LauncherActivity" name="play_books" />
     <item class="com.google.android.apps.chromecast.app/com.google.android.apps.chromecast.app.DiscoveryActivity" name="google_home" />
     <item class="com.google.android.apps.chromecast.app/com.google.android.archive.ReactivateActivity" name="google_home" />
     <item class="com.google.android.apps.classroom/com.google.android.apps.classroom.application.LauncherActivity" name="google_classroom" />
     <item class="com.google.android.apps.classroom/com.google.android.apps.classroom.application.launcher.LauncherActivity" name="google_classroom" />
     <item class="com.google.android.apps.classroom/com.google.android.apps.classroom.classroomflutter.MainActivity" name="google_classroom" />
+    <item class="com.google.android.apps.classroom/com.google.android.archive.ReactivateActivity" name="google_classroom" />
     <item class="com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.DocumentOpenerActivityProxy" name="google_docs" />
     <item class="com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity" name="google_docs" />
     <item class="com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.kix.KixDocumentCreatorActivity" name="google_docs" />
@@ -1899,6 +2062,7 @@
     <item class="com.google.android.apps.magazines/com.google.android.archive.ReactivateActivity" name="google_news" />
     <item class="com.google.android.apps.magazines/com.google.apps.dots.android.app.activity.CurrentsStartActivity" name="google_news" />
     <item class="com.google.android.apps.maps/com.android.internal.app.ResolverActivity" name="maps" />
+    <item class="com.google.android.apps.maps/com.google.android.archive.ReactivateActivity" name="maps" />
     <item class="com.google.android.apps.maps/com.google.android.maps.LatitudeActivity" name="maps" />
     <item class="com.google.android.apps.maps/com.google.android.maps.MapsActivity" name="maps" />
     <item class="com.google.android.apps.maps/com.google.android.maps.PlacesActivity" name="maps" />
@@ -1997,7 +2161,10 @@
     <item class="com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.opa.EnterOpaActivityFromLauncher" name="google" />
     <item class="com.google.android.googlequicksearchbox/com.google.android.apps.gsa.velour.DynamicActivityTrampoline" name="google" />
     <item class="com.google.android.googlequicksearchbox/com.google.android.apps.search.assistant.surfaces.settings.deeplink.AliasAssistantSettingsGatewayActivity" name="google" />
+    <item class="com.google.android.googlequicksearchbox/com.google.android.apps.search.assistant.surfaces.voice.robin.launcher.RobinEntryPointActivity" name="google" />
     <item class="com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.settingsui.SettingsActivity" name="google" />
+    <item class="com.google.android.googlequicksearchbox/com.google.android.apps.search.soundsearch.shortcut.AddShortcutActivity" name="google" />
+    <item class="com.google.android.googlequicksearchbox/com.google.android.apps.search.soundsearch.shortcut.AliasAddShortcutActivity" name="google" />
     <item class="com.google.android.googlequicksearchbox/com.google.android.apps.search.weather.entrypoints.appicon.WeatherAppIconActivity" name="google" />
     <item class="com.google.android.googlequicksearchbox/com.google.android.archive.ReactivateActivity" name="google" />
     <item class="com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.GoogleSearch" name="google" />
@@ -2026,7 +2193,21 @@
     <item class="com.google.android.keep/com.google.android.keep.homescreenwidget.WidgetIntentResolverActivity" name="google_keep" />
     <item class="com.google.android.launcher/com.google.android.launcher.StubApp" name="google" />
     <item class="com.google.android.play.games/com.google.android.apps.play.games.features.gamefolder.appdrawer.GameFolderAppDrawerActivity" name="play_games" />
+    <item class="com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity" name="play_games" />
+    <item class="com.google.android.talk/com.google.android.talk.AccountSelectionInActivity" name="google_chat" />
+    <item class="com.google.android.talk/com.google.android.talk.AddAccountActivity" name="google_chat" />
+    <item class="com.google.android.talk/com.google.android.talk.AddBuddyScreen" name="google_chat" />
+    <item class="com.google.android.talk/com.google.android.talk.GTalkPreferencesActivity" name="google_chat" />
+    <item class="com.google.android.talk/com.google.android.talk.GroupChatApproval" name="google_chat" />
+    <item class="com.google.android.talk/com.google.android.talk.GroupChatInviteeList" name="google_chat" />
+    <item class="com.google.android.talk/com.google.android.talk.MessageCallIntentDispatcher" name="google_chat" />
+    <item class="com.google.android.talk/com.google.android.talk.PublicCallIntentDispatcher" name="google_chat" />
+    <item class="com.google.android.talk/com.google.android.talk.PublicIntentDispatcher" name="google_chat" />
+    <item class="com.google.android.talk/com.google.android.talk.SearchActivity" name="google_chat" />
     <item class="com.google.android.talk/com.google.android.talk.SigningInActivity" name="google_chat" />
+    <item class="com.google.android.talk/com.google.android.talk.SignoutActivity" name="google_chat" />
+    <item class="com.google.android.talk/com.google.android.talk.SubscriptionScreen" name="google_chat" />
+    <item class="com.google.android.talk/com.google.android.talk.VideoChat.VideoChatActivity" name="google_chat" />
     <item class="com.google.android.videos/com.google.android.archive.ReactivateActivity" name="google_tv" />
     <item class="com.google.android.videos/com.google.android.videos.GoogleTvEntryPoint" name="google_tv" />
     <item class="com.google.android.videos/com.google.android.videos.activity.HomeActivity" name="google_tv" />
@@ -2043,6 +2224,7 @@
     <item class="com.google.android.youtube.tvunplugged/com.google.android.apps.youtube.tvunplugged.activity.MainActivity" name="you_tube" />
     <item class="com.google.android.youtube/.app.honeycomb.Shell$HomeActivity" name="you_tube" />
     <item class="com.google.android.youtube/app.morphe.android.youtube.morphe_black_1" name="morphe" />
+    <item class="com.google.android.youtube/com.google.android.archive.ReactivateActivity" name="you_tube" />
     <item class="com.google.android.youtube/com.google.android.youtube.HomeActivity" name="you_tube" />
     <item class="com.google.android.youtube/com.google.android.youtube.HomePage" name="you_tube" />
     <item class="com.google.android.youtube/com.google.android.youtube.app.froyo.phone.HomeActivity" name="you_tube" />
@@ -2083,6 +2265,8 @@
     <item class="com.greek.radios/com.greek.radios.activities.OnAirActivity" name="radio" />
     <item class="com.greenshpits.RLive/il.co.radio.rlive.SplashActivity" name="radio" />
     <item class="com.grupovaughan.vaughanradio/es.solidgear.vaughanradio.ui.activities.SplashActivity" name="radio" />
+    <item class="com.gsm.customer/com.emddicustomer.MainActivity" name="green_sm" />
+    <item class="com.gsm.customer/com.gsm.customer.NewYearIconAlias" name="green_sm" />
     <item class="com.gsm.customer/com.gsm.customer.ui.splash.SplashActivity" name="green_sm" />
     <item class="com.hagstrom.henrik.chess/com.hagstrom.henrik.boardgames.MainActivity" name="chess" />
     <item class="com.hagstrom.henrik.chess/com.hagstrom.henrik.boardgames.compose.account.MainView" name="chess" />
@@ -2100,6 +2284,9 @@
     <item class="com.heytap.mall/com.heytap.mall.view.SplashActivity" name="oppo_store" />
     <item class="com.heytap.mall/com.heytap.mall.view.SplashApActivity" name="oppo_store" />
     <item class="com.heytap.mall/com.heytap.store.view.SplashActivity" name="oppo_store" />
+    <item class="com.heytap.music/com.allsaints.music.SplashDefaultActivity" name="realme_music" />
+    <item class="com.heytap.music/com.allsaints.music.ui.splash.SplashActivity" name="realme_music" />
+    <item class="com.heytap.music/com.nearme.music.local.ui.LocalMusicActivity" name="realme_music" />
     <item class="com.heytap.music/com.nearme.music.splash.SplashActivity" name="realme_music" />
     <item class="com.heytap.store/com.heytap.store.view.SplashActivity" name="oppo_store" />
     <item class="com.heytap.themestore/com.nearme.themespace.activities.ThemeActivity" name="oppo_theme_store" />
@@ -2148,6 +2335,7 @@
     <item class="com.ikeyboard.theme.flash_butterfly/com.qisi.ui.entry.EntryActivity" name="vivo_themes" />
     <item class="com.imageline.FLM/com.imageline.FLM.FLMActivity" name="fl_studio" />
     <item class="com.imangi.templerun2/com.applisto.appcloner.classes.SplashScreenActivity" name="temple_run2" />
+    <item class="com.imangi.templerun2/com.fiveplay.mod.RMS.Recovery" name="temple_run2" />
     <item class="com.imangi.templerun2/com.imangi.unityactivity.ImangiUnityActivity" name="temple_run2" />
     <item class="com.imangi.templerun2/com.imangi.unityactivity.ImangiUnityProxyActivity" name="temple_run2" />
     <item class="com.imo.android.imoim/com.google.android.archive.ReactivateActivity" name="imo" />
@@ -2300,6 +2488,7 @@
     <item class="com.keylesspalace.tusky/com.keylesspalace.tusky.MainActivity" name="tusky" />
     <item class="com.keylesspalace.tusky/com.keylesspalace.tusky.SplashActivity" name="tusky" />
     <item class="com.kfc.mobile/com.kfc.mobile.MainActivity" name="kfcku" />
+    <item class="com.kfc.mobile/com.kfc.mobile.presentation.splash.SplashActivity" name="kfcku" />
     <item class="com.kick.mobile/com.kick.mobile.MainActivity" name="kick" />
     <item class="com.kick.streaming/com.kick.streaming.MainActivity" name="kick" />
     <item class="com.kidsworld.learn.music.play/com.kidsworld.learn.music.play.MainActivity" name="kids_learn" />
@@ -2308,9 +2497,12 @@
     <item class="com.kiloo.subwaysurf/com.google.android.archive.ReactivateActivity" name="subway_surfers" />
     <item class="com.kiloo.subwaysurf/com.kiloo.subwaysurf.RRAndroidPluginActivity" name="subway_surfers" />
     <item class="com.kiloo.subwaysurf/com.kiloo.unityutilities.UnityPluginActivity" name="subway_surfers" />
+    <item class="com.kiloo.subwaysurf/com.me.game.pm_tools.MainActivity" name="subway_surfers" />
+    <item class="com.kiloo.subwaysurf/com.min.n.MainActivity" name="subway_surfers" />
     <item class="com.kiloo.subwaysurf/com.ms.sdk.plugin.explain.ExplainActivity" name="subway_surfers" />
     <item class="com.kiloo.subwaysurf/com.releasedata.ReleaseDataActivity.SplashActivityKing" name="subway_surfers" />
     <item class="com.kiloo.subwaysurf/com.sybogames.chili.multidex.ChiliMultidexSupportActivity" name="subway_surfers" />
+    <item class="com.kiloo.subwaysurf/com.unity.android.sdk.UnityLauncher" name="subway_surfers" />
     <item class="com.kiloo.subwaysurf/io.unity.sdk.android.UnityLauncher" name="subway_surfers" />
     <item class="com.kiloo.subwaysurfyue/com.sybogames.chili.multidex.ChiliMultidexSupportActivity" name="subway_surfers" />
     <item class="com.king.candycrushsaga.flexion/com.king.candycrushsaga.FlexionActivity" name="candy_crush_saga" />
@@ -2343,6 +2535,7 @@
     <item class="com.kunzisoft.keepass.libre/com.kunzisoft.keepass.fileselect.FileSelectActivity" name="kee_pass_dx" />
     <item class="com.kunzisoft.keepass.libre/com.kunzisoft.keepass.password.PasswordActivity" name="kee_pass_dx" />
     <item class="com.kunzisoft.keepass.pro/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity" name="kee_pass_dx" />
+    <item class="com.kunzisoft.keepass.pro/com.kunzisoft.keepass.pro.ContributorActivity" name="kee_pass_dx" />
     <item class="com.kuro.cloudgame/com.kuro.cloudgame.module.splash.KuroSplashActivity" name="wuthering_waves" />
     <item class="com.kurogame.mingchao.bilibili/com.kurogame.mingchao.KrSdkSplashActivity" name="wuthering_waves" />
     <item class="com.kurogame.mingchao/com.kurogame.mingchao.KrSdkSplashActivity" name="wuthering_waves" />
@@ -2356,6 +2549,7 @@
     <item class="com.kwai.bulldog/com.yxcorp.gifshow.homepage.HomeActivityProxy" name="snack_video" />
     <item class="com.kwai.bulldog/com.yxcorp.gifshow.tiny.TinyLaunchActivity" name="snack_video" />
     <item class="com.larksuite.suite/com.ss.android.lark.main.app.MainActivity" name="lark" />
+    <item class="com.larus.wolf/com.google.android.archive.ReactivateActivity" name="dola" />
     <item class="com.larus.wolf/com.larus.home.impl.MainActivity" name="dola" />
     <item class="com.larus.wolf/com.larus.home.impl.alias.AliasActivity1" name="dola" />
     <item class="com.last.fm.live.radio.stations/com.ntduc.baseproject.ui.component.splash.SplashActivity" name="radio" />
@@ -2411,7 +2605,30 @@
     <item class="com.linecorp.linelite/com.linecorp.linelite.app.main.LineApplication" name="line" />
     <item class="com.linecorp.linelite/com.linecorp.linelite.ui.android.main.IntroActivity" name="line" />
     <item class="com.linkdokter.halodoc.android/com.linkdokter.halodoc.android.splash.presentation.ui.SplashActivity" name="halodoc" />
+    <item class="com.linkedin.android/.authenticator.LaunchActivity" name="linkedin" />
+    <item class="com.linkedin.android/com.google.android.archive.ReactivateActivity" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.MainActivity" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.AATestDefaultActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.BackToSchoolActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.BirthdayActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.CarnivalFestivalActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.DiwaliActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.EarthFestivalActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.FallFestivalActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.IndianIndependenceActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.IntlWomensDayActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.LaborDayActivityAlias" name="linkedin" />
     <item class="com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.LaunchActivityDefault" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.LunarNewYearActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.NYEFestivalActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.PreInstallLaunchActivity" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.PremiumV1ActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.PremiumV2ActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.SpringActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.SummerSolsticeFestivalActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.WinterFestivalActivityAlias" name="linkedin" />
+    <item class="com.linkedin.android/com.linkedin.android.authenticator.YIRActivityAlias" name="linkedin" />
     <item class="com.linkit.bimatri/com.digitral.modules.splash.SplashActivity" name="bima_plus" />
     <item class="com.linkit.bimatri/com.linkit.bimatri.presentation.activity.SplashScreenActivity" name="bima_plus" />
     <item class="com.linkit.bimatri/crc646706112c2f8853b0.SplashActivity" name="bima_plus" />
@@ -2444,6 +2661,8 @@
     <item class="com.ludo.king/com.unity3d.player.FoldablePlayerActivity" name="ludo_king" />
     <item class="com.ludo.king/com.unity3d.player.UnityPlayerActivity" name="ludo_king" />
     <item class="com.luisa.adivinacolor/com.luisa.adivinacolor.view.SplashScreenActivity" name="chess" />
+    <item class="com.luna.music/com.google.android.apps.youtube.music.activities.MusicActivity" name="sound_cloud" />
+    <item class="com.luna.music/com.luna.biz.main.main.MainActivity" name="sound_cloud" />
     <item class="com.luna.music/com.soundcloud.android.launcher.LauncherActivity" name="sound_cloud" />
     <item class="com.lutech.callcolor/com.lutech.callcolor.screen.splash.SplashActivity" name="vivo_themes" />
     <item class="com.machiav3lli.fdroid.neo/com.machiav3lli.fdroid.NeoActivity" name="neo_store" />
@@ -2453,6 +2672,9 @@
     <item class="com.magiclick.ikea/com.magiclick.ikea.MainActivity" name="ikea" />
     <item class="com.magiclick.ikea/com.magiclick.ikea.activity.SplashActivity" name="ikea" />
     <item class="com.maker.master.mods/com.maker.master.mods.activities.ActivitySplash" name="minecraft" />
+    <item class="com.maleo.bussimulatorid/com.byfen.archiver.MainActivity" name="bus_simulator_id" />
+    <item class="com.maleo.bussimulatorid/com.hendrachannel.MainActivity" name="bus_simulator_id" />
+    <item class="com.maleo.bussimulatorid/com.membo.MainActivity" name="bus_simulator_id" />
     <item class="com.maleo.bussimulatorid/com.unity3d.player.UnityPlayerActivity" name="bus_simulator_id" />
     <item class="com.martinmimigames.littlemusicplayer/com.martinmimigames.littlemusicplayer.Launcher" name="mi_music" />
     <item class="com.mastobaev.poolandroid/com.unity3d.player.UnityPlayerActivity" name="icon_8_ball_pool" />
@@ -2557,9 +2779,11 @@
     <item class="com.mi.global.shop/com.mi.global.shop.locale.SwitchRegionAcitivty" name="mi_store" />
     <item class="com.mi.global.shop/com.mi.global.shopcomponents.activity.LaunchActivity" name="mi_store" />
     <item class="com.mi.globalbrowser/com.android.browser.LauncherActivity" name="mi_browser" />
+    <item class="com.mi.globalbrowser/com.google.android.archive.ReactivateActivity" name="mi_browser" />
     <item class="com.mi.globalbrowser/com.mi.globalbrowser.Main" name="mi_browser" />
     <item class="com.mi.globalbrowser/com.mi.globalbrowser.Main_icon_15" name="mi_browser" />
     <item class="com.mi.globalbrowser/com.mi.globalbrowser.Main_icon_16" name="mi_browser" />
+    <item class="com.mi.globalbrowser/com.mi.globalbrowser.Main_icon_18" name="mi_browser" />
     <item class="com.mi.globalbrowser/com.mi.globalbrowser.Main_icon_3" name="mi_browser" />
     <item class="com.mi.health/com.mi.health.home.HomeActivity" name="mi_fitness" />
     <item class="com.mi.health/com.xiaomi.fitness.login.SplashActivity" name="mi_fitness" />
@@ -2678,6 +2902,7 @@
     <item class="com.mmircil.cnb2/com.mmezonet.app.MainActivity" name="minecraft" />
     <item class="com.mmircil.cnb2/com.unity3d.player.UnityPlayerActivity" name="minecraft" />
     <item class="com.mmywhatsapp/com.mmywhatsapp.Main" name="whats_app" />
+    <item class="com.mobile.legends/com.google.android.archive.ReactivateActivity" name="mobile_legends" />
     <item class="com.mobile.legends/com.moba.unityplugin.MobaGameMainActivity" name="mobile_legends" />
     <item class="com.mobile.legends/com.moba.unityplugin.MobaGameMainActivityWithExtractor" name="mobile_legends" />
     <item class="com.mobile.legends/com.moba.unityplugin.MobaGameMainActivityWithExtractor1" name="mobile_legends" />
@@ -2745,7 +2970,6 @@
     <item class="com.mojang.minecraftpr.patch/com.mojang.minecraftpe.MainActivity" name="minecraft" />
     <item class="com.mojang.minecraftpx/com.mojang.minecraftpe.MainActivity" name="minecraft" />
     <item class="com.mojang.minecraftqf/com.mojang.minecraftpe.MainActivity" name="minecraft" />
-    <item class="com.mojang.minecrafttrialpe/com.mojang.minecraftpe.MainActivity" name="minecraft" />
     <item class="com.mojang.minecrafttrialpe/com.mojang.minecraftpe.MainActivity" name="minecraft_trial" />
     <item class="com.mojangcanada.minecraftpe/com.mojang.minecraftpe.Minecraft_Market" name="minecraft" />
     <item class="com.mojanprs.minecrafto/com.mojang.minecraftpe.MainActivity" name="minecraft" />
@@ -2808,6 +3032,8 @@
     <item class="com.musicplan.playermusic/com.musicplan.playermusic.activities.MainActivity" name="apple_music" />
     <item class="com.musicspotube.musicexperience/com.ryanheise.audioservice.AudioServiceActivity" name="spotube" />
     <item class="com.muso.musicplayer/com.muso.musicplayer.MainActivity" name="apple_music" />
+    <item class="com.muso.musicplayer/com.muso.musicplayer.activity.DefaultIconPlaceActivity" name="apple_music" />
+    <item class="com.muso.musicplayer/com.muso.musicplayer.activity.MxIconPlaceActivity" name="apple_music" />
     <item class="com.myfitnesspal.android/com.google.android.archive.ReactivateActivity" name="my_fitness_pal" />
     <item class="com.myfitnesspal.android/com.min.n.MainActivity" name="my_fitness_pal" />
     <item class="com.myfitnesspal.android/com.myfitnesspal.android.login.Welcome" name="my_fitness_pal" />
@@ -2826,6 +3052,7 @@
     <item class="com.netease.mc.lenovo/com.netease.ntunisdk.external.protocol.ProtocolLauncher" name="minecraft" />
     <item class="com.netease.mc.nearme.gamecenter/com.netease.ntunisdk.external.protocol.ProtocolLauncher" name="minecraft" />
     <item class="com.netease.mc.qihoo/com.netease.ntunisdk.external.protocol.ProtocolLauncher" name="minecraft" />
+    <item class="com.netease.newspike/com.google.android.archive.ReactivateActivity" name="blood_strike" />
     <item class="com.netease.newspike/com.netease.game.MessiahNativeActivity" name="blood_strike" />
     <item class="com.netease.newspikeme/com.netease.game.MessiahNativeActivity" name="blood_strike" />
     <item class="com.netease.x19/com.netease.ntunisdk.external.protocol.ProtocolLauncher" name="minecraft" />
@@ -2946,6 +3173,7 @@
     <item class="com.ontim.fmradio/com.ontim.fmradio.activities.MainActivity" name="radio" />
     <item class="com.onyx.appmarket/com.onyx.appmarket.activity.AppMarketActivity" name="galaxy_store" />
     <item class="com.openai.chatgpt/com.google.android.archive.ReactivateActivity" name="chat_gpt" />
+    <item class="com.openai.chatgpt/com.openai.chatgpt.CodexLauncherActivity" name="chat_gpt" />
     <item class="com.openai.chatgpt/com.openai.chatgpt.MainActivity" name="chat_gpt" />
     <item class="com.openai.chatgpt/md.elway.evo.screen.chat.ChatActivity" name="chat_gpt" />
     <item class="com.opennotes/com.opennotes.featureNode.presentation.MainActivityDefault" name="fossify_notes" />
@@ -2992,6 +3220,7 @@
     <item class="com.oppo.community/com.oppo.store.OFestivalLauncherActivity" name="oppo_community" />
     <item class="com.oppo.gallery3d/.app.Gallery" name="oppo_gallery" />
     <item class="com.oppo.gallery3d/com.oppo.gallery3d.app.Gallery" name="oppo_gallery" />
+    <item class="com.oppo.market/com.heytap.cdo.client.search.SearchActivityDesktop" name="oppo_store" />
     <item class="com.oppo.market/com.oplus.trashclean.ui.TrashCleanActivityDesktop" name="oppo_store" />
     <item class="com.oppo.market/com.oppo.cdo.ui.external.desktop.DeskHotAppActivity" name="oppo_store" />
     <item class="com.oppo.market/com.oppo.cdo.ui.external.desktop.DeskHotGameActivity" name="oppo_store" />
@@ -3004,6 +3233,7 @@
     <item class="com.oppo.music/com.oppo.music.MusicThemeStartActivity" name="oppo_music" />
     <item class="com.oppo.music/com.oppo.music.adutils.SplashActivity" name="oppo_music" />
     <item class="com.oppo.store.saas/com.heytap.store.view.SplashActivity" name="oppo_store" />
+    <item class="com.oppo.store/com.oppo.store.FestivalLauncherActivity" name="oppo_store" />
     <item class="com.oppo.store/com.oppo.store.InitActivity" name="oppo_store" />
     <item class="com.oppo.store/com.oppo.store.OFestivalLauncherActivity" name="oppo_store" />
     <item class="com.oppo.store/com.oppo.store.SplashActivity" name="oppo_store" />
@@ -3025,6 +3255,7 @@
     <item class="com.outfit7.mytalkingangela2/com.outfit7.felis.SplashActivityChangeableIcon" name="my_talking_angela2" />
     <item class="com.outfit7.mytalkingangela2/com.outfit7.felis.SplashActivityFour" name="my_talking_angela2" />
     <item class="com.outfit7.mytalkingangela2/com.outfit7.sabretooth.MainActivity" name="my_talking_angela2" />
+    <item class="com.outfit7.mytalkingtom2/com.google.android.archive.ReactivateActivity" name="my_talking_tom2" />
     <item class="com.outfit7.mytalkingtom2/com.outfit7.felis.SplashActivity" name="my_talking_tom2" />
     <item class="com.outfit7.mytalkingtom2/com.outfit7.felis.SplashActivityChangeableIcon" name="my_talking_tom2" />
     <item class="com.outfit7.mytalkingtom2/com.outfit7.felis.SplashActivityFour" name="my_talking_tom2" />
@@ -3075,6 +3306,7 @@
     <item class="com.pixelperfectdude.htdrive/com.unity3d.player.UnityPlayerActivity" name="drive" />
     <item class="com.playdead.limbo.egs.full/com.playdead.limbo.LimboActivity" name="limbo" />
     <item class="com.playdead.limbo.full/com.playdead.limbo.LimboActivity" name="limbo" />
+    <item class="com.playdemic.golf.android/com.google.android.archive.ReactivateActivity" name="golf_clash" />
     <item class="com.playdemic.golf.android/com.playdemic.golf.android.Golf" name="golf_clash" />
     <item class="com.playdigious.deadcells.epic/com.playdigious.deadcells.mobile.DeadCells" name="dead_cells" />
     <item class="com.playdigious.deadcells.mobile/com.an1.unpackdata.MainActivity" name="dead_cells" />
@@ -3223,13 +3455,20 @@
     <item class="com.riotgames.league.teamfighttactics.pbe/com.epicgames.unreal.SplashActivity" name="teamfight_tactics_pbe" />
     <item class="com.riotgames.league.teamfighttactics/com.epicgames.unreal.SplashActivity" name="teamfight_tactics" />
     <item class="com.riotgames.league.teamfighttactics/com.riotgames.leagueoflegends.RiotNativeActivity" name="teamfight_tactics" />
+    <item class="com.riotgames.league.wildrift/com.google.android.archive.ReactivateActivity" name="wild_rift" />
     <item class="com.riotgames.league.wildrift/com.tencent.lolm.lgame" name="wild_rift" />
     <item class="com.riotgames.legendsofruneterra/com.riotgames.legendsofruneterra.LoRActivity" name="legends_of_runeterra" />
     <item class="com.riotgames.legendsofruneterra/com.riotgames.mobilesdk.RiotSDKActivity" name="legends_of_runeterra" />
+    <item class="com.riotgames.mobile.leagueconnect/com.google.android.archive.ReactivateActivity" name="riot_mobile" />
     <item class="com.riotgames.mobile.leagueconnect/com.riotgames.mobile.leagueconnect.ui.MainActivity" name="riot_mobile" />
     <item class="com.riotgames.mobile.leagueconnect/com.riotgames.mobile.leagueconnect.ui.SplashActivity" name="riot_mobile" />
+    <item class="com.riotgames.mobile.leagueconnect/com.riotgames.mobile.leagueconnect.ui.SplashActivityom.riotgames.mobile.leagueconnect" name="riot_mobile" />
     <item class="com.risa.umbra/com.risa.umbra.module_home.HomeActivityNew" name="loklok" />
     <item class="com.rk.xededitor/com.rk.activities.main.MainActivity" name="xed_editor" />
+    <item class="com.rk.xededitor/com.rk.xededitor.MainActivity.MainActivity" name="xed_editor" />
+    <item class="com.rk.xededitor/com.rk.xededitor.activities.MainActivity.MainActivity" name="xed_editor" />
+    <item class="com.rk.xededitor/com.rk.xededitor.activities.main.MainActivity" name="xed_editor" />
+    <item class="com.rk.xededitor/com.rk.xededitor.ui.activities.main.MainActivity" name="xed_editor" />
     <item class="com.roblox.client.samsunggalaxy/com.roblox.client.startup.ActivitySplash" name="roblox" />
     <item class="com.roblox.client.samsunggalaxy/com.roblox.client.startup.LauncherAliasClassic" name="roblox" />
     <item class="com.roblox.client.samsunggalaxy/com.roblox.client.startup.LauncherAliasMain" name="roblox" />
@@ -3252,6 +3491,7 @@
     <item class="com.rootapp.mobile/com.rootapp.mobile.MainActivity" name="shizuku" />
     <item class="com.rootapp.mobile/moe.shizuku.manager.MainActivity" name="shizuku" />
     <item class="com.rovio.angrybirdsfriends/com.amazon.securebrowser.SecureBrowserActivity" name="ab_friends" />
+    <item class="com.rovio.angrybirdsfriends/com.min.n.MainActivity" name="ab_friends" />
     <item class="com.ruangguru.livestudents/com.ruangguru.livestudents.modules.front.ui.splash.SplashActivity" name="ruangguru" />
     <item class="com.runtastic.android/com.runtastic.android.activities" name="adidas_running" />
     <item class="com.runtastic.android/com.runtastic.android.activities.StartActivity" name="adidas_running" />
@@ -3288,6 +3528,8 @@
     <item class="com.samsung.android.email.provider/com.samsung.android.email.ui.activity.MessageListXL" name="samsung_email" />
     <item class="com.samsung.android.galaxy/com.samsung.android.galaxy.MainActivity" name="samsung_shop" />
     <item class="com.samsung.android.game.gamehome/.app.MainActivity" name="samsung_gaming_hub" />
+    <item class="com.samsung.android.game.gamehome/com.samsung.android.game.gamehome.activity.StartActivity" name="samsung_gaming_hub" />
+    <item class="com.samsung.android.game.gamehome/com.samsung.android.game.gamehome.activity.StartActivityCN" name="samsung_gaming_hub" />
     <item class="com.samsung.android.game.gamehome/com.samsung.android.game.gamehome.app.MainActivity" name="samsung_gaming_hub" />
     <item class="com.samsung.android.goodlock/com.samsung.android.goodlock.MainActivity" name="good_lock" />
     <item class="com.samsung.android.goodlock/com.samsung.android.goodlock.presentation.view.LaunchActivity" name="good_lock" />
@@ -3324,11 +3566,13 @@
     <item class="com.samsung.ecomm/com.samsung.ecomm.global.shop_app.MainActivity" name="samsung_shop" />
     <item class="com.samsung.mdl.radio/com.samsung.mdl.radio.MainActivity" name="radio" />
     <item class="com.samsung.oh/com.samsung.oh.MainActivity" name="samsung_members" />
+    <item class="com.samsung.shop/com.samsung.ecomm.global.shop_app.BlackFridayActivity" name="samsung_shop" />
     <item class="com.samsung.shop/com.samsung.ecomm.global.shop_app.MainActivity" name="samsung_shop" />
     <item class="com.samsung.shop/com.samsung.shop.MainActivity" name="samsung_shop" />
     <item class="com.samsung.sree/com.samsung.sree.ui.MainActivity" name="samsung_global_goals" />
     <item class="com.samsungar.shop/com.samsungar.shop.MainActivity" name="samsung_shop" />
     <item class="com.sand.airsos/com.sand.airsos.ui.SplashActivity" name="mi_remote" />
+    <item class="com.sand.airsos/com.sand.airsos.ui.SplashActivity_" name="mi_remote" />
     <item class="com.sathwbg.easymessager/com.sathwbg.easymessager.Icon0" name="whats_app" />
     <item class="com.schibsted.bomnegocio.androidApp/com.olxbr.home.implementation.HomeActivity" name="olx" />
     <item class="com.schibsted.bomnegocio.androidApp/com.olxbr.splash.implementation.presentation.SplashActivity" name="olx" />
@@ -3341,6 +3585,7 @@
     <item class="com.scroll.post.for.instagram.panorama.caro/com.scrollpost.caro.activity.SplashActivity" name="instagram" />
     <item class="com.sd.onestepapp/com.sd.onestepapp.GoogleActivity" name="google" />
     <item class="com.search.music.mp3.musicplayer/com.search.music.ui.main.MainAct" name="apple_music" />
+    <item class="com.search.music.mp3.musicplayer/com.search.music.ui.main.MainActivity" name="apple_music" />
     <item class="com.seatech.bluebird/com.seatech.bluebird.ui.MainActivity" name="my_bluebird" />
     <item class="com.sec.android.app.camera/.Camera" name="samsung_camera" />
     <item class="com.sec.android.app.camera/com.sec.android.app.camera.Camera" name="samsung_camera" />
@@ -3388,6 +3633,7 @@
     <item class="com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.VNMainActivity" name="samsung_voice_recorder" />
     <item class="com.sec.android.easyMover/.ui.launch.LauncherActivity" name="smart_switch" />
     <item class="com.sec.android.easyMover/com.sec.android.easyMover.DistributionActivity" name="smart_switch" />
+    <item class="com.sec.android.easyMover/com.sec.android.easyMover.DistributionNoIconActivity" name="smart_switch" />
     <item class="com.sec.android.easyMover/com.sec.android.easyMover.ui.launch.LauncherActivity" name="smart_switch" />
     <item class="com.sec.android.gallery3d/.app.GalleryOpaqueActivity" name="samsung_gallery" />
     <item class="com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity" name="samsung_gallery" />
@@ -3396,9 +3642,12 @@
     <item class="com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryOpaqueActivity" name="samsung_gallery" />
     <item class="com.sec.penup/com.sec.penup.ui.SplashActivity" name="penup" />
     <item class="com.sgpcradio/com.sgpcradio.MainActivity" name="radio" />
+    <item class="com.shaiban.audioplayer.mplayer/com.google.android.archive.ReactivateActivity" name="apple_music" />
     <item class="com.shaiban.audioplayer.mplayer/com.shaiban.audioplayer.mplayer.app.navigation.NavigatingActivity" name="apple_music" />
     <item class="com.shaiban.audioplayer.mplayer/com.shaiban.audioplayer.mplayer.common.splash.NavigatingActivity" name="apple_music" />
+    <item class="com.shaiban.audioplayer.mplayer/com.shaiban.audioplayer.mplayer.common.splash.SplashActivity" name="apple_music" />
     <item class="com.shaiban.audioplayer.mplayer/com.shaiban.audioplayer.mplayer.ui.activities.SplashActivity" name="apple_music" />
+    <item class="com.shaiban.audioplayer.mplayer/com.shaiban.audioplayer.mplayer.ui.splash.SplashActivity" name="apple_music" />
     <item class="com.sharekaro.app/com.sharekaro.app.flash.FlashActivity" name="share_karo" />
     <item class="com.shatteredpixel.shatteredpixeldungeon/com.shatteredpixel.shatteredpixeldungeon.ShatteredPixelDungeon" name="shattered_pixel_dungeon" />
     <item class="com.shatteredpixel.shatteredpixeldungeon/com.shatteredpixel.shatteredpixeldungeon.android.AndroidLauncher" name="shattered_pixel_dungeon" />
@@ -3476,7 +3725,9 @@
     <item class="com.smartfren/com.smartfren.SplashActivity" name="my_sf" />
     <item class="com.smule.singandroid/com.smule.singandroid.StartupActivity" name="smule" />
     <item class="com.smule.singandroid/com.smule.singandroid.StartupActivity_" name="smule" />
+    <item class="com.snake.io.slither.worms/com.nf.demo.AppActivity" name="snake_lite" />
     <item class="com.snake.io.slither.worms/com.nf.demo.LaunchActivity" name="snake_lite" />
+    <item class="com.snake.io.slither.worms/com.snake1.oppo.AppActivity" name="snake_lite" />
     <item class="com.snapchat.android/.LandingPageActivity" name="snapchat" />
     <item class="com.snapchat.android/com.google.android.archive.ReactivateActivity" name="snapchat" />
     <item class="com.snapchat.android/com.snap.mushroom.MushroomMainActivity" name="snapchat" />
@@ -3567,7 +3818,9 @@
     <item class="com.snowcorp.stickerly.android/com.google.android.archive.ReactivateActivity" name="stickerly" />
     <item class="com.snowcorp.stickerly.android/com.snowcorp.stickerly.android.LauncherEntryActivity" name="stickerly" />
     <item class="com.snowcorp.stickerly.android/com.snowcorp.stickerly.android.main.ui.LauncherEntryActivity" name="stickerly" />
+    <item class="com.soccer.score.star/com.androidgamegou.androidutils.AndroidUtils" name="soccer_superstar" />
     <item class="com.soccer.score.star/com.unity3d.player.UnityPlayerActivity" name="soccer_superstar" />
+    <item class="com.soccer.score.star/io.unity.sdk.android.UnityLauncher" name="soccer_superstar" />
     <item class="com.socialnmobile.dictapps.notepad.color.note/com.socialnmobile.colornote.activity.Main" name="color_note" />
     <item class="com.socialnmobile.dictapps.notepad.color.note/com.socialnmobile.colornote.activity.NoteList" name="color_note" />
     <item class="com.sofascore.results/com.sofascore.results.activity.StartActivity" name="sofascore" />
@@ -3654,6 +3907,7 @@
     <item class="com.strava/com.strava.SplashActivityRunningIcon" name="strava" />
     <item class="com.strava/com.strava.SplashActivityTealIcon" name="strava" />
     <item class="com.streetwriters.notesnook/com.streetwriters.notesnook.MainActivity" name="notesnook" />
+    <item class="com.stremio.one/com.google.android.archive.ReactivateActivity" name="stremio" />
     <item class="com.stremio.one/com.stremio.MainActivity" name="stremio" />
     <item class="com.stremio.one/com.stremio.android.MainActivity" name="stremio" />
     <item class="com.stremio.one/com.stremio.tv.MainActivity" name="stremio" />
@@ -3672,6 +3926,7 @@
     <item class="com.supertorpe.chessendgametraining/com.supertorpe.chessendgametraining.LauncherActivity" name="chess" />
     <item class="com.swordfish.lemuroid/com.google.android.archive.ReactivateActivity" name="lemuroid" />
     <item class="com.swordfish.lemuroid/com.swordfish.lemuroid.app.mobile.feature.main.MainActivity" name="lemuroid" />
+    <item class="com.sybogames.subway.surfers.game/com.google.android.archive.ReactivateActivity" name="subway_surfers" />
     <item class="com.sybogames.subway.surfers.game/com.google.firebase.MessagingUnityPlayerActivity" name="subway_surfers" />
     <item class="com.sybogames.subway.surfers.game/com.sybo.subway2.SubCityPlayerActivity" name="subway_surfers" />
     <item class="com.tailscale.ipn/com.tailscale.ipn.IPNActivity" name="tailscale" />
@@ -3686,6 +3941,7 @@
     <item class="com.tarparos.phigaea/com.tarparos.phigaea.module_home.HomeActivityNew" name="loklok" />
     <item class="com.tasmanic.radio.fm/com.tasmanic.radio.fm.GDPRLauncherActivity" name="radio" />
     <item class="com.taxsee.taxsee/com.taxsee.base.ui.activities.SplashScreen" name="maxim" />
+    <item class="com.taxsee.taxsee/com.taxsee.taxsee.AppIcon1" name="maxim" />
     <item class="com.taxsee.taxsee/com.taxsee.taxsee.AppIcon2" name="maxim" />
     <item class="com.taxsee.taxsee/com.taxsee.taxsee.AppIcon8" name="maxim" />
     <item class="com.taxsee.taxsee/com.taxsee.taxsee.AppIconGeoMarker" name="maxim" />
@@ -3709,6 +3965,7 @@
     <item class="com.telkomsel.telkomselcm/com.telkomsel.telkomselcm.application.ied" name="my_telkomsel" />
     <item class="com.telkomsel.telkomselcm/com.telkomsel.telkomselcm.launcher_fd7e80b7d960d23fa7a39d68edda4df39982a283dcce91869492fcc244a1df93" name="my_telkomsel" />
     <item class="com.tencent.ibg.joox/com.tencent.wemusic.ui.main.LauncherUI" name="joox" />
+    <item class="com.tencent.ibg.joox/com.tencent.wemusic.ui.main.launchIcon.AliasDefaultLauncherUI" name="joox" />
     <item class="com.tencent.ig/com.droiddeck.launcher.MainActivity" name="pubg_mobile" />
     <item class="com.tencent.ig/com.epicgames.ue4.SplashActivity" name="pubg_mobile" />
     <item class="com.tencent.ig/com.xj.app.DeepLinkRouterActivity" name="pubg_mobile" />
@@ -3745,6 +4002,7 @@
     <item class="com.termux.widget/com.termux.widget.activities.TermuxWidgetLauncherActivity" name="termux" />
     <item class="com.termux.window/com.termux.window.TermuxFloatActivity" name="termux" />
     <item class="com.termux/.app.TermuxActivity" name="termux" />
+    <item class="com.termux/com.termux.KickStart" name="termux" />
     <item class="com.termux/com.termux.app.TermuxActivity" name="termux" />
     <item class="com.termux/com.termux.app.TermuxFailsafeActivity" name="termux" />
     <item class="com.termux/com.termux.zerocore.guide.TermuxGuideActivity" name="termux" />
@@ -3785,11 +4043,17 @@
     <item class="com.tokopedia.tkpd/com.tokopedia.tkpd.CunsumerSplashScreen" name="tokopedia" />
     <item class="com.tokopedia.tkpd/com.tokopedia.tkpd.SplashScreen" name="tokopedia" />
     <item class="com.tomorrowland.oneworldradio/com.tomorrowland.oneworldradio.RadioActivity" name="radio" />
+    <item class="com.ton_keeper/com.google.android.archive.ReactivateActivity" name="tonkeeper" />
     <item class="com.ton_keeper/com.ton_keeper.MainActivity" name="tonkeeper" />
     <item class="com.ton_keeper/com.ton_keeper.RootActivity" name="tonkeeper" />
+    <item class="com.ton_keeper/com.ton_keeper.TonkeeperActivity" name="tonkeeper" />
+    <item class="com.ton_keeper/com.tonapps.tonkeeper.AccentLauncherIcon" name="tonkeeper" />
+    <item class="com.ton_keeper/com.tonapps.tonkeeper.DarkLauncherIcon" name="tonkeeper" />
     <item class="com.ton_keeper/com.tonapps.tonkeeper.DefaultLauncherIcon" name="tonkeeper" />
+    <item class="com.ton_keeper/com.tonapps.tonkeeper.ui.screen.root.RootActivity" name="tonkeeper" />
     <item class="com.tools.remotetv2.airemote/com.tools.remotetv2.airemote.ui.splash.SplashActivity" name="mi_remote" />
     <item class="com.torg.torg/pl.tablica2.app.startup.activity.StartupActivity" name="olx" />
+    <item class="com.tradingview.tradingviewapp/com.google.android.archive.ReactivateActivity" name="tradingview" />
     <item class="com.tradingview.tradingviewapp/com.tradingview.tradingviewapp.root.view.RootActivity" name="tradingview" />
     <item class="com.transjakmobile/com.transjakmobile.MainActivity" name="transjakarta" />
     <item class="com.transjakmobile/com.transjakmobile.MainActivityDefault" name="transjakarta" />
@@ -3802,16 +4066,22 @@
     <item class="com.transsion.carlcare/com.transsion.carlcare.MainActivity" name="carlcare" />
     <item class="com.transsion.deskclock/com.transsion.deskclock.DeskClock" name="infinix_clock" />
     <item class="com.transsion.filemanagerx/com.transsion.filemanagerx.MainFilemanagerActivity" name="infinix_file_manager" />
+    <item class="com.transsion.filemanagerx/com.transsion.filemanagerx.ui.launch.SplashActivity" name="infinix_file_manager" />
     <item class="com.transsion.filemanagerx/com.transsion.filemanagerx.ui.main.MainActivity" name="infinix_file_manager" />
     <item class="com.transsion.fmradio/com.funbase.xradio.activity.SplashActivity" name="radio" />
     <item class="com.transsion.fmradio/com.funbase.xradio.home.activity.MainActivity" name="radio" />
     <item class="com.transsion.fmradio/com.transsion.fmradio.FmMainActivity" name="radio" />
+    <item class="com.transsion.hilauncher/com.android.launcher3.DynamicVirtualEntryActivity" name="vivo_themes" />
+    <item class="com.transsion.hilauncher/com.transsion.hilauncher.DynamicVirtualEntryActivity" name="vivo_themes" />
     <item class="com.transsion.hilauncher/com.transsion.theme.MainActivity" name="vivo_themes" />
     <item class="com.transsion.hilauncher/com.transsion.theme.common.XThemeMain" name="vivo_themes" />
     <item class="com.transsion.irremote/com.transsion.irremote.ui.SplashActivity" name="mi_remote" />
+    <item class="com.transsion.phoenix/com.google.android.archive.ReactivateActivity" name="phoenix_browser" />
     <item class="com.transsion.phoenix/com.proj.sun.activity.LaunchActivity" name="phoenix_browser" />
     <item class="com.transsion.phoenix/com.proj.sun.activity.LaunchActivityAlias" name="phoenix_browser" />
     <item class="com.transsion.smartmessage/com.android.messaging.ui.conversationlist.ConversationListActivity" name="infinix_messages" />
+    <item class="com.transsion.theme/com.transsion.theme.XThemeMain" name="x_theme" />
+    <item class="com.transsion.theme/com.transsion.theme.business.store.main.ThemeMainActivity" name="x_theme" />
     <item class="com.transsion.theme/com.transsion.theme.common.XThemeMain" name="x_theme" />
     <item class="com.transsnet.store/com.afmobi.palmplay.StartActivity" name="palm_store" />
     <item class="com.trassion.infinix.xclub/com.trassion.infinix.xclub.ui.main.activity.SplashActivity" name="x_club" />
@@ -3821,6 +4091,7 @@
     <item class="com.tsel.telkomselku/com.tsel.telkomselku.presentation.dynamiciframe.DynamicIframeActivity" name="my_telkomsel" />
     <item class="com.tuneradios.maranhao/com.tuneradios.maranhao.activities.ActivitySplash" name="radio" />
     <item class="com.turbolabz.instantchess.android.googleplay/com.google.firebase.MessagingUnityPlayerActivity" name="chess" />
+    <item class="com.tuya.smart/com.google.android.archive.ReactivateActivity" name="tuya" />
     <item class="com.tuya.smart/com.smart.ThingSplashActivity" name="tuya" />
     <item class="com.tuya.smart/com.smart.TuyaSplashActivity" name="tuya" />
     <item class="com.tv.loklok/com.loklok.flash.android.MainActivity" name="loklok" />
@@ -3861,6 +4132,7 @@
     <item class="com.twitter.android/com.x.appicon.icon10" name="x" />
     <item class="com.twitter.android/com.yrwl.admanager.bytedance.SplashActivity" name="x" />
     <item class="com.twitter.androie/com.twitter.androie.StartActivity" name="x" />
+    <item class="com.twitter.androie/com.x.android.main.MainActivity" name="x" />
     <item class="com.twostar.flickchess/com.unity3d.player.UnityPlayerActivity" name="chess" />
     <item class="com.ubisoft.uplay/com.ubisoft.uplay.MainProxyActivity" name="ubisoft_connect" />
     <item class="com.ubisoft.uplay/com.ubisoft.uplay.SplashActivity" name="ubisoft_connect" />
@@ -3904,6 +4176,7 @@
     <item class="com.universal.tv.remote.control.screen.mirroring/com.universal.tv.remote.control.screen.mirroring.inapp.SplashActivity" name="mi_remote" />
     <item class="com.universal.tv.remote.control.screen.mirroring/com.universal.tv.remote.control.screen.mirroring.ui.screens.SplashActivity" name="mi_remote" />
     <item class="com.universe.messenger/com.maswhatsapp.Icon0" name="whats_app" />
+    <item class="com.universe.messenger/com.universe.messenger.0" name="whats_app" />
     <item class="com.universe.messenger/com.universe.messenger.22" name="whats_app" />
     <item class="com.universe.messenger/com.universe.messenger.23" name="whats_app" />
     <item class="com.universe.messenger/com.universe.messenger.Icon0" name="whats_app" />
@@ -3938,6 +4211,8 @@
     <item class="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.MainActivity" name="steam" />
     <item class="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.SteamGuardActivity" name="steam" />
     <item class="com.valvesoftware.android.steam.friendsui/com.valvesoftware.android.steam.friendsui.MainActivity" name="steam_chat" />
+    <item class="com.valvesoftware.android.steam.friendsui/host.exp.exponent.MainActivity" name="steam_chat" />
+    <item class="com.valvesoftware.steamlink/com.google.android.archive.ReactivateActivity" name="steam_link" />
     <item class="com.valvesoftware.steamlink/com.valvesoftware.steamlink.SteamShellActivity" name="steam_link" />
     <item class="com.valvesoftware.underlords/com.valvesoftware.underlords.applauncher" name="dota_underlords" />
     <item class="com.vanced.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity" name="you_tube_music" />
@@ -4022,6 +4297,8 @@
     <item class="com.vivo.appstore/com.vivo.appstore.desktopfolder.DesktopFolderNewAppActivity" name="v_appstore" />
     <item class="com.vivo.appstore/com.vivo.appstore.desktopfolder.DesktopFolderNewGameActivity" name="v_appstore" />
     <item class="com.vivo.browser/com.vivo.browser.BrowserActivity" name="vivo_browser" />
+    <item class="com.vivo.browser/com.vivo.browser.filemanager.FileDocNew_OverAndroid16" name="vivo_browser" />
+    <item class="com.vivo.browser/com.vivo.browser.filemanager.FileDocNew_vivo" name="vivo_browser" />
     <item class="com.vivo.camera/com.vivo.camera.CameraActivity" name="vivo_camera" />
     <item class="com.vivo.easyshare/com.vivo.easyshare.activity.SplashScreenActivity" name="easy_share" />
     <item class="com.vivo.filemanager/com.vivo.filemanager.MainActivity" name="vivo_file_manager" />
@@ -4062,16 +4339,24 @@
     <item class="com.vkontakte.android/dev.akane.runtime.launcher.IconAlias.Monet.Vk" name="vk" />
     <item class="com.vng.pubgmobile/com.epicgames.ue4.SplashActivity" name="pubg_mobile" />
     <item class="com.vpnbottle.melon.free.unblock.fast.vpn/com.melon.vpn.tool.SplashActivity" name="turbo_vpn" />
+    <item class="com.vtosters.lite/com.vtosters.lite.VTIconDefault" name="vk" />
+    <item class="com.vtosters.lite/com.vtosters.lite.VTIconVK" name="vk" />
     <item class="com.vtosters.lite/com.vtosters.lite.id00" name="vk" />
+    <item class="com.vtosters.lite/com.vtosters.lite.id02" name="vk" />
     <item class="com.vtosters.lite/com.vtosters.lite.id10" name="vk" />
+    <item class="com.vtosters.lite/com.vtosters.lite.id11" name="vk" />
     <item class="com.vtosters.lite/com.vtosters.lite.id111" name="vk" />
+    <item class="com.vtosters.lite/com.vtosters.lite.id112" name="vk" />
     <item class="com.vtosters.lite/com.vtosters.lite.id160" name="vk" />
     <item class="com.vtosters.lite/com.vtosters.lite.id161" name="vk" />
     <item class="com.vtosters.lite/com.vtosters.lite.id171" name="vk" />
+    <item class="com.vtosters.lite/com.vtosters.lite.id20" name="vk" />
+    <item class="com.vtosters.lite/com.vtosters.lite.id250" name="vk" />
     <item class="com.vtosters.lite/com.vtosters.lite.id50" name="vk" />
     <item class="com.vuclip.viu/com.viu.phone.ui.activity.WelcomeActivity" name="viu" />
     <item class="com.vuclip.viu/com.viu.phone.v2.presentation.RouterActivity" name="viu" />
     <item class="com.vuclip.viu/com.vuclip.viu.ui.screens.MainActivity" name="viu" />
+    <item class="com.wallet.crypto.trustapp/com.google.android.archive.ReactivateActivity" name="trust_wallet" />
     <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity" name="trust_wallet" />
     <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity.dark_mode" name="trust_wallet" />
     <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.app.AppActivity.default" name="trust_wallet" />
@@ -4080,6 +4365,7 @@
     <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.start.activity.RootHostActivity" name="trust_wallet" />
     <item class="com.wallet.crypto.trustapp/com.wallet.crypto.trustapp.ui.start.activity.StartActivity" name="trust_wallet" />
     <item class="com.warptec.escradio/de.konsole_labs.webapp.library.activity.MainActivity" name="radio" />
+    <item class="com.waze/com.google.android.archive.ReactivateActivity" name="waze" />
     <item class="com.waze/com.waze.FreeMapAppActivity" name="waze" />
     <item class="com.wbd.stream/com.wbd.fuse.appcore.FuseActivity" name="max" />
     <item class="com.wbd.stream/com.wbd.stream.MainActivity" name="max" />
@@ -4240,6 +4526,7 @@
     <item class="com.whatsapp/com.whatsapp.mod.Mulbhut-05" name="whats_app" />
     <item class="com.whatsapplitex/com.whatsapplitex.Main" name="whats_app" />
     <item class="com.wiki_kids.wikidsanimals/com.wiki_kids.wikids.MainActivity" name="wikids" />
+    <item class="com.wildspike.wormszone/com.d.a" name="worms_zone" />
     <item class="com.wildspike.wormszone/com.wildspike.wormszone.GameActivity" name="worms_zone" />
     <item class="com.winamp.release/com.winamp.winamp.activities.MainActivity" name="winamp" />
     <item class="com.winamp.release/com.winamp.winamp.activities.MainActivityLegacyBlue" name="winamp" />
@@ -4250,11 +4537,37 @@
     <item class="com.woi.liputan6.android/com.woi.liputan6.android.activity.Splash" name="liputan6" />
     <item class="com.worldance.drama/com.worldance.novel.pages.splash.SplashActivity" name="melolo" />
     <item class="com.wssdlc/com.whatsapp.Main" name="whats_app" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.AssistantActivity" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.BardActivity" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.GameActivity" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.MusicSearchActivity" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.PasswordManagerActivity" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.SettingsActivity" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.WeatherActivity" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.activity.ManagerActivity" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.activity.SettingsActivity" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcut.AssistantActivity" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcut.GamesActivity" name="google_lens" />
     <item class="com.wstxda.gsl/com.wstxda.gsl.shortcut.LensActivity" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcut.MusicSearchActivity" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcut.PasswordManagerActivity" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcut.WeatherActivity" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.AssistantShortcut" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.CollectionsShortcut" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.FilesShortcut" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.FinanceShortcut" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.GamesShortcut" name="google_lens" />
     <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.IncognitoShortcut" name="google_lens" />
     <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.LensShortcut" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.MusicSearchShortcut" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.PasswordManagerShortcut" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.QuickShareShortcut" name="google_lens" />
     <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.ScannerShortcut" name="google_lens" />
     <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.SearchShortcut" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.ShoppingShortcut" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.TravelShortcut" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.shortcuts.WeatherShortcut" name="google_lens" />
+    <item class="com.wstxda.gsl/com.wstxda.gsl.ui.SettingsActivity" name="google_lens" />
     <item class="com.x8bit.bitwarden.beta/com.x8bit.bitwarden.MainActivity" name="bitwarden" />
     <item class="com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity" name="bitwarden" />
     <item class="com.x8bit.bitwarden/md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity" name="bitwarden" />
@@ -4295,7 +4608,10 @@
     <item class="com.yek.android.uniqlo/com.yek.android.uniqlo.activity.WelcomeActivity" name="uniqlo" />
     <item class="com.yft.systemmanager/com.yft.systemmanager.MainActivity" name="phone_manager" />
     <item class="com.ymwhatsapp/com.ymwhatsapp.Main" name="whats_app" />
+    <item class="com.youmusic.magictiles/com.fiveplay.mod.RMS.Recovery" name="magic_tiles3" />
+    <item class="com.youmusic.magictiles/com.google.android.archive.ReactivateActivity" name="magic_tiles3" />
     <item class="com.youmusic.magictiles/com.youmusic.magictiles.AmaUnityPlayerActivity" name="magic_tiles3" />
+    <item class="com.youmusic.magictiles/com.youmusic.magictiles.UnityPlayerActivity2" name="magic_tiles3" />
     <item class="com.yowhatsapp/com.yowhatsapp.0" name="whats_app" />
     <item class="com.yowhatsapp/com.yowhatsapp.Icon0" name="whats_app" />
     <item class="com.yppfnk.client/com.roblox.client.startup.ActivitySplash" name="roblox" />
@@ -4381,6 +4697,7 @@
     <item class="de.melvil.noten/de.melvil.noten.MainActivity" name="apple_music" />
     <item class="de.mm20.launcher2.release/de.mm20.launcher2.ui.launcher.LauncherActivity" name="kvaesitso" />
     <item class="de.mm20.launcher2.release/de.mm20.launcher2.ui.legacy.activity.LauncherActivity" name="kvaesitso" />
+    <item class="de.nulide.findmydevice/de.nulide.findmydevice.MainActivity" name="find_my_device" />
     <item class="de.nulide.findmydevice/de.nulide.findmydevice.ui.MainActivity" name="find_my_device" />
     <item class="de.program_co.benclockradioplusplus/de.program_co.benclockradioplusplus.activities.MainActivity" name="radio" />
     <item class="de.program_co.benradioclock/de.program_co.benradioclock.activities.MainActivity" name="radio" />
@@ -4451,6 +4768,7 @@
     <item class="es.monkimun.lingokids/es.monkimun.lingokids.MainActivity" name="lingokids" />
     <item class="es.radioblanca.hitfm/es.sdos.android.project.NavHostActivity" name="radio" />
     <item class="es.rtve.playradio/es.rtve.playradio.Activity.SplashActivity_" name="radio" />
+    <item class="eu.darken.sdmse/com.google.android.archive.ReactivateActivity" name="sd_maid_se" />
     <item class="eu.darken.sdmse/eu.darken.sdmse.main.ui.MainActivity" name="sd_maid_se" />
     <item class="eu.faircode.netguard/eu.faircode.netguard.ActivityMain" name="net_guard" />
     <item class="eu.inmite.lag.radio.frekvence1/eu.inmite.lag.radio.evropa2.MainActivity" name="radio" />
@@ -4561,6 +4879,8 @@
     <item class="im.vector.app/im.vector.app.features.MainActivity" name="element" />
     <item class="im.vector.app/im.vector.application.features.Alias" name="element" />
     <item class="im.vector.app/im.vector.riotx.features.Alias" name="element" />
+    <item class="in.amazon.mShop.android.shopping/com.amazon.mShop.amazonbazaar.AmazonBazaarHomeActivityAlias" name="amazon_shopping" />
+    <item class="in.amazon.mShop.android.shopping/com.amazon.mShop.amazonnow.AmazonNowHomeActivityAlias" name="amazon_shopping" />
     <item class="in.amazon.mShop.android.shopping/com.amazon.mShop.amazonpay.AmazonPayHomeActivityAlias" name="amazon_shopping" />
     <item class="in.amazon.mShop.android.shopping/com.amazon.mShop.amazonpay.AmazonPayHomeActivityAliasWoShortcuts" name="amazon_shopping" />
     <item class="in.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" name="amazon_shopping" />
@@ -4588,9 +4908,11 @@
     <item class="io.element.android.x/com.google.android.archive.ReactivateActivity" name="element" />
     <item class="io.element.android.x/io.element.android.x.MainActivity" name="element" />
     <item class="io.elevenlabs.coreapp/io.elevenlabs.coreapp.MainActivity" name="elevenlabs" />
+    <item class="io.elevenlabs.coreapp/io.elevenlabs.mobile.MainActivity" name="elevenlabs" />
     <item class="io.ente.auth.independent/io.ente.auth.MainActivity" name="ente_auth" />
     <item class="io.ente.auth.independent/io.ente.auth.independent.IconDark" name="ente_auth" />
     <item class="io.ente.auth.independent/io.ente.auth.independent.IconDefault" name="ente_auth" />
+    <item class="io.ente.auth.independent/io.ente.auth.independent.IconOG" name="ente_auth" />
     <item class="io.ente.auth/io.ente.auth.IconDark" name="ente_auth" />
     <item class="io.ente.auth/io.ente.auth.IconDefault" name="ente_auth" />
     <item class="io.ente.auth/io.ente.auth.IconOG" name="ente_auth" />
@@ -4620,7 +4942,12 @@
     <item class="io.faceapp/io.faceapp.MainActivity" name="face_app" />
     <item class="io.faceapp/io.faceapp.MainActivityIconDefault" name="face_app" />
     <item class="io.faceapp/io.faceapp.MainActivityIconVariant4" name="face_app" />
+    <item class="io.github.aedev.flow/io.github.aedev.flow.IconAmoled" name="flow" />
+    <item class="io.github.aedev.flow/io.github.aedev.flow.IconDynamic" name="flow" />
+    <item class="io.github.aedev.flow/io.github.aedev.flow.IconFlowPlay" name="flow" />
     <item class="io.github.aedev.flow/io.github.aedev.flow.IconFlowRed" name="flow" />
+    <item class="io.github.aedev.flow/io.github.aedev.flow.IconGhost" name="flow" />
+    <item class="io.github.aedev.flow/io.github.aedev.flow.IconMonochrome" name="flow" />
     <item class="io.github.aedev.flow/io.github.aedev.flow.MainActivity" name="flow" />
     <item class="io.github.artcraftandroid.lightcraft/ai.storyteller.lightcraft.MainActivity" name="lightcraft" />
     <item class="io.github.forkmaintainers.iceraven/io.github.forkmaintainers.iceraven.App" name="iceraven" />
@@ -4634,6 +4961,7 @@
     <item class="io.github.muntashirakon.AppManager/io.github.muntashirakon.AppManager.main.SplashActivity" name="app_manager" />
     <item class="io.github.samolego.canta/io.github.samolego.canta.MainActivity" name="canta" />
     <item class="io.lifestyle.plus/io.lifestyle.plus.login.TimoLoginActivity" name="timo" />
+    <item class="io.metamask/com.google.android.archive.ReactivateActivity" name="metamask" />
     <item class="io.metamask/io.metamask.MainActivity" name="metamask" />
     <item class="io.r_a_d.radio2/io.r_a_d.radio2.MainActivity" name="radio" />
     <item class="io.safepal.wallet/io.safepal.safepalapp.MainActivity" name="safepal" />
@@ -4672,6 +5000,8 @@
     <item class="jp.co.mcdonalds.android/mcdonalds.basic.McdonaldsJapanHomeActivity" name="mc_donalds" />
     <item class="jp.dmapnavi.navi02/jp.dmapnavi.navi.Main" name="maps" />
     <item class="jp.dominos.android.orderapp/com.arizona.MainActivity" name="dominos_pizza" />
+    <item class="jp.garud.ssimulator/com.min.n.MainActivity" name="sakura_school" />
+    <item class="jp.garud.ssimulator/com.pujiadev.app.GameMainActivity" name="sakura_school" />
     <item class="jp.garud.ssimulator/com.unity3d.player.UnityPlayerActivity" name="sakura_school" />
     <item class="jp.kenpotas.android.chess3plus/unbalance.LogoActivity" name="chess" />
     <item class="jp.konami.pesam/com.epicgames.ue4.SplashActivity" name="e_football" />
@@ -4697,6 +5027,8 @@
     <item class="jp.pxv.android/jp.pxv.android.activity.HomeActivity" name="pixiv" />
     <item class="jp.pxv.android/jp.pxv.android.activity.RoutingActivity" name="pixiv" />
     <item class="jwtc.android.chess/jwtc.android.chess.start" name="chess" />
+    <item class="kodaforkustom.droidbeauty.pack/com.google.android.archive.ReactivateActivity" name="koda" />
+    <item class="kodaforkustom.droidbeauty.pack/dev.jahir.kuper.app.MainActivity" name="koda" />
     <item class="kodaforkustom.droidbeauty.pack/kodaforkustom.droidbeauty.pack.MainActivity" name="koda" />
     <item class="kr.co.rinasoft.yktime/kr.co.rinasoft.yktime.c2.LicenseCheckActivity" name="flip" />
     <item class="kr.co.rinasoft.yktime/kr.co.rinasoft.yktime.intro.IntroActivity" name="flip" />
@@ -4704,6 +5036,8 @@
     <item class="kz.slando/pl.tablica2.activities.MainActivity" name="olx" />
     <item class="kz.slando/pl.tablica2.app.startup.activity.StartupActivity" name="olx" />
     <item class="launcher.libre.dev/ch.deletescape.lawnchair.LawnchairLauncher" name="lawnchair" />
+    <item class="launcher.libre.dev/ch.deletescape.lawnchair.notes.NotesActivity" name="lawnchair" />
+    <item class="launcher.libre.dev/ch.deletescape.lawnchair.settings.ui.SettingsLauncherActivity" name="lawnchair" />
     <item class="lds.cinema21/lds.cinema21.MainActivity" name="mtix" />
     <item class="lg.tv.plus/co.maplelabs.remote.lgtv.activity.MainActivity" name="mi_remote" />
     <item class="live.shorttv.apps/com.startshorts.androidplayer.ui.activity.RoutingActivity" name="short_max" />
@@ -4721,6 +5055,7 @@
     <item class="md.obsidian/md.obsidian.MainActivity" name="obsidian" />
     <item class="me.ash.reader/me.ash.reader.MainActivity" name="read_you" />
     <item class="me.ash.reader/me.ash.reader.infrastructure.android.MainActivity" name="read_you" />
+    <item class="me.lucky.wasted/me.lucky.wasted.MainActivity" name="signal" />
     <item class="me.lucky.wasted/me.lucky.wasted.trigger.application.SignalActivity" name="signal" />
     <item class="me.proton.android.calendar/me.proton.android.calendar.presentation.MainActivity" name="proton_calendar" />
     <item class="me.proton.android.calendar/me.proton.android.calendar.presentation.main.MainActivity" name="proton_calendar" />
@@ -5250,6 +5585,7 @@
     <item class="org.mozilla.firefox/org.mozilla.firefox.AppGradientSunset" name="firefox" />
     <item class="org.mozilla.firefox/org.mozilla.firefox.AppGradientTwilight" name="firefox" />
     <item class="org.mozilla.firefox/org.mozilla.firefox.AppMinimal" name="firefox" />
+    <item class="org.mozilla.firefox/org.mozilla.firefox.AppMomo" name="firefox" />
     <item class="org.mozilla.firefox/org.mozilla.firefox.AppPixelated" name="firefox" />
     <item class="org.mozilla.firefox/org.mozilla.firefox.AppPride" name="firefox" />
     <item class="org.mozilla.firefox/org.mozilla.firefox.AppRetro2004" name="firefox" />
@@ -5291,9 +5627,41 @@
     <item class="org.schabi.newpipelegacy/org.schabi.newpipelegacy.MainActivity" name="new_pipe" />
     <item class="org.tasks/com.todoroo.astrid.activity.ShortcutActivity" name="tasks_org" />
     <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.Amber" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.BlueGrey" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.Brown" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.Cyan" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.DarkGrey" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.DeepOrange" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.DeepPurple" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.Green" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.Grey" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.Indigo" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.LightBlue" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.LightGreen" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.Lime" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.Orange" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.Pink" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.Purple" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.Red" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.Teal" name="tasks_org" />
+    <item class="org.tasks/com.todoroo.astrid.activity.TaskListActivity.Yellow" name="tasks_org" />
     <item class="org.tasks/org.tasks.activities.TimePickerActivity" name="tasks_org" />
+    <item class="org.telegram.BifToGram/org.telegram.messenger.AquaIcon" name="telegram" />
+    <item class="org.telegram.BifToGram/org.telegram.messenger.CloudIcon" name="telegram" />
+    <item class="org.telegram.BifToGram/org.telegram.messenger.DarkIcon" name="telegram" />
     <item class="org.telegram.BifToGram/org.telegram.messenger.DefaultIcon" name="telegram" />
+    <item class="org.telegram.BifToGram/org.telegram.messenger.MaterialIcon" name="telegram" />
+    <item class="org.telegram.BifToGram/org.telegram.messenger.MerioIcon" name="telegram" />
+    <item class="org.telegram.BifToGram/org.telegram.messenger.MusheenIcon" name="telegram" />
+    <item class="org.telegram.BifToGram/org.telegram.messenger.NeonIcon" name="telegram" />
+    <item class="org.telegram.BifToGram/org.telegram.messenger.NoxIcon" name="telegram" />
+    <item class="org.telegram.BifToGram/org.telegram.messenger.OldSchoolIcon" name="telegram" />
     <item class="org.telegram.BifToGram/org.telegram.messenger.PremiumIcon" name="telegram" />
+    <item class="org.telegram.BifToGram/org.telegram.messenger.RainbowIcon" name="telegram" />
+    <item class="org.telegram.BifToGram/org.telegram.messenger.SpaceIcon" name="telegram" />
+    <item class="org.telegram.BifToGram/org.telegram.messenger.TurboIcon" name="telegram" />
+    <item class="org.telegram.BifToGram/org.telegram.messenger.VintageIcon" name="telegram" />
     <item class="org.telegram.BifToGram/org.telegram.ui.LaunchActivity" name="telegram" />
     <item class="org.telegram.group/org.telegram.messenger.BlackIcon" name="telegram" />
     <item class="org.telegram.group/org.telegram.messenger.DefaultIcon" name="telegram" />
@@ -5317,15 +5685,38 @@
     <item class="org.telegram.mdgram/org.telegram.mdgram.VintageIcon.SplashActivity" name="telegram" />
     <item class="org.telegram.mdgram/org.telegram.ui.LaunchActivity" name="telegram" />
     <item class="org.telegram.mdgram/org.telegram.ui.LaunchActivityBlueIcon" name="telegram" />
+    <item class="org.telegram.mdgram/org.telegram.ui.LaunchActivityMaterialYouIcon" name="telegram" />
     <item class="org.telegram.messenger.beta/org.telegram.messenger.AquaIcon" name="telegram" />
+    <item class="org.telegram.messenger.beta/org.telegram.messenger.CloudIcon" name="telegram" />
+    <item class="org.telegram.messenger.beta/org.telegram.messenger.DarkIcon" name="telegram" />
     <item class="org.telegram.messenger.beta/org.telegram.messenger.DefaultIcon" name="telegram" />
+    <item class="org.telegram.messenger.beta/org.telegram.messenger.MaterialIcon" name="telegram" />
+    <item class="org.telegram.messenger.beta/org.telegram.messenger.MerioIcon" name="telegram" />
+    <item class="org.telegram.messenger.beta/org.telegram.messenger.MusheenIcon" name="telegram" />
+    <item class="org.telegram.messenger.beta/org.telegram.messenger.NeonIcon" name="telegram" />
     <item class="org.telegram.messenger.beta/org.telegram.messenger.NoxIcon" name="telegram" />
+    <item class="org.telegram.messenger.beta/org.telegram.messenger.OldSchoolIcon" name="telegram" />
     <item class="org.telegram.messenger.beta/org.telegram.messenger.PremiumIcon" name="telegram" />
+    <item class="org.telegram.messenger.beta/org.telegram.messenger.RainbowIcon" name="telegram" />
+    <item class="org.telegram.messenger.beta/org.telegram.messenger.SpaceIcon" name="telegram" />
+    <item class="org.telegram.messenger.beta/org.telegram.messenger.TurboIcon" name="telegram" />
+    <item class="org.telegram.messenger.beta/org.telegram.messenger.VintageIcon" name="telegram" />
     <item class="org.telegram.messenger.beta/org.telegram.ui.LaunchActivity" name="telegram" />
     <item class="org.telegram.messenger.web/com.exteragram.messenger.AmethystIcon" name="telegram" />
+    <item class="org.telegram.messenger.web/com.exteragram.messenger.AyuGramDiscord" name="telegram" />
+    <item class="org.telegram.messenger.web/com.exteragram.messenger.AyuGramExtera" name="telegram" />
+    <item class="org.telegram.messenger.web/com.exteragram.messenger.AyuGramNothing" name="telegram" />
+    <item class="org.telegram.messenger.web/com.exteragram.messenger.AyuGramSpotify" name="telegram" />
+    <item class="org.telegram.messenger.web/com.exteragram.messenger.CyberpunkIcon" name="telegram" />
     <item class="org.telegram.messenger.web/com.exteragram.messenger.DefaultIcon" name="telegram" />
+    <item class="org.telegram.messenger.web/com.exteragram.messenger.Dsgn480Icon" name="telegram" />
+    <item class="org.telegram.messenger.web/com.exteragram.messenger.EditorIcon" name="telegram" />
     <item class="org.telegram.messenger.web/com.exteragram.messenger.MonetIcon" name="telegram" />
     <item class="org.telegram.messenger.web/com.exteragram.messenger.MonetIconExtera" name="telegram" />
+    <item class="org.telegram.messenger.web/com.exteragram.messenger.OrbitIcon" name="telegram" />
+    <item class="org.telegram.messenger.web/com.exteragram.messenger.SapphireIcon" name="telegram" />
+    <item class="org.telegram.messenger.web/com.exteragram.messenger.SpaceIcon" name="telegram" />
+    <item class="org.telegram.messenger.web/com.exteragram.messenger.SusIcon" name="telegram" />
     <item class="org.telegram.messenger.web/org.telegram.messenger.AquaIcon" name="telegram" />
     <item class="org.telegram.messenger.web/org.telegram.messenger.CloudIcon" name="telegram" />
     <item class="org.telegram.messenger.web/org.telegram.messenger.DarkIcon" name="telegram" />
@@ -5343,11 +5734,26 @@
     <item class="org.telegram.messenger.web/org.telegram.messenger.VintageIcon" name="telegram" />
     <item class="org.telegram.messenger.web/org.telegram.messenger.market.DefaultIcon" name="telegram" />
     <item class="org.telegram.messenger.web/org.telegram.ui.LaunchActivity" name="telegram" />
+    <item class="org.telegram.messenger/com.exteragram.messenger.AmethystIcon" name="telegram" />
+    <item class="org.telegram.messenger/com.exteragram.messenger.AyuGramDiscord" name="telegram" />
+    <item class="org.telegram.messenger/com.exteragram.messenger.AyuGramNothing" name="telegram" />
     <item class="org.telegram.messenger/com.exteragram.messenger.AyuGramSpotify" name="telegram" />
+    <item class="org.telegram.messenger/com.exteragram.messenger.AyuGramYaPlus" name="telegram" />
+    <item class="org.telegram.messenger/com.exteragram.messenger.AyuTyan" name="telegram" />
+    <item class="org.telegram.messenger/com.exteragram.messenger.DefaultIcon" name="telegram" />
+    <item class="org.telegram.messenger/com.exteragram.messenger.ExteraIcon" name="telegram" />
+    <item class="org.telegram.messenger/com.exteragram.messenger.GoogleIcon" name="telegram" />
+    <item class="org.telegram.messenger/com.exteragram.messenger.MonetIcon" name="telegram" />
+    <item class="org.telegram.messenger/com.exteragram.messenger.MonetIconExtera" name="telegram" />
+    <item class="org.telegram.messenger/com.exteragram.messenger.NeoIcon" name="telegram" />
+    <item class="org.telegram.messenger/com.exteragram.messenger.OrbitIcon" name="telegram" />
+    <item class="org.telegram.messenger/com.exteragram.messenger.SapphireIcon" name="telegram" />
+    <item class="org.telegram.messenger/com.exteragram.messenger.SusIcon" name="telegram" />
     <item class="org.telegram.messenger/com.google.android.archive.ReactivateActivity" name="telegram" />
     <item class="org.telegram.messenger/com.min.n.MainActivity" name="telegram" />
     <item class="org.telegram.messenger/org.telegram.messenger.AquaIcon" name="telegram" />
     <item class="org.telegram.messenger/org.telegram.messenger.CloudIcon" name="telegram" />
+    <item class="org.telegram.messenger/org.telegram.messenger.DarkBlueIcon" name="telegram" />
     <item class="org.telegram.messenger/org.telegram.messenger.DarkIcon" name="telegram" />
     <item class="org.telegram.messenger/org.telegram.messenger.DefaultIcon" name="telegram" />
     <item class="org.telegram.messenger/org.telegram.messenger.MaterialIcon" name="telegram" />
@@ -5364,6 +5770,7 @@
     <item class="org.telegram.messenger/org.telegram.ui.LaunchActivity" name="telegram" />
     <item class="org.telegram.messenger/org.telegram.ui.LaunchActivityRocketIcon" name="telegram" />
     <item class="org.telegram.messenges/org.telegram.messenger.DefaultIcon" name="telegram" />
+    <item class="org.telegram.messenges/org.telegram.messenger.NoxIcon" name="telegram" />
     <item class="org.telegram.messenges/org.telegram.messenger.PremiumIcon" name="telegram" />
     <item class="org.telegram.messenges/org.telegram.messenger.TurboIcon" name="telegram" />
     <item class="org.telegram.plus/org.telegram.messenger.AquaIcon" name="telegram" />
@@ -5402,9 +5809,13 @@
     <item class="org.tlauncher.tlauncherpe/org.tlauncher.tlauncherpe.mc.presentationlayer.main.MainActivity" name="minecraft" />
     <item class="org.torproject.torbrowser/org.torproject.torbrowser.App" name="tor_browser" />
     <item class="org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.App" name="tor_browser" />
+    <item class="org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.AppMomo" name="tor_browser" />
+    <item class="org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.AppSolidDark" name="tor_browser" />
     <item class="org.torproject.torbrowser_nightly/org.torproject.torbrowser_nightly.App" name="tor_browser" />
+    <item class="org.toshi/com.google.android.archive.ReactivateActivity" name="coinbase_wallet" />
     <item class="org.toshi/com.toshi.application.MainActivity" name="coinbase_wallet" />
     <item class="org.toshi/org.toshi.MainActivity" name="coinbase_wallet" />
+    <item class="org.toshi/org.toshi.MainActivityDefault" name="coinbase_wallet" />
     <item class="org.totschnig.myexpenses/org.totschnig.myexpenses.activity.SplashActivity" name="my_expenses" />
     <item class="org.videolan.vlc/.StartActivity" name="vlc" />
     <item class="org.videolan.vlc/com.google.android.archive.ReactivateActivity" name="vlc" />
@@ -5542,8 +5953,12 @@
     <item class="si.rockradio.app/com.radiocenter.radiocenterapp.MainActivity" name="radio" />
     <item class="sigma.male/sigma.male.MainActivity" name="instagram" />
     <item class="sinet.startup.inDriver/sinet.startup.inDriver.MainActivity" name="indrive" />
+    <item class="sinet.startup.inDriver/sinet.startup.inDriver.ui.splash.SplashActivity" name="indrive" />
+    <item class="siva.app.music7pro/com.zipoapps.premiumhelper.ui.splash.PHSplashActivity" name="apple_music" />
     <item class="siva.app.music7pro/siva.app.music7pro.app.activities.M7Player" name="apple_music" />
+    <item class="src.com.bni/src.com.bni.MainMenu" name="bni_mobile_banking" />
     <item class="src.com.bni/src.com.bni.Splash" name="bni_mobile_banking" />
+    <item class="src.com.bni/src.com.bni.controller.SplashActivity" name="bni_mobile_banking" />
     <item class="st.ows.chess/com.google.firebase.MessagingUnityPlayerActivity" name="chess" />
     <item class="systems.shorty.lmm.balatro/org.love2d.android.GameActivity" name="balatro" />
     <item class="tech.robogami.chess/tech.robogami.chess.activity.MainActivity" name="chess" />
@@ -5573,6 +5988,7 @@
     <item class="tw.com.mcddaily/ggh.cld" name="mc_donalds" />
     <item class="tw.com.mcddaily/llb.Cfh" name="mc_donalds" />
     <item class="tz.co.wadau.nyimbozakristo/tz.co.wadau.nyimbozakristo.SplashScreenActivity" name="apple_music" />
+    <item class="ua.com.coxo.dominos/com.dominos.MainActivity" name="dominos_pizza" />
     <item class="ua.com.coxo.dominos/io.fitel.dominos.activity.LaunchActivity" name="dominos_pizza" />
     <item class="ua.com.coxo.dominos/io.fitel.dominos.general.activity.LaunchActivity" name="dominos_pizza" />
     <item class="ua.radio.halogen/ua.radio.halogen.Activity" name="radio" />
@@ -5608,7 +6024,10 @@
     <item class="ws.xsoh.etar/com.android.calendar.AllInOneActivity" name="etar" />
     <item class="xiaomi.mi.tv.remote.xiaomismarttvremote/xiaomi.mi.tv.remote.xiaomismarttvremote.control.activities.SplashActivity" name="mi_remote" />
     <item class="yt.morphe.noname.exe/yt.morphe.noname.exe.morphe_black_2" name="morphe" />
+    <item class="yt.morphe.noname.exe/yt.morphe.noname.exe.morphe_dark_1" name="morphe" />
+    <item class="yt.morphe.noname.exe/yt.morphe.noname.exe.morphe_original_1" name="morphe" />
     <item class="zank.remote/zank.remote.ActivityMusicController" name="mi_remote" />
+    <item class="zank.remote/zank.remote.MainActivity" name="mi_remote" />
     <item class="zed.rainxch.githubstore/zed.rainxch.githubstore.MainActivity" name="komi_store" />
     <item class="zena.dominos/com.dominos.loadingscreen.InitialLaunchActivity" name="dominos_pizza" />
     <item class="zena.dominos/zena.dominos.MainActivity" name="dominos_pizza" />
