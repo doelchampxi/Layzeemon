@@ -3833,48 +3833,33 @@
     <item component="ComponentInfo{com.twitter.android.lite/com.twitter.android.lite.BrowserActivity}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android.lite/com.twitter.android.lite.LauncherActivity}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android.lite/com.twitter.android.lite.TwitterLiteActivity}" drawable="twitter" />
+    <item component="ComponentInfo{com.twitter.android/app.morphe.extension.twitter.appicon89}" drawable="x" />
+    <item component="ComponentInfo{com.twitter.android/app.revanced.extension.twitter.appicon26}" drawable="x" />
     <item component="ComponentInfo{com.twitter.android/com.example.nm.TwitterLauncherMainActivity}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.example.nm.TwitterLauncherMainActivity}" drawable="twitter" />
+    <item component="ComponentInfo{com.twitter.android/com.google.android.archive.ReactivateActivity}" drawable="x" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.android.LoginActivity}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.android.LoginActivity}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.android.MainActivity}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.android.MainActivity}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.android.StartActivity}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.android.StartActivity}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.android.stub.MainActivity}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.android.stub.MainActivity}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.applib.StartActivity}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.applib.StartActivity}" drawable="twitter" />
+    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon1}" drawable="x" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon10}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon10}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon11}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon11}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon12}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon12}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon13}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon13}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon14}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon14}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon2}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon2}" drawable="twitter" />
+    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon25}" drawable="x" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon3}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon3}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon4}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon4}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon5}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon5}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon6}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon6}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon7}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon7}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon8}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon8}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.seasonal_icon20}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.seasonal_icon20}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.android/com.x.android.main.MainActivity}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.x.android.main.MainActivity}" drawable="twitter" />
+    <item component="ComponentInfo{com.twitter.android/com.x.appicon.icon10}" drawable="x" />
     <item component="ComponentInfo{com.twitter.android/com.yrwl.admanager.bytedance.SplashActivity}" drawable="x" />
-    <item component="ComponentInfo{com.twitter.android/com.yrwl.admanager.bytedance.SplashActivity}" drawable="twitter" />
     <item component="ComponentInfo{com.twitter.androie/com.twitter.androie.StartActivity}" drawable="x" />
     <item component="ComponentInfo{com.twostar.flickchess/com.unity3d.player.UnityPlayerActivity}" drawable="chess" />
     <item component="ComponentInfo{com.ubisoft.uplay/com.ubisoft.uplay.MainProxyActivity}" drawable="ubisoft_connect" />
