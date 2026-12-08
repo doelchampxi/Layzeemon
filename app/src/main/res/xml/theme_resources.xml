@@ -4769,6 +4769,7 @@
     <AppIcon name="es.rtve.playradio/es.rtve.playradio.Activity.SplashActivity_" image="radio" />
     <AppIcon name="eu.darken.sdmse/com.google.android.archive.ReactivateActivity" image="sd_maid_se" />
     <AppIcon name="eu.darken.sdmse/eu.darken.sdmse.main.ui.MainActivity" image="sd_maid_se" />
+    <AppIcon name="eu.faircode.email/eu.faircode.email.ActivityMain" image="fairemail" />
     <AppIcon name="eu.faircode.netguard/eu.faircode.netguard.ActivityMain" image="net_guard" />
     <AppIcon name="eu.inmite.lag.radio.frekvence1/eu.inmite.lag.radio.evropa2.MainActivity" image="radio" />
     <AppIcon name="eu.siacs.conversations/eu.siacs.conversations.ui.ConversationActivity" image="conversations" />
