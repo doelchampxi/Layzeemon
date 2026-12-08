@@ -1485,7 +1485,7 @@
     <item class="com.dbank.mobile/com.danamon.mobile.MainActivity" name="dbank_pro" />
     <item class="com.dd3boh.outertune/com.dd3boh.outertune.MainActivity" name="outer_tune" />
     <item class="com.debank.rabbymobile/com.debank.rabbymobile.MainActivity" name="rabby" />
-    <item class="com.debank.rabbymobile/com.google.android.archive.ReactivateActivity" name="rabby_wallet" />
+    <item class="com.debank.rabbymobile/com.google.android.archive.ReactivateActivity" name="rabby" />
     <item class="com.deckerth.thomas.foobarremotecontroller2/com.deckerth.thomas.foobarremotecontroller2.TitleDetailHostActivity" name="mi_remote" />
     <item class="com.deckerth.thomas.foobarremotecontroller2/com.deckerth.thomas.foobarremotecontroller2.ui.MainActivity" name="mi_remote" />
     <item class="com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity" name="deep_l" />
