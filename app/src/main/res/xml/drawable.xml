@@ -11,6 +11,7 @@
     <item drawable="adobe_express" />
     <item drawable="aegis" />
     <item drawable="agoda" />
+    <item drawable="airasia_move" />
     <item drawable="airbnb" />
     <item drawable="ajaib" />
     <item drawable="akulaku" />
@@ -52,6 +53,7 @@
     <item drawable="band_lab" />
     <item drawable="bandcamp" />
     <item drawable="bank_jago" />
+    <item drawable="bank_mega" />
     <item drawable="bareksa" />
     <item drawable="battle_net" />
     <item drawable="bc_amobile" />
@@ -84,6 +86,7 @@
     <item drawable="breezy_weather" />
     <item drawable="briar" />
     <item drawable="bstation" />
+    <item drawable="btn_mobile_banking" />
     <item drawable="bukalapak" />
     <item drawable="bumble" />
     <item drawable="bus_simulator_id" />
@@ -110,6 +113,7 @@
     <item drawable="chat_gpt" />
     <item drawable="chess" />
     <item drawable="chrome" />
+    <item drawable="citilink" />
     <item drawable="clash_of_clans" />
     <item drawable="clash_royale" />
     <item drawable="claude" />
@@ -308,6 +312,7 @@
     <item drawable="immich" />
     <item drawable="imo" />
     <item drawable="in_shot" />
+    <item drawable="indodana" />
     <item drawable="indodax" />
     <item drawable="indomaret_poinku" />
     <item drawable="indrive" />
@@ -353,6 +358,7 @@
     <item drawable="kids_puzzles_2" />
     <item drawable="kindle" />
     <item drawable="kine_master" />
+    <item drawable="kitalulus" />
     <item drawable="kiwi" />
     <item drawable="kiwix" />
     <item drawable="klik_dokter" />
@@ -463,6 +469,7 @@
     <item drawable="mifx" />
     <item drawable="minecraft" />
     <item drawable="minecraft_trial" />
+    <item drawable="mixue" />
     <item drawable="mob_control" />
     <item drawable="mobile_jkn" />
     <item drawable="mobile_legends" />
@@ -483,6 +490,7 @@
     <item drawable="my_fitness_pal" />
     <item drawable="my_im3" />
     <item drawable="my_jne" />
+    <item drawable="my_mrtj" />
     <item drawable="my_pertamina" />
     <item drawable="my_sf" />
     <item drawable="my_talking_angela2" />
@@ -578,6 +586,7 @@
     <item drawable="pipepipe" />
     <item drawable="pixel_player" />
     <item drawable="pixiv" />
+    <item drawable="pizza_hut" />
     <item drawable="pizza_ready" />
     <item drawable="plants_vs_zombies" />
     <item drawable="plants_vs_zombies_2" />
@@ -776,6 +785,7 @@
     <item drawable="tik_tok_lite" />
     <item drawable="tik_tok_studio" />
     <item drawable="tiket_com" />
+    <item drawable="tiki" />
     <item drawable="timo" />
     <item drawable="tinder" />
     <item drawable="tixid" />
