@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_launchercraft" />
+    <foreground android:drawable="@drawable/launchercraft_fg" />
+    <monochrome android:drawable="@drawable/launchercraft_fgm" />
+</adaptive-icon>
