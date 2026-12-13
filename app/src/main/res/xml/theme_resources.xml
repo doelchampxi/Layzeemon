@@ -392,6 +392,7 @@
     <AppIcon name="com.afl.chromecastremote/com.afl.chromecast.ui.MainActivity" image="mi_remote" />
     <AppIcon name="com.agoda.mobile.consumer/com.agoda.mobile.consumer.screens.splash.AppLauncherActivity" image="agoda" />
     <AppIcon name="com.agoda.mobile.consumer/com.agoda.mobile.consumer.screens.splash.alias.IconEventAppLauncherActivityAlias" image="agoda" />
+    <AppIcon name="com.airasia.mobile/com.airasia.mobile.MainActivityAliasDefault" image="airasia_move" />
     <AppIcon name="com.airbnb.android/com.airbnb.android.activities.HomeActivityAlias" image="airbnb" />
     <AppIcon name="com.airbnb.android/com.airbnb.android.activities.MainActivity" image="airbnb" />
     <AppIcon name="com.airbnb.android/com.airbnb.android.activities.SplashActivity" image="airbnb" />
@@ -1197,6 +1198,7 @@
     <AppIcon name="com.bandlab.bandlab/com.bandlab.bandlab.core.activity.navigation.NavigationActivity" image="band_lab" />
     <AppIcon name="com.bandlab.bandlab/com.bandlab.navigation.entry.NavigationActivity" image="band_lab" />
     <AppIcon name="com.bandlab.bandlab/com.google.android.archive.ReactivateActivity" image="band_lab" />
+    <AppIcon name="com.bankmega.msmile/com.bankmega.msmile.MainActivity" image="bank_mega" />
     <AppIcon name="com.bareksa.app/com.bareksa.app.activity.SplashActivity" image="bareksa" />
     <AppIcon name="com.bauermedia.ghr/com.bauermedia.ghr.BauerIntroActivity" image="radio" />
     <AppIcon name="com.bazoef.chessboard/com.bazoef.chessboard.activities.MainActivity" image="chess" />
@@ -2343,6 +2345,7 @@
     <AppIcon name="com.imo.android.imoimhd/com.imo.android.imoim.activities.Home" image="imo" />
     <AppIcon name="com.imo.android.imoimhd/com.imo.android.imoim.home.Home" image="imo" />
     <AppIcon name="com.imsgroups.exyuradio/com.exampleyu.MainActivity" image="radio" />
+    <AppIcon name="com.indodana.app/com.indodana.app.welcome.activity.SplashActivity" image="indodana" />
     <AppIcon name="com.indomaret.klikindomaret/com.indomaret.klikindomaret.ngsCexmFBytBw" image="klik_indomaret" />
     <AppIcon name="com.indopremier.ipot/com.indopremier.ipot.MainActivity" image="ipot" />
     <AppIcon name="com.infinix.xshare/com.infinix.xshare.MainActivity" image="x_share" />
@@ -3303,6 +3306,7 @@
     <AppIcon name="com.pinterest/com.pinterest.classic.activity.PinterestActivity" image="pinterest" />
     <AppIcon name="com.pixelperfectdude.htdrive/com.releasedata.ReleaseDataActivity.SplashActivityKing" image="drive" />
     <AppIcon name="com.pixelperfectdude.htdrive/com.unity3d.player.UnityPlayerActivity" image="drive" />
+    <AppIcon name="com.pizzahut.phd/host.exp.exponent.MainActivity" image="pizza_hut" />
     <AppIcon name="com.playdead.limbo.egs.full/com.playdead.limbo.LimboActivity" image="limbo" />
     <AppIcon name="com.playdead.limbo.full/com.playdead.limbo.LimboActivity" image="limbo" />
     <AppIcon name="com.playdemic.golf.android/com.google.android.archive.ReactivateActivity" image="golf_clash" />
@@ -4857,6 +4861,7 @@
     <AppIcon name="id.co.bri.brimo/id.co.bri.brimo.IndependenceDayIcon" image="br_imo" />
     <AppIcon name="id.co.bri.brimo/id.co.bri.brimo.RamadhanIcon" image="br_imo" />
     <AppIcon name="id.co.bri.brimo/id.co.bri.brimo.ui.activities.SplashScreenActivity" image="br_imo" />
+    <AppIcon name="id.co.btn.mobilebanking.android/net.ist.btn.screen.splashscreen.SplashScreenView" image="btn_mobile_banking" />
     <AppIcon name="id.co.cimbniaga.mobile.android/id.co.cimbniaga.mobile.android.OCTOMobile" image="octo" />
     <AppIcon name="id.co.cimbniaga.mobile.android/id.co.cimbniaga.mobile.android.OCTOMobileX" image="octo" />
     <AppIcon name="id.co.ikea.android/com.bitbox.ikea.id.indonesia.MainActivity" image="ikea" />
