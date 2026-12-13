@@ -34,6 +34,7 @@
     <item drawable="anteraja" />
     <item drawable="anx_reader" />
     <item drawable="any_desk" />
+    <item drawable="anythingcraft" />
     <item drawable="app_flowy" />
     <item drawable="app_manager" />
     <item drawable="apple_music" />
@@ -386,6 +387,7 @@
     <item drawable="layzee_icon" />
     <item drawable="layzee_icon_mono" />
     <item drawable="layzee_launcher" />
+    <item drawable="launchercraft" />
     <item drawable="lazada" />
     <item drawable="lazy_wallet" />
     <item drawable="ledger_live" />
