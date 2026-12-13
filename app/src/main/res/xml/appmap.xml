@@ -392,6 +392,7 @@
     <item class="com.afl.chromecastremote/com.afl.chromecast.ui.MainActivity" name="mi_remote" />
     <item class="com.agoda.mobile.consumer/com.agoda.mobile.consumer.screens.splash.AppLauncherActivity" name="agoda" />
     <item class="com.agoda.mobile.consumer/com.agoda.mobile.consumer.screens.splash.alias.IconEventAppLauncherActivityAlias" name="agoda" />
+    <item class="com.airasia.mobile/com.airasia.mobile.MainActivityAliasDefault" name="airasia_move" />
     <item class="com.airbnb.android/com.airbnb.android.activities.HomeActivityAlias" name="airbnb" />
     <item class="com.airbnb.android/com.airbnb.android.activities.MainActivity" name="airbnb" />
     <item class="com.airbnb.android/com.airbnb.android.activities.SplashActivity" name="airbnb" />
@@ -1197,6 +1198,7 @@
     <item class="com.bandlab.bandlab/com.bandlab.bandlab.core.activity.navigation.NavigationActivity" name="band_lab" />
     <item class="com.bandlab.bandlab/com.bandlab.navigation.entry.NavigationActivity" name="band_lab" />
     <item class="com.bandlab.bandlab/com.google.android.archive.ReactivateActivity" name="band_lab" />
+    <item class="com.bankmega.msmile/com.bankmega.msmile.MainActivity" name="bank_mega" />
     <item class="com.bareksa.app/com.bareksa.app.activity.SplashActivity" name="bareksa" />
     <item class="com.bauermedia.ghr/com.bauermedia.ghr.BauerIntroActivity" name="radio" />
     <item class="com.bazoef.chessboard/com.bazoef.chessboard.activities.MainActivity" name="chess" />
@@ -2343,6 +2345,7 @@
     <item class="com.imo.android.imoimhd/com.imo.android.imoim.activities.Home" name="imo" />
     <item class="com.imo.android.imoimhd/com.imo.android.imoim.home.Home" name="imo" />
     <item class="com.imsgroups.exyuradio/com.exampleyu.MainActivity" name="radio" />
+    <item class="com.indodana.app/com.indodana.app.welcome.activity.SplashActivity" name="indodana" />
     <item class="com.indomaret.klikindomaret/com.indomaret.klikindomaret.ngsCexmFBytBw" name="klik_indomaret" />
     <item class="com.indopremier.ipot/com.indopremier.ipot.MainActivity" name="ipot" />
     <item class="com.infinix.xshare/com.infinix.xshare.MainActivity" name="x_share" />
@@ -3303,6 +3306,7 @@
     <item class="com.pinterest/com.pinterest.classic.activity.PinterestActivity" name="pinterest" />
     <item class="com.pixelperfectdude.htdrive/com.releasedata.ReleaseDataActivity.SplashActivityKing" name="drive" />
     <item class="com.pixelperfectdude.htdrive/com.unity3d.player.UnityPlayerActivity" name="drive" />
+    <item class="com.pizzahut.phd/host.exp.exponent.MainActivity" name="pizza_hut" />
     <item class="com.playdead.limbo.egs.full/com.playdead.limbo.LimboActivity" name="limbo" />
     <item class="com.playdead.limbo.full/com.playdead.limbo.LimboActivity" name="limbo" />
     <item class="com.playdemic.golf.android/com.google.android.archive.ReactivateActivity" name="golf_clash" />
@@ -4857,6 +4861,7 @@
     <item class="id.co.bri.brimo/id.co.bri.brimo.IndependenceDayIcon" name="br_imo" />
     <item class="id.co.bri.brimo/id.co.bri.brimo.RamadhanIcon" name="br_imo" />
     <item class="id.co.bri.brimo/id.co.bri.brimo.ui.activities.SplashScreenActivity" name="br_imo" />
+    <item class="id.co.btn.mobilebanking.android/net.ist.btn.screen.splashscreen.SplashScreenView" name="btn_mobile_banking" />
     <item class="id.co.cimbniaga.mobile.android/id.co.cimbniaga.mobile.android.OCTOMobile" name="octo" />
     <item class="id.co.cimbniaga.mobile.android/id.co.cimbniaga.mobile.android.OCTOMobileX" name="octo" />
     <item class="id.co.ikea.android/com.bitbox.ikea.id.indonesia.MainActivity" name="ikea" />
