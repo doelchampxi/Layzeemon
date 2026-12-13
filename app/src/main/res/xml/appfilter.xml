@@ -392,6 +392,7 @@
     <item component="ComponentInfo{com.afl.chromecastremote/com.afl.chromecast.ui.MainActivity}" drawable="mi_remote" />
     <item component="ComponentInfo{com.agoda.mobile.consumer/com.agoda.mobile.consumer.screens.splash.AppLauncherActivity}" drawable="agoda" />
     <item component="ComponentInfo{com.agoda.mobile.consumer/com.agoda.mobile.consumer.screens.splash.alias.IconEventAppLauncherActivityAlias}" drawable="agoda" />
+    <item component="ComponentInfo{com.airasia.mobile/com.airasia.mobile.MainActivityAliasDefault}" drawable="airasia_move" />
     <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.activities.HomeActivityAlias}" drawable="airbnb" />
     <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.activities.MainActivity}" drawable="airbnb" />
     <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.activities.SplashActivity}" drawable="airbnb" />
@@ -1197,6 +1198,7 @@
     <item component="ComponentInfo{com.bandlab.bandlab/com.bandlab.bandlab.core.activity.navigation.NavigationActivity}" drawable="band_lab" />
     <item component="ComponentInfo{com.bandlab.bandlab/com.bandlab.navigation.entry.NavigationActivity}" drawable="band_lab" />
     <item component="ComponentInfo{com.bandlab.bandlab/com.google.android.archive.ReactivateActivity}" drawable="band_lab" />
+    <item component="ComponentInfo{com.bankmega.msmile/com.bankmega.msmile.MainActivity}" drawable="bank_mega" />
     <item component="ComponentInfo{com.bareksa.app/com.bareksa.app.activity.SplashActivity}" drawable="bareksa" />
     <item component="ComponentInfo{com.bauermedia.ghr/com.bauermedia.ghr.BauerIntroActivity}" drawable="radio" />
     <item component="ComponentInfo{com.bazoef.chessboard/com.bazoef.chessboard.activities.MainActivity}" drawable="chess" />
@@ -2343,6 +2345,7 @@
     <item component="ComponentInfo{com.imo.android.imoimhd/com.imo.android.imoim.activities.Home}" drawable="imo" />
     <item component="ComponentInfo{com.imo.android.imoimhd/com.imo.android.imoim.home.Home}" drawable="imo" />
     <item component="ComponentInfo{com.imsgroups.exyuradio/com.exampleyu.MainActivity}" drawable="radio" />
+    <item component="ComponentInfo{com.indodana.app/com.indodana.app.welcome.activity.SplashActivity}" drawable="indodana" />
     <item component="ComponentInfo{com.indomaret.klikindomaret/com.indomaret.klikindomaret.ngsCexmFBytBw}" drawable="klik_indomaret" />
     <item component="ComponentInfo{com.indopremier.ipot/com.indopremier.ipot.MainActivity}" drawable="ipot" />
     <item component="ComponentInfo{com.infinix.xshare/com.infinix.xshare.MainActivity}" drawable="x_share" />
@@ -3303,6 +3306,7 @@
     <item component="ComponentInfo{com.pinterest/com.pinterest.classic.activity.PinterestActivity}" drawable="pinterest" />
     <item component="ComponentInfo{com.pixelperfectdude.htdrive/com.releasedata.ReleaseDataActivity.SplashActivityKing}" drawable="drive" />
     <item component="ComponentInfo{com.pixelperfectdude.htdrive/com.unity3d.player.UnityPlayerActivity}" drawable="drive" />
+    <item component="ComponentInfo{com.pizzahut.phd/host.exp.exponent.MainActivity}" drawable="pizza_hut" />
     <item component="ComponentInfo{com.playdead.limbo.egs.full/com.playdead.limbo.LimboActivity}" drawable="limbo" />
     <item component="ComponentInfo{com.playdead.limbo.full/com.playdead.limbo.LimboActivity}" drawable="limbo" />
     <item component="ComponentInfo{com.playdemic.golf.android/com.google.android.archive.ReactivateActivity}" drawable="golf_clash" />
@@ -4857,6 +4861,7 @@
     <item component="ComponentInfo{id.co.bri.brimo/id.co.bri.brimo.IndependenceDayIcon}" drawable="br_imo" />
     <item component="ComponentInfo{id.co.bri.brimo/id.co.bri.brimo.RamadhanIcon}" drawable="br_imo" />
     <item component="ComponentInfo{id.co.bri.brimo/id.co.bri.brimo.ui.activities.SplashScreenActivity}" drawable="br_imo" />
+    <item component="ComponentInfo{id.co.btn.mobilebanking.android/net.ist.btn.screen.splashscreen.SplashScreenView}" drawable="btn_mobile_banking" />
     <item component="ComponentInfo{id.co.cimbniaga.mobile.android/id.co.cimbniaga.mobile.android.OCTOMobile}" drawable="octo" />
     <item component="ComponentInfo{id.co.cimbniaga.mobile.android/id.co.cimbniaga.mobile.android.OCTOMobileX}" drawable="octo" />
     <item component="ComponentInfo{id.co.ikea.android/com.bitbox.ikea.id.indonesia.MainActivity}" drawable="ikea" />
