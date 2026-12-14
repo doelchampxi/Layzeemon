@@ -29,6 +29,10 @@
     <AppIcon name="app.accrescent.client/app.accrescent.client.ui.MainActivity" image="accrescent" />
     <AppIcon name="app.alextran.immich/app.alextran.immich.MainActivity" image="immich" />
     <AppIcon name="app.bpjs.mobile/io.flutter.embedding.android.FlutterFragmentActivity" image="mobile_jkn" />
+    <AppIcon name="app.comaps.fdroid/app.organicmaps.DownloadResourcesActivity" image="comaps" />
+    <AppIcon name="app.comaps.google/app.organicmaps.DownloadResourcesActivity" image="comaps" />
+    <AppIcon name="app.comaps.huawei/app.organicmaps.DownloadResourcesActivity" image="comaps" />
+    <AppIcon name="app.comaps/app.organicmaps.DownloadResourcesActivity" image="comaps" />
     <AppIcon name="app.concat.editor/android.app.NativeActivity" image="concat" />
     <AppIcon name="app.grapheneos.camera/app.grapheneos.camera.ui.activities.MainActivity" image="open_camera" />
     <AppIcon name="app.hago.africa/app.hago.africa.MainActivity" image="hago" />
@@ -203,6 +207,8 @@
     <AppIcon name="app.source.getcontact/com.google.android.archive.ReactivateActivity" image="getcontact" />
     <AppIcon name="app.sunshinelive.de.sunshinelive/app.sunshinelive.de.sunshinelive.app.SunshineActivity" image="radio" />
     <AppIcon name="app.sunshinelive.de.sunshinelive/com.computerrock.radiolikemee.ui.intro.IntroActivity" image="radio" />
+    <AppIcon name="app.vela/app.vela.Launcher" image="vela" />
+    <AppIcon name="app.vela/app.vela.LauncherMaps" image="vela" />
     <AppIcon name="appinventor.ai_MAdelSelim.Haunted_Radio_Spiritbox/appinventor.ai_MAdelSelim.Haunted_Radio_Spiritbox.Screen1" image="radio" />
     <AppIcon name="at.liferadio.tirol/de.konsole_labs.webapp.library.activity.MainActivity" image="radio" />
     <AppIcon name="at.orf.android.oe3/at.orf.android.oe3.MainActivity" image="radio" />
@@ -269,6 +275,7 @@
     <AppIcon name="chess.prep.app/chess.prep.app.MainActivity" image="chess" />
     <AppIcon name="chessbase.android.chessdb/md5954d0935d50b90726141f5000ee1f787.SplashActivity" image="chess" />
     <AppIcon name="chessfriends.online.chess/chessfriends.online.chess.MainActivity" image="chess" />
+    <AppIcon name="chromahub.rhythm.app/chromahub.rhythm.app.activities.MainActivity" image="rhythm" />
     <AppIcon name="cl.biobiochile.radiobiobio/cl.biobiochile.radiobiobio.MainActivity" image="radio" />
     <AppIcon name="cl.dominospizza.dominoschile/cl.dominospizza.dominoschile.SplashScreenActivity" image="dominos_pizza" />
     <AppIcon name="cl.usach.radio.app/cl.altavoz.app.janus.example.android.MainActivity" image="radio" />
@@ -2508,6 +2515,7 @@
     <AppIcon name="com.kiloo.subwaysurf/com.unity.android.sdk.UnityLauncher" image="subway_surfers" />
     <AppIcon name="com.kiloo.subwaysurf/io.unity.sdk.android.UnityLauncher" image="subway_surfers" />
     <AppIcon name="com.kiloo.subwaysurfyue/com.sybogames.chili.multidex.ChiliMultidexSupportActivity" image="subway_surfers" />
+    <AppIcon name="com.kin.easynotes/com.kin.easynotes.presentation.MainActivity" image="easy_notes" />
     <AppIcon name="com.king.candycrushsaga.flexion/com.king.candycrushsaga.FlexionActivity" image="candy_crush_saga" />
     <AppIcon name="com.king.candycrushsaga/com.byfen.archiver.MainActivity" image="candy_crush_saga" />
     <AppIcon name="com.king.candycrushsaga/com.king.candycrushsaga.CandyCrushSagaActivity" image="candy_crush_saga" />
@@ -2566,6 +2574,7 @@
     <AppIcon name="com.lazada.android/com.lazada.activities.EnterActivity" image="lazada" />
     <AppIcon name="com.lazada.android/pt.rocket.view.SplashScreenActivity" image="lazada" />
     <AppIcon name="com.lazywallet.app/com.lazywallet.app.MainActivity" image="lazy_wallet" />
+    <AppIcon name="com.leanbitlab.leantype/helium314.keyboard.settings.SettingsActivity" image="lean_type" />
     <AppIcon name="com.leapzip.animatedstickers.maker.android/com.leapzip.animatedstickers.maker.android.0" image="whats_app" />
     <AppIcon name="com.leapzip.animatedstickers.maker.android/com.leapzip.animatedstickers.maker.android.50" image="whats_app" />
     <AppIcon name="com.leapzip.animatedstickers.maker.android/com.leapzip.animatedstickers.maker.android.SplashActivity" image="whats_app" />
@@ -4540,6 +4549,9 @@
     <AppIcon name="com.winamp.release/com.winamp.winamp.activities.MainActivityLegacyBlue" image="winamp" />
     <AppIcon name="com.winamp.release/com.winamp.winamp.activities.MainActivityWhiteOrange" image="winamp" />
     <AppIcon name="com.winamp.release/com.winamp.winamp_flutter_player.MainActivity" image="winamp" />
+    <AppIcon name="com.winlator/com.winlator.MainActivity" image="winlator" />
+    <AppIcon name="com.wirelessalien.zipxtract.ps/com.wirelessalien.zipxtract.activity.MainActivity" image="zip_xtract" />
+    <AppIcon name="com.wirelessalien.zipxtract/com.wirelessalien.zipxtract.activity.MainActivity" image="zip_xtract" />
     <AppIcon name="com.wkwaplapphfm.finddaily/com.whatsapp.Main" image="whats_app" />
     <AppIcon name="com.woden.celestis/com.woden.celestis.module_home.HomeActivityNew" image="loklok" />
     <AppIcon name="com.woi.liputan6.android/com.woi.liputan6.android.activity.Splash" image="liputan6" />
@@ -4752,6 +4764,7 @@
     <AppIcon name="deezer.android.app/deezer.android.app.DZMidlet" image="deezer" />
     <AppIcon name="deezer.android.app/dz.ApplicationScreens" image="deezer" />
     <AppIcon name="denver.mp3.music.downloader.mp3downloader/denver.mp3.music.downloader.mp3downloader.ui.activities.SplashActivity" image="apple_music" />
+    <AppIcon name="dev.anilbeesetti.nextplayer/dev.anilbeesetti.nextplayer.MainActivity" image="next_player" />
     <AppIcon name="dev.appnova77.chessshakhmat/jwtc.android.chess.activities.SplashActivity" image="chess" />
     <AppIcon name="dev.fzer0x.imsicatcherdetector2/dev.fzer0x.imsicatcherdetector2.MainActivity" image="radio" />
     <AppIcon name="dev.imranr.obtainium.fdroid/dev.imranr.obtainium.MainActivity" image="obtainium" />
@@ -5098,6 +5111,21 @@
     <AppIcon name="mobi.mangatoon.novel/com.weex.app.NTSplashActivity" image="novel_toon" />
     <AppIcon name="mobi.mangatoon.novel/com.weex.app.SplashActivity" image="novel_toon" />
     <AppIcon name="mobiletoolsshop.tcl.universal.tv.remote.control/mobiletoolsshop.tcl.universal.tv.remote.control.activities.SplashScreen" image="mi_remote" />
+    <AppIcon name="moe.koiverse.archivetune/moe.koiverse.archivetune.MainActivity" image="archive_tune" />
+    <AppIcon name="moe.rukamori.archivetune/moe.rukamori.archivetune.MainActivity" image="archive_tune" />
+    <AppIcon name="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.DefaultIconAlias" image="archive_tune" />
+    <AppIcon name="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias3112a268ef1f966bae62c437" image="archive_tune" />
+    <AppIcon name="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias31c9b8daccc0313a9210a441" image="archive_tune" />
+    <AppIcon name="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias544376e2699c4931e8414c1b" image="archive_tune" />
+    <AppIcon name="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias5c09154335c4f217ab9e46c1" image="archive_tune" />
+    <AppIcon name="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias7e8ad21dc797a86d2b9bc23d" image="archive_tune" />
+    <AppIcon name="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias9e93960b0c46754338571b4f" image="archive_tune" />
+    <AppIcon name="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliasaa01a6e2f1a14b6aff10587b" image="archive_tune" />
+    <AppIcon name="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliasbf8bd3c3adfb819408994c22" image="archive_tune" />
+    <AppIcon name="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliasd31cf09f615e039e347c6a84" image="archive_tune" />
+    <AppIcon name="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliasd8836aa281d013ca23229cfc" image="archive_tune" />
+    <AppIcon name="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliase48c7256a521b7d6bc1a2866" image="archive_tune" />
+    <AppIcon name="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliase9c2bce61543aa42d2dff83e" image="archive_tune" />
     <AppIcon name="moe.shizuku.privileged.api.h00lh/moe.shizuku.manager.MainActivity" image="shizuku" />
     <AppIcon name="moe.shizuku.privileged.api.n7p3u/moe.shizuku.manager.MainActivity" image="shizuku" />
     <AppIcon name="moe.shizuku.privileged.api.p5ojg/moe.shizuku.manager.MainActivity" image="shizuku" />
@@ -5837,6 +5865,7 @@
     <AppIcon name="org.videolan.vlc/org.videolan.vlc.gui.MainActivity" image="vlc" />
     <AppIcon name="org.videolan.vlc/org.videolan.vlc.gui.SendCrashActivity" image="vlc" />
     <AppIcon name="org.videolan.vlc/org.videolan.vlc.gui.tv.MainTvActivity" image="vlc" />
+    <AppIcon name="org.videomator/org.videomator.MainActivity" image="videomator" />
     <AppIcon name="org.wikipedia/org.wikipedia.DefaultIcon" image="wikipedia" />
     <AppIcon name="org.wikipedia/org.wikipedia.MainActivity" image="wikipedia" />
     <AppIcon name="org.wikipedia/org.wikipedia.PageActivity" image="wikipedia" />
@@ -5922,6 +5951,7 @@
     <AppIcon name="re.sova.five/re.sova.five.StaticIcon6" image="vk" />
     <AppIcon name="re.sova.five/re.sova.five.StaticIconDev" image="vk" />
     <AppIcon name="remote.control.universal.tv.remotecontrol/remote.control.universal.tv.remotecontrol.ui.splash.SplashActivity" image="mi_remote" />
+    <AppIcon name="rkr.simplekeyboard.inputmethod/rkr.simplekeyboard.inputmethod.latin.settings.SettingsActivity" image="simple_keyboard" />
     <AppIcon name="ro.esy.radio/ro.esy.radio.RadioSplashActivity" image="radio" />
     <AppIcon name="ro.mercador/pl.olx.activities.OlxMainActivity" image="olx" />
     <AppIcon name="ro.mercador/pl.tablica.TablicaActivity" image="olx" />
@@ -5938,6 +5968,7 @@
     <AppIcon name="ru.innim.my_finance/ru.innim.my_finance.MainActivityAlias1" image="money_manager" />
     <AppIcon name="ru.innim.my_finance/ru.innim.my_finance.MainActivityAlias2" image="money_manager" />
     <AppIcon name="ru.innim.my_finance/ru.innim.my_finance.MainActivityAlias3" image="money_manager" />
+    <AppIcon name="ru.playsoftware.j2meloader/ru.playsoftware.j2meloader.MainActivity" image="j2me_loader" />
     <AppIcon name="ru.radcap.capriceradio/ru.radcap.capriceradio.RadioListActivity" image="radio" />
     <AppIcon name="ru.radioultra.player/com.infteh.radiotemplate.RTActivity" image="radio" />
     <AppIcon name="ru.tech.imageresizershrinker/com.t8rin.imagetoolbox.app.presentation.AppActivity" image="image_toolbox" />
