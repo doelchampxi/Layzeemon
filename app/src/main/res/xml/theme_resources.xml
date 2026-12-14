@@ -6027,6 +6027,7 @@
     <AppIcon name="wp.wattpad/wp.wattpad.ui.activities.LoginActivity" image="wattpad" />
     <AppIcon name="wp.wpbeta/wp.wattpad.ui.activities.LoginActivity" image="wattpad" />
     <AppIcon name="ws.xsoh.etar/com.android.calendar.AllInOneActivity" image="etar" />
+    <AppIcon name="wtf.mazy.peel/wtf.mazy.peel.activities.MainActivity" image="peel" />
     <AppIcon name="xiaomi.mi.tv.remote.xiaomismarttvremote/xiaomi.mi.tv.remote.xiaomismarttvremote.control.activities.SplashActivity" image="mi_remote" />
     <AppIcon name="yt.morphe.noname.exe/yt.morphe.noname.exe.morphe_black_2" image="morphe" />
     <AppIcon name="yt.morphe.noname.exe/yt.morphe.noname.exe.morphe_dark_1" image="morphe" />
