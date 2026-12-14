@@ -29,6 +29,10 @@
     <item component="ComponentInfo{app.accrescent.client/app.accrescent.client.ui.MainActivity}" drawable="accrescent" />
     <item component="ComponentInfo{app.alextran.immich/app.alextran.immich.MainActivity}" drawable="immich" />
     <item component="ComponentInfo{app.bpjs.mobile/io.flutter.embedding.android.FlutterFragmentActivity}" drawable="mobile_jkn" />
+    <item component="ComponentInfo{app.comaps.fdroid/app.organicmaps.DownloadResourcesActivity}" drawable="comaps" />
+    <item component="ComponentInfo{app.comaps.google/app.organicmaps.DownloadResourcesActivity}" drawable="comaps" />
+    <item component="ComponentInfo{app.comaps.huawei/app.organicmaps.DownloadResourcesActivity}" drawable="comaps" />
+    <item component="ComponentInfo{app.comaps/app.organicmaps.DownloadResourcesActivity}" drawable="comaps" />
     <item component="ComponentInfo{app.concat.editor/android.app.NativeActivity}" drawable="concat" />
     <item component="ComponentInfo{app.grapheneos.camera/app.grapheneos.camera.ui.activities.MainActivity}" drawable="open_camera" />
     <item component="ComponentInfo{app.hago.africa/app.hago.africa.MainActivity}" drawable="hago" />
@@ -203,6 +207,8 @@
     <item component="ComponentInfo{app.source.getcontact/com.google.android.archive.ReactivateActivity}" drawable="getcontact" />
     <item component="ComponentInfo{app.sunshinelive.de.sunshinelive/app.sunshinelive.de.sunshinelive.app.SunshineActivity}" drawable="radio" />
     <item component="ComponentInfo{app.sunshinelive.de.sunshinelive/com.computerrock.radiolikemee.ui.intro.IntroActivity}" drawable="radio" />
+    <item component="ComponentInfo{app.vela/app.vela.Launcher}" drawable="vela" />
+    <item component="ComponentInfo{app.vela/app.vela.LauncherMaps}" drawable="vela" />
     <item component="ComponentInfo{appinventor.ai_MAdelSelim.Haunted_Radio_Spiritbox/appinventor.ai_MAdelSelim.Haunted_Radio_Spiritbox.Screen1}" drawable="radio" />
     <item component="ComponentInfo{at.liferadio.tirol/de.konsole_labs.webapp.library.activity.MainActivity}" drawable="radio" />
     <item component="ComponentInfo{at.orf.android.oe3/at.orf.android.oe3.MainActivity}" drawable="radio" />
@@ -269,6 +275,7 @@
     <item component="ComponentInfo{chess.prep.app/chess.prep.app.MainActivity}" drawable="chess" />
     <item component="ComponentInfo{chessbase.android.chessdb/md5954d0935d50b90726141f5000ee1f787.SplashActivity}" drawable="chess" />
     <item component="ComponentInfo{chessfriends.online.chess/chessfriends.online.chess.MainActivity}" drawable="chess" />
+    <item component="ComponentInfo{chromahub.rhythm.app/chromahub.rhythm.app.activities.MainActivity}" drawable="rhythm" />
     <item component="ComponentInfo{cl.biobiochile.radiobiobio/cl.biobiochile.radiobiobio.MainActivity}" drawable="radio" />
     <item component="ComponentInfo{cl.dominospizza.dominoschile/cl.dominospizza.dominoschile.SplashScreenActivity}" drawable="dominos_pizza" />
     <item component="ComponentInfo{cl.usach.radio.app/cl.altavoz.app.janus.example.android.MainActivity}" drawable="radio" />
@@ -2508,6 +2515,7 @@
     <item component="ComponentInfo{com.kiloo.subwaysurf/com.unity.android.sdk.UnityLauncher}" drawable="subway_surfers" />
     <item component="ComponentInfo{com.kiloo.subwaysurf/io.unity.sdk.android.UnityLauncher}" drawable="subway_surfers" />
     <item component="ComponentInfo{com.kiloo.subwaysurfyue/com.sybogames.chili.multidex.ChiliMultidexSupportActivity}" drawable="subway_surfers" />
+    <item component="ComponentInfo{com.kin.easynotes/com.kin.easynotes.presentation.MainActivity}" drawable="easy_notes" />
     <item component="ComponentInfo{com.king.candycrushsaga.flexion/com.king.candycrushsaga.FlexionActivity}" drawable="candy_crush_saga" />
     <item component="ComponentInfo{com.king.candycrushsaga/com.byfen.archiver.MainActivity}" drawable="candy_crush_saga" />
     <item component="ComponentInfo{com.king.candycrushsaga/com.king.candycrushsaga.CandyCrushSagaActivity}" drawable="candy_crush_saga" />
@@ -2566,6 +2574,7 @@
     <item component="ComponentInfo{com.lazada.android/com.lazada.activities.EnterActivity}" drawable="lazada" />
     <item component="ComponentInfo{com.lazada.android/pt.rocket.view.SplashScreenActivity}" drawable="lazada" />
     <item component="ComponentInfo{com.lazywallet.app/com.lazywallet.app.MainActivity}" drawable="lazy_wallet" />
+    <item component="ComponentInfo{com.leanbitlab.leantype/helium314.keyboard.settings.SettingsActivity}" drawable="lean_type" />
     <item component="ComponentInfo{com.leapzip.animatedstickers.maker.android/com.leapzip.animatedstickers.maker.android.0}" drawable="whats_app" />
     <item component="ComponentInfo{com.leapzip.animatedstickers.maker.android/com.leapzip.animatedstickers.maker.android.50}" drawable="whats_app" />
     <item component="ComponentInfo{com.leapzip.animatedstickers.maker.android/com.leapzip.animatedstickers.maker.android.SplashActivity}" drawable="whats_app" />
@@ -4540,6 +4549,9 @@
     <item component="ComponentInfo{com.winamp.release/com.winamp.winamp.activities.MainActivityLegacyBlue}" drawable="winamp" />
     <item component="ComponentInfo{com.winamp.release/com.winamp.winamp.activities.MainActivityWhiteOrange}" drawable="winamp" />
     <item component="ComponentInfo{com.winamp.release/com.winamp.winamp_flutter_player.MainActivity}" drawable="winamp" />
+    <item component="ComponentInfo{com.winlator/com.winlator.MainActivity}" drawable="winlator" />
+    <item component="ComponentInfo{com.wirelessalien.zipxtract.ps/com.wirelessalien.zipxtract.activity.MainActivity}" drawable="zip_xtract" />
+    <item component="ComponentInfo{com.wirelessalien.zipxtract/com.wirelessalien.zipxtract.activity.MainActivity}" drawable="zip_xtract" />
     <item component="ComponentInfo{com.wkwaplapphfm.finddaily/com.whatsapp.Main}" drawable="whats_app" />
     <item component="ComponentInfo{com.woden.celestis/com.woden.celestis.module_home.HomeActivityNew}" drawable="loklok" />
     <item component="ComponentInfo{com.woi.liputan6.android/com.woi.liputan6.android.activity.Splash}" drawable="liputan6" />
@@ -4752,6 +4764,7 @@
     <item component="ComponentInfo{deezer.android.app/deezer.android.app.DZMidlet}" drawable="deezer" />
     <item component="ComponentInfo{deezer.android.app/dz.ApplicationScreens}" drawable="deezer" />
     <item component="ComponentInfo{denver.mp3.music.downloader.mp3downloader/denver.mp3.music.downloader.mp3downloader.ui.activities.SplashActivity}" drawable="apple_music" />
+    <item component="ComponentInfo{dev.anilbeesetti.nextplayer/dev.anilbeesetti.nextplayer.MainActivity}" drawable="next_player" />
     <item component="ComponentInfo{dev.appnova77.chessshakhmat/jwtc.android.chess.activities.SplashActivity}" drawable="chess" />
     <item component="ComponentInfo{dev.fzer0x.imsicatcherdetector2/dev.fzer0x.imsicatcherdetector2.MainActivity}" drawable="radio" />
     <item component="ComponentInfo{dev.imranr.obtainium.fdroid/dev.imranr.obtainium.MainActivity}" drawable="obtainium" />
@@ -5098,6 +5111,21 @@
     <item component="ComponentInfo{mobi.mangatoon.novel/com.weex.app.NTSplashActivity}" drawable="novel_toon" />
     <item component="ComponentInfo{mobi.mangatoon.novel/com.weex.app.SplashActivity}" drawable="novel_toon" />
     <item component="ComponentInfo{mobiletoolsshop.tcl.universal.tv.remote.control/mobiletoolsshop.tcl.universal.tv.remote.control.activities.SplashScreen}" drawable="mi_remote" />
+    <item component="ComponentInfo{moe.koiverse.archivetune/moe.koiverse.archivetune.MainActivity}" drawable="archive_tune" />
+    <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.MainActivity}" drawable="archive_tune" />
+    <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.DefaultIconAlias}" drawable="archive_tune" />
+    <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias3112a268ef1f966bae62c437}" drawable="archive_tune" />
+    <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias31c9b8daccc0313a9210a441}" drawable="archive_tune" />
+    <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias544376e2699c4931e8414c1b}" drawable="archive_tune" />
+    <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias5c09154335c4f217ab9e46c1}" drawable="archive_tune" />
+    <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias7e8ad21dc797a86d2b9bc23d}" drawable="archive_tune" />
+    <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias9e93960b0c46754338571b4f}" drawable="archive_tune" />
+    <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliasaa01a6e2f1a14b6aff10587b}" drawable="archive_tune" />
+    <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliasbf8bd3c3adfb819408994c22}" drawable="archive_tune" />
+    <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliasd31cf09f615e039e347c6a84}" drawable="archive_tune" />
+    <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliasd8836aa281d013ca23229cfc}" drawable="archive_tune" />
+    <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliase48c7256a521b7d6bc1a2866}" drawable="archive_tune" />
+    <item component="ComponentInfo{moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliase9c2bce61543aa42d2dff83e}" drawable="archive_tune" />
     <item component="ComponentInfo{moe.shizuku.privileged.api.h00lh/moe.shizuku.manager.MainActivity}" drawable="shizuku" />
     <item component="ComponentInfo{moe.shizuku.privileged.api.n7p3u/moe.shizuku.manager.MainActivity}" drawable="shizuku" />
     <item component="ComponentInfo{moe.shizuku.privileged.api.p5ojg/moe.shizuku.manager.MainActivity}" drawable="shizuku" />
@@ -5837,6 +5865,7 @@
     <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.gui.MainActivity}" drawable="vlc" />
     <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.gui.SendCrashActivity}" drawable="vlc" />
     <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.gui.tv.MainTvActivity}" drawable="vlc" />
+    <item component="ComponentInfo{org.videomator/org.videomator.MainActivity}" drawable="videomator" />
     <item component="ComponentInfo{org.wikipedia/org.wikipedia.DefaultIcon}" drawable="wikipedia" />
     <item component="ComponentInfo{org.wikipedia/org.wikipedia.MainActivity}" drawable="wikipedia" />
     <item component="ComponentInfo{org.wikipedia/org.wikipedia.PageActivity}" drawable="wikipedia" />
@@ -5922,6 +5951,7 @@
     <item component="ComponentInfo{re.sova.five/re.sova.five.StaticIcon6}" drawable="vk" />
     <item component="ComponentInfo{re.sova.five/re.sova.five.StaticIconDev}" drawable="vk" />
     <item component="ComponentInfo{remote.control.universal.tv.remotecontrol/remote.control.universal.tv.remotecontrol.ui.splash.SplashActivity}" drawable="mi_remote" />
+    <item component="ComponentInfo{rkr.simplekeyboard.inputmethod/rkr.simplekeyboard.inputmethod.latin.settings.SettingsActivity}" drawable="simple_keyboard" />
     <item component="ComponentInfo{ro.esy.radio/ro.esy.radio.RadioSplashActivity}" drawable="radio" />
     <item component="ComponentInfo{ro.mercador/pl.olx.activities.OlxMainActivity}" drawable="olx" />
     <item component="ComponentInfo{ro.mercador/pl.tablica.TablicaActivity}" drawable="olx" />
@@ -5938,6 +5968,7 @@
     <item component="ComponentInfo{ru.innim.my_finance/ru.innim.my_finance.MainActivityAlias1}" drawable="money_manager" />
     <item component="ComponentInfo{ru.innim.my_finance/ru.innim.my_finance.MainActivityAlias2}" drawable="money_manager" />
     <item component="ComponentInfo{ru.innim.my_finance/ru.innim.my_finance.MainActivityAlias3}" drawable="money_manager" />
+    <item component="ComponentInfo{ru.playsoftware.j2meloader/ru.playsoftware.j2meloader.MainActivity}" drawable="j2me_loader" />
     <item component="ComponentInfo{ru.radcap.capriceradio/ru.radcap.capriceradio.RadioListActivity}" drawable="radio" />
     <item component="ComponentInfo{ru.radioultra.player/com.infteh.radiotemplate.RTActivity}" drawable="radio" />
     <item component="ComponentInfo{ru.tech.imageresizershrinker/com.t8rin.imagetoolbox.app.presentation.AppActivity}" drawable="image_toolbox" />
