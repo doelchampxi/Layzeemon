@@ -41,6 +41,7 @@
     <item drawable="apple_tv" />
     <item drawable="ar_zone" />
     <item drawable="arc_search" />
+    <item drawable="archive_tune" />
     <item drawable="aster_mail" />
     <item drawable="astrapay" />
     <item drawable="astro" />
@@ -124,6 +125,7 @@
     <item drawable="coinbase_wallet" />
     <item drawable="collabora_office" />
     <item drawable="color_note" />
+    <item drawable="comaps" />
     <item drawable="command_and_conquer_rivals" />
     <item drawable="concat" />
     <item drawable="conversations" />
@@ -167,6 +169,7 @@
     <item drawable="ea_fc_companion" />
     <item drawable="ea_racenet" />
     <item drawable="eafc_mobile" />
+    <item drawable="easy_notes" />
     <item drawable="easy_share" />
     <item drawable="easycash" />
     <item drawable="edge" />
@@ -335,6 +338,7 @@
     <item drawable="iron_fox" />
     <item drawable="isaku" />
     <category title="J" />
+    <item drawable="j2me_loader" />
     <item drawable="j_and_t" />
     <item drawable="jellyfin" />
     <item drawable="jenius" />
@@ -392,6 +396,7 @@
     <item drawable="launchercraft" />
     <item drawable="lazada" />
     <item drawable="lazy_wallet" />
+    <item drawable="lean_type" />
     <item drawable="ledger_live" />
     <item drawable="legends_of_runeterra" />
     <item drawable="lemon8" />
@@ -518,6 +523,7 @@
     <item drawable="net_short" />
     <item drawable="netflix" />
     <item drawable="new_pipe" />
+    <item drawable="next_player" />
     <item drawable="nextcloud" />
     <item drawable="nextcloud_talk" />
     <item drawable="nike_run_club" />
@@ -663,6 +669,7 @@
     <item drawable="retro_arch" />
     <item drawable="revenge" />
     <item drawable="revenge_manager" />
+    <item drawable="rhythm" />
     <item drawable="riot_mobile" />
     <item drawable="roblox" />
     <item drawable="royal_match" />
@@ -733,6 +740,7 @@
     <item drawable="simobi_plus" />
     <item drawable="simp_music" />
     <item drawable="simple_blackboard" />
+    <item drawable="simple_keyboard" />
     <item drawable="simple_login" />
     <item drawable="sketch_up" />
     <item drawable="smart_switch" />
@@ -834,8 +842,10 @@
     <category title="V" />
     <item drawable="v_appstore" />
     <item drawable="vectorcraft" />
+    <item drawable="vela" />
     <item drawable="via_browser" />
     <item drawable="viber" />
+    <item drawable="videomator" />
     <item drawable="vidio" />
     <item drawable="vision_plus" />
     <item drawable="viu" />
@@ -880,6 +890,7 @@
     <item drawable="wild_rift" />
     <item drawable="winamp" />
     <item drawable="wink" />
+    <item drawable="winlator" />
     <item drawable="wondr" />
     <item drawable="wordcraft" />
     <item drawable="worms_zone" />
@@ -909,5 +920,6 @@
     <item drawable="zalora" />
     <item drawable="zepeto" />
     <item drawable="zepp_life" />
+    <item drawable="zip_xtract" />
     <item drawable="zoom" />
 </resources>
