@@ -41,6 +41,7 @@
     <item drawable="apple_tv" />
     <item drawable="ar_zone" />
     <item drawable="arc_search" />
+    <item drawable="aster_mail" />
     <item drawable="astrapay" />
     <item drawable="astro" />
     <item drawable="audiomack" />
@@ -310,6 +311,7 @@
     <item drawable="idn_times" />
     <item drawable="ikd" />
     <item drawable="ikea" />
+    <item drawable="image_toolbox" />
     <item drawable="immich" />
     <item drawable="imo" />
     <item drawable="in_shot" />
@@ -394,6 +396,7 @@
     <item drawable="legends_of_runeterra" />
     <item drawable="lemon8" />
     <item drawable="lemuroid" />
+    <item drawable="libre_cuts" />
     <item drawable="libre_office_viewer" />
     <item drawable="libre_torrent" />
     <item drawable="libre_tube" />
@@ -416,6 +419,7 @@
     <item drawable="logseq" />
     <item drawable="loklok" />
     <item drawable="loop_habit_tracker" />
+    <item drawable="loops" />
     <item drawable="luanti" />
     <item drawable="ludo_king" />
     <item drawable="lumo" />
@@ -426,9 +430,11 @@
     <item drawable="ma_xstream" />
     <item drawable="magic_chess_go_go" />
     <item drawable="magic_tiles3" />
+    <item drawable="mailfence" />
     <item drawable="mamikos" />
     <item drawable="maps" />
     <item drawable="markor" />
+    <item drawable="mastodon" />
     <item drawable="material_files" />
     <item drawable="materialcraft" />
     <item drawable="max" />
@@ -572,6 +578,7 @@
     <item drawable="pay_pal" />
     <item drawable="pdfcraft" />
     <item drawable="peel" />
+    <item drawable="peertube" />
     <item drawable="pegadaian_digital" />
     <item drawable="peggle_blast" />
     <item drawable="penup" />
@@ -588,6 +595,7 @@
     <item drawable="pintu" />
     <item drawable="pipepipe" />
     <item drawable="pixel_player" />
+    <item drawable="pixelfed" />
     <item drawable="pixiv" />
     <item drawable="pizza_hut" />
     <item drawable="pizza_ready" />
