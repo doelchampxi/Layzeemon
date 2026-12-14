@@ -1453,6 +1453,7 @@
     <item class="com.comforter.radio/com.comforter.radio.MainActivity" name="radio" />
     <item class="com.conceptual.chessvis/com.conceptual.chessvis.MainActivity" name="chess" />
     <item class="com.concertzender.radio_app/com.concertzender.radio_app.MainActivity" name="radio" />
+    <item class="com.contactoffice.mailfence/com.contactoffice.mailfence.MainActivity" name="mailfence" />
     <item class="com.control.remote.roku/com.superroku.rokuremote.view.activity.SplashActivity" name="mi_remote" />
     <item class="com.controlla.lgremoteapp/com.controlla.lgremoteapp.ui.activity.SplashScreenActivity" name="mi_remote" />
     <item class="com.controlla.remoteapp/com.controlla.remoteapp.ui.activity.SplashScreenActivity" name="mi_remote" />
@@ -3304,6 +3305,9 @@
     <item class="com.pinterest/com.pinterest.activity.ExperimentPinterestActivity" name="pinterest" />
     <item class="com.pinterest/com.pinterest.activity.PinterestActivity" name="pinterest" />
     <item class="com.pinterest/com.pinterest.classic.activity.PinterestActivity" name="pinterest" />
+    <item class="com.pixelfed.loops/com.pixelfed.loops.MainActivity" name="loops" />
+    <item class="com.pixelfed/com.pixelfed.MainActivity" name="pixelfed" />
+    <item class="com.pixelfed/com.pixelfed.MainActivityDefault" name="pixelfed" />
     <item class="com.pixelperfectdude.htdrive/com.releasedata.ReleaseDataActivity.SplashActivityKing" name="drive" />
     <item class="com.pixelperfectdude.htdrive/com.unity3d.player.UnityPlayerActivity" name="drive" />
     <item class="com.pizzahut.phd/host.exp.exponent.MainActivity" name="pizza_hut" />
@@ -4009,6 +4013,7 @@
     <item class="com.termux/com.termux.app.TermuxActivity" name="termux" />
     <item class="com.termux/com.termux.app.TermuxFailsafeActivity" name="termux" />
     <item class="com.termux/com.termux.zerocore.guide.TermuxGuideActivity" name="termux" />
+    <item class="com.tharunbirla.librecuts/com.tharunbirla.librecuts.MainActivity" name="libre_cuts" />
     <item class="com.thecarousell.Carousell/com.thecarousell.Carousell.activities.EntryActivity" name="carousell" />
     <item class="com.thecarousell.Carousell/com.thecarousell.Carousell.activities.EntryActivityCNY" name="carousell" />
     <item class="com.thecarousell.Carousell/com.thecarousell.Carousell.activities.EntryActivityHariRaya" name="carousell" />
@@ -5208,6 +5213,7 @@
     <item class="omegle.tv/com.omegle.tv.SplashActivity" name="ome_tv" />
     <item class="omegle.tv/omegle.tv.SplashActivity" name="ome_tv" />
     <item class="onn.tv.remote.tvremote.roku/onn.tv.remote.tvremote.roku.activities._LogoScreen" name="mi_remote" />
+    <item class="org.astermail.android/org.astermail.android.MainActivity" name="aster_mail" />
     <item class="org.balatro.android/org.love2d.android.GameActivity" name="balatro" />
     <item class="org.bbnradio.player.english/org.bbnradio.english.SplashActivity" name="radio" />
     <item class="org.breezyweather.debug/org.breezyweather.main.MainActivity" name="breezy_weather" />
@@ -5478,6 +5484,7 @@
     <item class="org.fossify.voicerecorder/org.fossify.voicerecorder.activities.SplashActivity.Red" name="fossify_voice_recorder" />
     <item class="org.fossify.voicerecorder/org.fossify.voicerecorder.activities.SplashActivity.Teal" name="fossify_voice_recorder" />
     <item class="org.fossify.voicerecorder/org.fossify.voicerecorder.activities.SplashActivity.Yellow" name="fossify_voice_recorder" />
+    <item class="org.framasoft.peertube/org.framasoft.peertube.MainActivity" name="peertube" />
     <item class="org.freeminer.freeminer/org.freeminer.freeminer.MainActivity" name="luanti" />
     <item class="org.hzontal.tellaFOSS/rs.readahead.washington.mobile.views.activity.AliasFitnessLife" name="my_fitness_pal" />
     <item class="org.indywidualni.fblite/org.indywidualni.fblite.activity.MainActivity" name="facebook" />
@@ -5534,6 +5541,7 @@
     <item class="org.jellyfin.mobile.debug/org.jellyfin.mobile.WebappActivity" name="jellyfin" />
     <item class="org.jellyfin.mobile/org.jellyfin.mobile.MainActivity" name="jellyfin" />
     <item class="org.jellyfin.mobile/org.jellyfin.mobile.WebappActivity" name="jellyfin" />
+    <item class="org.joinmastodon.android/org.joinmastodon.android.MainActivity" name="mastodon" />
     <item class="org.kiwix.kiwixmobile.standalone/org.kiwix.kiwixmobile.main.KiwixMainActivity" name="kiwix" />
     <item class="org.kiwix.kiwixmobile/com.google.android.archive.ReactivateActivity" name="kiwix" />
     <item class="org.kiwix.kiwixmobile/org.kiwix.kiwixmobile.main.KiwixMainActivity" name="kiwix" />
@@ -5932,6 +5940,7 @@
     <item class="ru.innim.my_finance/ru.innim.my_finance.MainActivityAlias3" name="money_manager" />
     <item class="ru.radcap.capriceradio/ru.radcap.capriceradio.RadioListActivity" name="radio" />
     <item class="ru.radioultra.player/com.infteh.radiotemplate.RTActivity" name="radio" />
+    <item class="ru.tech.imageresizershrinker/com.t8rin.imagetoolbox.app.presentation.AppActivity" name="image_toolbox" />
     <item class="ru.yandex.mobile.fmradio/ru.yandex.radio.main_activity.MainActivity" name="radio" />
     <item class="ru.yandex.radio/ru.yandex.radio.app.WelcomeActivity" name="radio" />
     <item class="ru.zdevs.zarchiver.pro/ru.zdevs.zarchiver.pro.ZArchiver" name="z_archiver" />
