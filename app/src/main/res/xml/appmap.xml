@@ -6027,6 +6027,7 @@
     <item class="wp.wattpad/wp.wattpad.ui.activities.LoginActivity" name="wattpad" />
     <item class="wp.wpbeta/wp.wattpad.ui.activities.LoginActivity" name="wattpad" />
     <item class="ws.xsoh.etar/com.android.calendar.AllInOneActivity" name="etar" />
+    <item class="wtf.mazy.peel/wtf.mazy.peel.activities.MainActivity" name="peel" />
     <item class="xiaomi.mi.tv.remote.xiaomismarttvremote/xiaomi.mi.tv.remote.xiaomismarttvremote.control.activities.SplashActivity" name="mi_remote" />
     <item class="yt.morphe.noname.exe/yt.morphe.noname.exe.morphe_black_2" name="morphe" />
     <item class="yt.morphe.noname.exe/yt.morphe.noname.exe.morphe_dark_1" name="morphe" />
