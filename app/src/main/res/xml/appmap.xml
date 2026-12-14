@@ -29,6 +29,10 @@
     <item class="app.accrescent.client/app.accrescent.client.ui.MainActivity" name="accrescent" />
     <item class="app.alextran.immich/app.alextran.immich.MainActivity" name="immich" />
     <item class="app.bpjs.mobile/io.flutter.embedding.android.FlutterFragmentActivity" name="mobile_jkn" />
+    <item class="app.comaps.fdroid/app.organicmaps.DownloadResourcesActivity" name="comaps" />
+    <item class="app.comaps.google/app.organicmaps.DownloadResourcesActivity" name="comaps" />
+    <item class="app.comaps.huawei/app.organicmaps.DownloadResourcesActivity" name="comaps" />
+    <item class="app.comaps/app.organicmaps.DownloadResourcesActivity" name="comaps" />
     <item class="app.concat.editor/android.app.NativeActivity" name="concat" />
     <item class="app.grapheneos.camera/app.grapheneos.camera.ui.activities.MainActivity" name="open_camera" />
     <item class="app.hago.africa/app.hago.africa.MainActivity" name="hago" />
@@ -203,6 +207,8 @@
     <item class="app.source.getcontact/com.google.android.archive.ReactivateActivity" name="getcontact" />
     <item class="app.sunshinelive.de.sunshinelive/app.sunshinelive.de.sunshinelive.app.SunshineActivity" name="radio" />
     <item class="app.sunshinelive.de.sunshinelive/com.computerrock.radiolikemee.ui.intro.IntroActivity" name="radio" />
+    <item class="app.vela/app.vela.Launcher" name="vela" />
+    <item class="app.vela/app.vela.LauncherMaps" name="vela" />
     <item class="appinventor.ai_MAdelSelim.Haunted_Radio_Spiritbox/appinventor.ai_MAdelSelim.Haunted_Radio_Spiritbox.Screen1" name="radio" />
     <item class="at.liferadio.tirol/de.konsole_labs.webapp.library.activity.MainActivity" name="radio" />
     <item class="at.orf.android.oe3/at.orf.android.oe3.MainActivity" name="radio" />
@@ -269,6 +275,7 @@
     <item class="chess.prep.app/chess.prep.app.MainActivity" name="chess" />
     <item class="chessbase.android.chessdb/md5954d0935d50b90726141f5000ee1f787.SplashActivity" name="chess" />
     <item class="chessfriends.online.chess/chessfriends.online.chess.MainActivity" name="chess" />
+    <item class="chromahub.rhythm.app/chromahub.rhythm.app.activities.MainActivity" name="rhythm" />
     <item class="cl.biobiochile.radiobiobio/cl.biobiochile.radiobiobio.MainActivity" name="radio" />
     <item class="cl.dominospizza.dominoschile/cl.dominospizza.dominoschile.SplashScreenActivity" name="dominos_pizza" />
     <item class="cl.usach.radio.app/cl.altavoz.app.janus.example.android.MainActivity" name="radio" />
@@ -2508,6 +2515,7 @@
     <item class="com.kiloo.subwaysurf/com.unity.android.sdk.UnityLauncher" name="subway_surfers" />
     <item class="com.kiloo.subwaysurf/io.unity.sdk.android.UnityLauncher" name="subway_surfers" />
     <item class="com.kiloo.subwaysurfyue/com.sybogames.chili.multidex.ChiliMultidexSupportActivity" name="subway_surfers" />
+    <item class="com.kin.easynotes/com.kin.easynotes.presentation.MainActivity" name="easy_notes" />
     <item class="com.king.candycrushsaga.flexion/com.king.candycrushsaga.FlexionActivity" name="candy_crush_saga" />
     <item class="com.king.candycrushsaga/com.byfen.archiver.MainActivity" name="candy_crush_saga" />
     <item class="com.king.candycrushsaga/com.king.candycrushsaga.CandyCrushSagaActivity" name="candy_crush_saga" />
@@ -2566,6 +2574,7 @@
     <item class="com.lazada.android/com.lazada.activities.EnterActivity" name="lazada" />
     <item class="com.lazada.android/pt.rocket.view.SplashScreenActivity" name="lazada" />
     <item class="com.lazywallet.app/com.lazywallet.app.MainActivity" name="lazy_wallet" />
+    <item class="com.leanbitlab.leantype/helium314.keyboard.settings.SettingsActivity" name="lean_type" />
     <item class="com.leapzip.animatedstickers.maker.android/com.leapzip.animatedstickers.maker.android.0" name="whats_app" />
     <item class="com.leapzip.animatedstickers.maker.android/com.leapzip.animatedstickers.maker.android.50" name="whats_app" />
     <item class="com.leapzip.animatedstickers.maker.android/com.leapzip.animatedstickers.maker.android.SplashActivity" name="whats_app" />
@@ -4540,6 +4549,9 @@
     <item class="com.winamp.release/com.winamp.winamp.activities.MainActivityLegacyBlue" name="winamp" />
     <item class="com.winamp.release/com.winamp.winamp.activities.MainActivityWhiteOrange" name="winamp" />
     <item class="com.winamp.release/com.winamp.winamp_flutter_player.MainActivity" name="winamp" />
+    <item class="com.winlator/com.winlator.MainActivity" name="winlator" />
+    <item class="com.wirelessalien.zipxtract.ps/com.wirelessalien.zipxtract.activity.MainActivity" name="zip_xtract" />
+    <item class="com.wirelessalien.zipxtract/com.wirelessalien.zipxtract.activity.MainActivity" name="zip_xtract" />
     <item class="com.wkwaplapphfm.finddaily/com.whatsapp.Main" name="whats_app" />
     <item class="com.woden.celestis/com.woden.celestis.module_home.HomeActivityNew" name="loklok" />
     <item class="com.woi.liputan6.android/com.woi.liputan6.android.activity.Splash" name="liputan6" />
@@ -4752,6 +4764,7 @@
     <item class="deezer.android.app/deezer.android.app.DZMidlet" name="deezer" />
     <item class="deezer.android.app/dz.ApplicationScreens" name="deezer" />
     <item class="denver.mp3.music.downloader.mp3downloader/denver.mp3.music.downloader.mp3downloader.ui.activities.SplashActivity" name="apple_music" />
+    <item class="dev.anilbeesetti.nextplayer/dev.anilbeesetti.nextplayer.MainActivity" name="next_player" />
     <item class="dev.appnova77.chessshakhmat/jwtc.android.chess.activities.SplashActivity" name="chess" />
     <item class="dev.fzer0x.imsicatcherdetector2/dev.fzer0x.imsicatcherdetector2.MainActivity" name="radio" />
     <item class="dev.imranr.obtainium.fdroid/dev.imranr.obtainium.MainActivity" name="obtainium" />
@@ -5098,6 +5111,21 @@
     <item class="mobi.mangatoon.novel/com.weex.app.NTSplashActivity" name="novel_toon" />
     <item class="mobi.mangatoon.novel/com.weex.app.SplashActivity" name="novel_toon" />
     <item class="mobiletoolsshop.tcl.universal.tv.remote.control/mobiletoolsshop.tcl.universal.tv.remote.control.activities.SplashScreen" name="mi_remote" />
+    <item class="moe.koiverse.archivetune/moe.koiverse.archivetune.MainActivity" name="archive_tune" />
+    <item class="moe.rukamori.archivetune/moe.rukamori.archivetune.MainActivity" name="archive_tune" />
+    <item class="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.DefaultIconAlias" name="archive_tune" />
+    <item class="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias3112a268ef1f966bae62c437" name="archive_tune" />
+    <item class="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias31c9b8daccc0313a9210a441" name="archive_tune" />
+    <item class="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias544376e2699c4931e8414c1b" name="archive_tune" />
+    <item class="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias5c09154335c4f217ab9e46c1" name="archive_tune" />
+    <item class="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias7e8ad21dc797a86d2b9bc23d" name="archive_tune" />
+    <item class="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAlias9e93960b0c46754338571b4f" name="archive_tune" />
+    <item class="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliasaa01a6e2f1a14b6aff10587b" name="archive_tune" />
+    <item class="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliasbf8bd3c3adfb819408994c22" name="archive_tune" />
+    <item class="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliasd31cf09f615e039e347c6a84" name="archive_tune" />
+    <item class="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliasd8836aa281d013ca23229cfc" name="archive_tune" />
+    <item class="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliase48c7256a521b7d6bc1a2866" name="archive_tune" />
+    <item class="moe.rukamori.archivetune/moe.rukamori.archivetune.launcher.IconAliase9c2bce61543aa42d2dff83e" name="archive_tune" />
     <item class="moe.shizuku.privileged.api.h00lh/moe.shizuku.manager.MainActivity" name="shizuku" />
     <item class="moe.shizuku.privileged.api.n7p3u/moe.shizuku.manager.MainActivity" name="shizuku" />
     <item class="moe.shizuku.privileged.api.p5ojg/moe.shizuku.manager.MainActivity" name="shizuku" />
@@ -5837,6 +5865,7 @@
     <item class="org.videolan.vlc/org.videolan.vlc.gui.MainActivity" name="vlc" />
     <item class="org.videolan.vlc/org.videolan.vlc.gui.SendCrashActivity" name="vlc" />
     <item class="org.videolan.vlc/org.videolan.vlc.gui.tv.MainTvActivity" name="vlc" />
+    <item class="org.videomator/org.videomator.MainActivity" name="videomator" />
     <item class="org.wikipedia/org.wikipedia.DefaultIcon" name="wikipedia" />
     <item class="org.wikipedia/org.wikipedia.MainActivity" name="wikipedia" />
     <item class="org.wikipedia/org.wikipedia.PageActivity" name="wikipedia" />
@@ -5922,6 +5951,7 @@
     <item class="re.sova.five/re.sova.five.StaticIcon6" name="vk" />
     <item class="re.sova.five/re.sova.five.StaticIconDev" name="vk" />
     <item class="remote.control.universal.tv.remotecontrol/remote.control.universal.tv.remotecontrol.ui.splash.SplashActivity" name="mi_remote" />
+    <item class="rkr.simplekeyboard.inputmethod/rkr.simplekeyboard.inputmethod.latin.settings.SettingsActivity" name="simple_keyboard" />
     <item class="ro.esy.radio/ro.esy.radio.RadioSplashActivity" name="radio" />
     <item class="ro.mercador/pl.olx.activities.OlxMainActivity" name="olx" />
     <item class="ro.mercador/pl.tablica.TablicaActivity" name="olx" />
@@ -5938,6 +5968,7 @@
     <item class="ru.innim.my_finance/ru.innim.my_finance.MainActivityAlias1" name="money_manager" />
     <item class="ru.innim.my_finance/ru.innim.my_finance.MainActivityAlias2" name="money_manager" />
     <item class="ru.innim.my_finance/ru.innim.my_finance.MainActivityAlias3" name="money_manager" />
+    <item class="ru.playsoftware.j2meloader/ru.playsoftware.j2meloader.MainActivity" name="j2me_loader" />
     <item class="ru.radcap.capriceradio/ru.radcap.capriceradio.RadioListActivity" name="radio" />
     <item class="ru.radioultra.player/com.infteh.radiotemplate.RTActivity" name="radio" />
     <item class="ru.tech.imageresizershrinker/com.t8rin.imagetoolbox.app.presentation.AppActivity" name="image_toolbox" />
