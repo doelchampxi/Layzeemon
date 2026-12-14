@@ -1453,6 +1453,7 @@
     <AppIcon name="com.comforter.radio/com.comforter.radio.MainActivity" image="radio" />
     <AppIcon name="com.conceptual.chessvis/com.conceptual.chessvis.MainActivity" image="chess" />
     <AppIcon name="com.concertzender.radio_app/com.concertzender.radio_app.MainActivity" image="radio" />
+    <AppIcon name="com.contactoffice.mailfence/com.contactoffice.mailfence.MainActivity" image="mailfence" />
     <AppIcon name="com.control.remote.roku/com.superroku.rokuremote.view.activity.SplashActivity" image="mi_remote" />
     <AppIcon name="com.controlla.lgremoteapp/com.controlla.lgremoteapp.ui.activity.SplashScreenActivity" image="mi_remote" />
     <AppIcon name="com.controlla.remoteapp/com.controlla.remoteapp.ui.activity.SplashScreenActivity" image="mi_remote" />
@@ -3304,6 +3305,9 @@
     <AppIcon name="com.pinterest/com.pinterest.activity.ExperimentPinterestActivity" image="pinterest" />
     <AppIcon name="com.pinterest/com.pinterest.activity.PinterestActivity" image="pinterest" />
     <AppIcon name="com.pinterest/com.pinterest.classic.activity.PinterestActivity" image="pinterest" />
+    <AppIcon name="com.pixelfed.loops/com.pixelfed.loops.MainActivity" image="loops" />
+    <AppIcon name="com.pixelfed/com.pixelfed.MainActivity" image="pixelfed" />
+    <AppIcon name="com.pixelfed/com.pixelfed.MainActivityDefault" image="pixelfed" />
     <AppIcon name="com.pixelperfectdude.htdrive/com.releasedata.ReleaseDataActivity.SplashActivityKing" image="drive" />
     <AppIcon name="com.pixelperfectdude.htdrive/com.unity3d.player.UnityPlayerActivity" image="drive" />
     <AppIcon name="com.pizzahut.phd/host.exp.exponent.MainActivity" image="pizza_hut" />
@@ -4009,6 +4013,7 @@
     <AppIcon name="com.termux/com.termux.app.TermuxActivity" image="termux" />
     <AppIcon name="com.termux/com.termux.app.TermuxFailsafeActivity" image="termux" />
     <AppIcon name="com.termux/com.termux.zerocore.guide.TermuxGuideActivity" image="termux" />
+    <AppIcon name="com.tharunbirla.librecuts/com.tharunbirla.librecuts.MainActivity" image="libre_cuts" />
     <AppIcon name="com.thecarousell.Carousell/com.thecarousell.Carousell.activities.EntryActivity" image="carousell" />
     <AppIcon name="com.thecarousell.Carousell/com.thecarousell.Carousell.activities.EntryActivityCNY" image="carousell" />
     <AppIcon name="com.thecarousell.Carousell/com.thecarousell.Carousell.activities.EntryActivityHariRaya" image="carousell" />
@@ -5208,6 +5213,7 @@
     <AppIcon name="omegle.tv/com.omegle.tv.SplashActivity" image="ome_tv" />
     <AppIcon name="omegle.tv/omegle.tv.SplashActivity" image="ome_tv" />
     <AppIcon name="onn.tv.remote.tvremote.roku/onn.tv.remote.tvremote.roku.activities._LogoScreen" image="mi_remote" />
+    <AppIcon name="org.astermail.android/org.astermail.android.MainActivity" image="aster_mail" />
     <AppIcon name="org.balatro.android/org.love2d.android.GameActivity" image="balatro" />
     <AppIcon name="org.bbnradio.player.english/org.bbnradio.english.SplashActivity" image="radio" />
     <AppIcon name="org.breezyweather.debug/org.breezyweather.main.MainActivity" image="breezy_weather" />
@@ -5478,6 +5484,7 @@
     <AppIcon name="org.fossify.voicerecorder/org.fossify.voicerecorder.activities.SplashActivity.Red" image="fossify_voice_recorder" />
     <AppIcon name="org.fossify.voicerecorder/org.fossify.voicerecorder.activities.SplashActivity.Teal" image="fossify_voice_recorder" />
     <AppIcon name="org.fossify.voicerecorder/org.fossify.voicerecorder.activities.SplashActivity.Yellow" image="fossify_voice_recorder" />
+    <AppIcon name="org.framasoft.peertube/org.framasoft.peertube.MainActivity" image="peertube" />
     <AppIcon name="org.freeminer.freeminer/org.freeminer.freeminer.MainActivity" image="luanti" />
     <AppIcon name="org.hzontal.tellaFOSS/rs.readahead.washington.mobile.views.activity.AliasFitnessLife" image="my_fitness_pal" />
     <AppIcon name="org.indywidualni.fblite/org.indywidualni.fblite.activity.MainActivity" image="facebook" />
@@ -5534,6 +5541,7 @@
     <AppIcon name="org.jellyfin.mobile.debug/org.jellyfin.mobile.WebappActivity" image="jellyfin" />
     <AppIcon name="org.jellyfin.mobile/org.jellyfin.mobile.MainActivity" image="jellyfin" />
     <AppIcon name="org.jellyfin.mobile/org.jellyfin.mobile.WebappActivity" image="jellyfin" />
+    <AppIcon name="org.joinmastodon.android/org.joinmastodon.android.MainActivity" image="mastodon" />
     <AppIcon name="org.kiwix.kiwixmobile.standalone/org.kiwix.kiwixmobile.main.KiwixMainActivity" image="kiwix" />
     <AppIcon name="org.kiwix.kiwixmobile/com.google.android.archive.ReactivateActivity" image="kiwix" />
     <AppIcon name="org.kiwix.kiwixmobile/org.kiwix.kiwixmobile.main.KiwixMainActivity" image="kiwix" />
@@ -5932,6 +5940,7 @@
     <AppIcon name="ru.innim.my_finance/ru.innim.my_finance.MainActivityAlias3" image="money_manager" />
     <AppIcon name="ru.radcap.capriceradio/ru.radcap.capriceradio.RadioListActivity" image="radio" />
     <AppIcon name="ru.radioultra.player/com.infteh.radiotemplate.RTActivity" image="radio" />
+    <AppIcon name="ru.tech.imageresizershrinker/com.t8rin.imagetoolbox.app.presentation.AppActivity" image="image_toolbox" />
     <AppIcon name="ru.yandex.mobile.fmradio/ru.yandex.radio.main_activity.MainActivity" image="radio" />
     <AppIcon name="ru.yandex.radio/ru.yandex.radio.app.WelcomeActivity" image="radio" />
     <AppIcon name="ru.zdevs.zarchiver.pro/ru.zdevs.zarchiver.pro.ZArchiver" image="z_archiver" />
