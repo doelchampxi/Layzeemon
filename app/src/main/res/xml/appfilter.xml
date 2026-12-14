@@ -1453,6 +1453,7 @@
     <item component="ComponentInfo{com.comforter.radio/com.comforter.radio.MainActivity}" drawable="radio" />
     <item component="ComponentInfo{com.conceptual.chessvis/com.conceptual.chessvis.MainActivity}" drawable="chess" />
     <item component="ComponentInfo{com.concertzender.radio_app/com.concertzender.radio_app.MainActivity}" drawable="radio" />
+    <item component="ComponentInfo{com.contactoffice.mailfence/com.contactoffice.mailfence.MainActivity}" drawable="mailfence" />
     <item component="ComponentInfo{com.control.remote.roku/com.superroku.rokuremote.view.activity.SplashActivity}" drawable="mi_remote" />
     <item component="ComponentInfo{com.controlla.lgremoteapp/com.controlla.lgremoteapp.ui.activity.SplashScreenActivity}" drawable="mi_remote" />
     <item component="ComponentInfo{com.controlla.remoteapp/com.controlla.remoteapp.ui.activity.SplashScreenActivity}" drawable="mi_remote" />
@@ -3304,6 +3305,9 @@
     <item component="ComponentInfo{com.pinterest/com.pinterest.activity.ExperimentPinterestActivity}" drawable="pinterest" />
     <item component="ComponentInfo{com.pinterest/com.pinterest.activity.PinterestActivity}" drawable="pinterest" />
     <item component="ComponentInfo{com.pinterest/com.pinterest.classic.activity.PinterestActivity}" drawable="pinterest" />
+    <item component="ComponentInfo{com.pixelfed.loops/com.pixelfed.loops.MainActivity}" drawable="loops" />
+    <item component="ComponentInfo{com.pixelfed/com.pixelfed.MainActivity}" drawable="pixelfed" />
+    <item component="ComponentInfo{com.pixelfed/com.pixelfed.MainActivityDefault}" drawable="pixelfed" />
     <item component="ComponentInfo{com.pixelperfectdude.htdrive/com.releasedata.ReleaseDataActivity.SplashActivityKing}" drawable="drive" />
     <item component="ComponentInfo{com.pixelperfectdude.htdrive/com.unity3d.player.UnityPlayerActivity}" drawable="drive" />
     <item component="ComponentInfo{com.pizzahut.phd/host.exp.exponent.MainActivity}" drawable="pizza_hut" />
@@ -4009,6 +4013,7 @@
     <item component="ComponentInfo{com.termux/com.termux.app.TermuxActivity}" drawable="termux" />
     <item component="ComponentInfo{com.termux/com.termux.app.TermuxFailsafeActivity}" drawable="termux" />
     <item component="ComponentInfo{com.termux/com.termux.zerocore.guide.TermuxGuideActivity}" drawable="termux" />
+    <item component="ComponentInfo{com.tharunbirla.librecuts/com.tharunbirla.librecuts.MainActivity}" drawable="libre_cuts" />
     <item component="ComponentInfo{com.thecarousell.Carousell/com.thecarousell.Carousell.activities.EntryActivity}" drawable="carousell" />
     <item component="ComponentInfo{com.thecarousell.Carousell/com.thecarousell.Carousell.activities.EntryActivityCNY}" drawable="carousell" />
     <item component="ComponentInfo{com.thecarousell.Carousell/com.thecarousell.Carousell.activities.EntryActivityHariRaya}" drawable="carousell" />
@@ -5208,6 +5213,7 @@
     <item component="ComponentInfo{omegle.tv/com.omegle.tv.SplashActivity}" drawable="ome_tv" />
     <item component="ComponentInfo{omegle.tv/omegle.tv.SplashActivity}" drawable="ome_tv" />
     <item component="ComponentInfo{onn.tv.remote.tvremote.roku/onn.tv.remote.tvremote.roku.activities._LogoScreen}" drawable="mi_remote" />
+    <item component="ComponentInfo{org.astermail.android/org.astermail.android.MainActivity}" drawable="aster_mail" />
     <item component="ComponentInfo{org.balatro.android/org.love2d.android.GameActivity}" drawable="balatro" />
     <item component="ComponentInfo{org.bbnradio.player.english/org.bbnradio.english.SplashActivity}" drawable="radio" />
     <item component="ComponentInfo{org.breezyweather.debug/org.breezyweather.main.MainActivity}" drawable="breezy_weather" />
@@ -5478,6 +5484,7 @@
     <item component="ComponentInfo{org.fossify.voicerecorder/org.fossify.voicerecorder.activities.SplashActivity.Red}" drawable="fossify_voice_recorder" />
     <item component="ComponentInfo{org.fossify.voicerecorder/org.fossify.voicerecorder.activities.SplashActivity.Teal}" drawable="fossify_voice_recorder" />
     <item component="ComponentInfo{org.fossify.voicerecorder/org.fossify.voicerecorder.activities.SplashActivity.Yellow}" drawable="fossify_voice_recorder" />
+    <item component="ComponentInfo{org.framasoft.peertube/org.framasoft.peertube.MainActivity}" drawable="peertube" />
     <item component="ComponentInfo{org.freeminer.freeminer/org.freeminer.freeminer.MainActivity}" drawable="luanti" />
     <item component="ComponentInfo{org.hzontal.tellaFOSS/rs.readahead.washington.mobile.views.activity.AliasFitnessLife}" drawable="my_fitness_pal" />
     <item component="ComponentInfo{org.indywidualni.fblite/org.indywidualni.fblite.activity.MainActivity}" drawable="facebook" />
@@ -5534,6 +5541,7 @@
     <item component="ComponentInfo{org.jellyfin.mobile.debug/org.jellyfin.mobile.WebappActivity}" drawable="jellyfin" />
     <item component="ComponentInfo{org.jellyfin.mobile/org.jellyfin.mobile.MainActivity}" drawable="jellyfin" />
     <item component="ComponentInfo{org.jellyfin.mobile/org.jellyfin.mobile.WebappActivity}" drawable="jellyfin" />
+    <item component="ComponentInfo{org.joinmastodon.android/org.joinmastodon.android.MainActivity}" drawable="mastodon" />
     <item component="ComponentInfo{org.kiwix.kiwixmobile.standalone/org.kiwix.kiwixmobile.main.KiwixMainActivity}" drawable="kiwix" />
     <item component="ComponentInfo{org.kiwix.kiwixmobile/com.google.android.archive.ReactivateActivity}" drawable="kiwix" />
     <item component="ComponentInfo{org.kiwix.kiwixmobile/org.kiwix.kiwixmobile.main.KiwixMainActivity}" drawable="kiwix" />
@@ -5932,6 +5940,7 @@
     <item component="ComponentInfo{ru.innim.my_finance/ru.innim.my_finance.MainActivityAlias3}" drawable="money_manager" />
     <item component="ComponentInfo{ru.radcap.capriceradio/ru.radcap.capriceradio.RadioListActivity}" drawable="radio" />
     <item component="ComponentInfo{ru.radioultra.player/com.infteh.radiotemplate.RTActivity}" drawable="radio" />
+    <item component="ComponentInfo{ru.tech.imageresizershrinker/com.t8rin.imagetoolbox.app.presentation.AppActivity}" drawable="image_toolbox" />
     <item component="ComponentInfo{ru.yandex.mobile.fmradio/ru.yandex.radio.main_activity.MainActivity}" drawable="radio" />
     <item component="ComponentInfo{ru.yandex.radio/ru.yandex.radio.app.WelcomeActivity}" drawable="radio" />
     <item component="ComponentInfo{ru.zdevs.zarchiver.pro/ru.zdevs.zarchiver.pro.ZArchiver}" drawable="z_archiver" />
