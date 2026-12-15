@@ -33,8 +33,8 @@
 ## Download
 
 <p>
-  <a href="https://github.com/doelchampxi/Layzeemon/releases"><img src="docs/assets/get-it-on-github.png" alt="Get it on GitHub" height="64"></a>
-  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/doelchampxi/Layzeemon"><img src="docs/assets/get-it-on-obtainium.png" alt="Get it on Obtainium" height="64"></a>
+  <a href="https://github.com/doelchampxi/Layzeemon/releases"><img src="docs/assets/badge-github.webp" alt="Get it on GitHub" width="184" height="60"></a>
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/doelchampxi/Layzeemon"><img src="docs/assets/badge-obtainium.webp" alt="Get it on Obtainium" width="184" height="60"></a>
 </p>
 
 The signed APK is published on GitHub Releases, currently the only download channel. Layzeemon can also be tracked with [Obtainium](https://github.com/ImranR98/Obtainium) straight from the Releases page, so new versions are picked up automatically.
