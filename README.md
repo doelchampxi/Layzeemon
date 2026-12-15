@@ -22,6 +22,7 @@
 <p align="center">
   <a href="#download">Download</a> &bull;
   <a href="#features">Features</a> &bull;
+  <a href="#screenshots">Screenshots</a> &bull;
   <a href="#why-this-exists">Why this exists</a> &bull;
   <a href="#privacy">Privacy</a> &bull;
   <a href="#verify-the-apk">Verify the APK</a> &bull;
@@ -46,6 +47,15 @@ The signed APK is published on GitHub Releases, currently the only download chan
 - **Works with launchers that support icon packs**, including Layzeela, Lawnchair, Nova Launcher, Niagara, Smart Launcher and One UI (via Theme Park)
 - **Icon Request built in**: ask for a missing icon from inside the app
 - **English and Indonesian** dashboard, with light and dark themes
+
+## Screenshots
+
+<p>
+  <a href="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="180" alt="Create a unique home screen setup"></a>
+  <a href="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="180" alt="Perfect for dark and colorful home screens"></a>
+  <a href="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="180" alt="Good coverage among app categories"></a>
+  <a href="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" width="180" alt="21 new icons in version 2.34"></a>
+</p>
 
 ## Why this exists
 
