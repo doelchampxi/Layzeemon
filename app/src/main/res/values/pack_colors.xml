@@ -4,6 +4,8 @@
     <color name="bg_access_by_kai">#2E3138</color>
     <color name="bg_accrescent">#2E3138</color>
     <color name="bg_acode">#2E3138</color>
+    <color name="bg_activity_watch">#2E3138</color>
+    <color name="bg_adaway">#2E3138</color>
     <color name="bg_adidas_running">#2E3138</color>
     <color name="bg_adobe_express">#2E3138</color>
     <color name="bg_aegis">#2E3138</color>
@@ -23,6 +25,7 @@
     <color name="bg_aloha_browser">#2E3138</color>
     <color name="bg_amaze">#2E3138</color>
     <color name="bg_amazon_shopping">#2E3138</color>
+    <color name="bg_amnezia">#2E3138</color>
     <color name="bg_among_us">#2E3138</color>
     <color name="bg_andropen_office">#2E3138</color>
     <color name="bg_anicraft">#2E3138</color>
@@ -41,6 +44,7 @@
     <color name="bg_aster_mail">#2E3138</color>
     <color name="bg_astrapay">#2E3138</color>
     <color name="bg_astro">#2E3138</color>
+    <color name="bg_atlas_vpn">#2E3138</color>
     <color name="bg_audiomack">#2E3138</color>
     <color name="bg_aurora_store">#2E3138</color>
     <color name="bg_auxio">#2E3138</color>
@@ -69,6 +73,7 @@
     <color name="bg_blibli">#2E3138</color>
     <color name="bg_block_blast">#2E3138</color>
     <color name="bg_block_craft3_d">#2E3138</color>
+    <color name="bg_blokada">#2E3138</color>
     <color name="bg_blood_strike">#2E3138</color>
     <color name="bg_blu_bca">#2E3138</color>
     <color name="bg_bni_mobile_banking">#2E3138</color>
@@ -95,6 +100,7 @@
     <color name="bg_carlcare">#2E3138</color>
     <color name="bg_carousell">#2E3138</color>
     <color name="bg_carsome">#2E3138</color>
+    <color name="bg_cashew">#2E3138</color>
     <color name="bg_catatan_tabungan">#2E3138</color>
     <color name="bg_catchplay">#2E3138</color>
     <color name="bg_cek_bansos">#2E3138</color>
@@ -115,7 +121,9 @@
     <color name="bg_command_and_conquer_rivals">#2E3138</color>
     <color name="bg_conversations">#2E3138</color>
     <color name="bg_cooking_jam">#2E3138</color>
+    <color name="bg_cromite">#2E3138</color>
     <color name="bg_crunchyroll">#2E3138</color>
+    <color name="bg_cyberghost">#2E3138</color>
     <color name="bg_dana">#2E3138</color>
     <color name="bg_dbank_pro">#2E3138</color>
     <color name="bg_dead_cells">#2E3138</color>
@@ -162,6 +170,7 @@
 <color name="bg_ente_photos">#2E3138</color>
 <color name="bg_episteme">#2E3138</color>
     <color name="bg_etar">#2E3138</color>
+    <color name="bg_express_vpn">#2E3138</color>
     <color name="bg_ezviz">#2E3138</color>
     <color name="bg_f_droid">#2E3138</color>
     <color name="bg_face_app">#2E3138</color>
@@ -181,6 +190,7 @@
     <color name="bg_fizzo">#2E3138</color>
     <color name="bg_flick_reels">#2E3138</color>
     <color name="bg_flip">#2E3138</color>
+    <color name="bg_floccus">#2E3138</color>
     <color name="bg_floris_board">#2E3138</color>
     <color name="bg_flow">#2E3138</color>
     <color name="bg_fluffy_chat">#2E3138</color>
@@ -270,6 +280,7 @@
     <color name="bg_honkai_impact">#2E3138</color>
     <color name="bg_honkai_star_rail">#2E3138</color>
     <color name="bg_honor_of_kings">#2E3138</color>
+    <color name="bg_hotspot_shield">#2E3138</color>
     <color name="bg_human_body">#2E3138</color>
     <color name="bg_hypic">#2E3138</color>
     <color name="bg_i_manager">#2E3138</color>
@@ -304,6 +315,7 @@
     <color name="bg_ipot">#2E3138</color>
     <color name="bg_iron_fox">#2E3138</color>
     <color name="bg_isaku">#2E3138</color>
+    <color name="bg_ivpn">#2E3138</color>
     <color name="bg_j2me_loader">#2E3138</color>
     <color name="bg_j_and_t">#2E3138</color>
     <color name="bg_jellyfin">#2E3138</color>
@@ -320,7 +332,9 @@
     <color name="bg_kakao_talk">#2E3138</color>
     <color name="bg_kalender_saya">#2E3138</color>
     <color name="bg_kalibrr">#2E3138</color>
+    <color name="bg_kde_connect">#2E3138</color>
     <color name="bg_kee_pass_dx">#2E3138</color>
+    <color name="bg_keepass_droid">#2E3138</color>
     <color name="bg_kelas_pintar">#2E3138</color>
     <color name="bg_kesan">#2E3138</color>
     <color name="bg_kfcku">#2E3138</color>
@@ -370,6 +384,7 @@
     <color name="bg_lingokids">#2E3138</color>
     <color name="bg_link_aja">#2E3138</color>
     <color name="bg_linkedin">#2E3138</color>
+    <color name="bg_linphone">#2E3138</color>
     <color name="bg_lion_parcel">#2E3138</color>
     <color name="bg_liputan6">#2E3138</color>
     <color name="bg_litmatch">#2E3138</color>
@@ -436,6 +451,7 @@
     <color name="bg_money_manager">#2E3138</color>
     <color name="bg_morphe">#2E3138</color>
     <color name="bg_mova">#2E3138</color>
+    <color name="bg_mozilla_vpn">#2E3138</color>
     <color name="bg_mtix">#2E3138</color>
     <color name="bg_mullvad_vpn">#2E3138</color>
     <color name="bg_muse">#2E3138</color>
@@ -471,6 +487,7 @@
     <color name="bg_ninetynine_co">#2E3138</color>
     <color name="bg_ninja_xpress">#2E3138</color>
     <color name="bg_noice">#2E3138</color>
+    <color name="bg_nord_vpn">#2E3138</color>
     <color name="bg_notesnook">#2E3138</color>
     <color name="bg_notion">#2E3138</color>
     <color name="bg_novel_toon">#2E3138</color>
@@ -485,6 +502,7 @@
     <color name="bg_omi">#2E3138</color>
     <color name="bg_omnitext">#2E3138</color>
     <color name="bg_open_camera">#2E3138</color>
+    <color name="bg_open_vpn">#2E3138</color>
     <color name="bg_openapk">#2E3138</color>
         <color name="bg_openlib">#2E3138</color>
 <color name="bg_opera">#2E3138</color>
@@ -506,10 +524,12 @@
     <color name="bg_oppo_store">#2E3138</color>
     <color name="bg_oppo_theme_store">#2E3138</color>
     <color name="bg_oppo_video">#2E3138</color>
+    <color name="bg_orbot">#2E3138</color>
     <color name="bg_order_kuota">#2E3138</color>
     <color name="bg_organic_maps">#2E3138</color>
     <color name="bg_osm_and">#2E3138</color>
     <color name="bg_outer_tune">#2E3138</color>
+    <color name="bg_outline">#2E3138</color>
     <color name="bg_ovo">#2E3138</color>
     <color name="bg_oyo">#2E3138</color>
     <color name="bg_palm_store">#2E3138</color>
@@ -553,6 +573,7 @@
     <color name="bg_poweramp_unlocker">#2E3138</color>
     <color name="bg_ppsspp">#2E3138</color>
     <color name="bg_prime_video">#2E3138</color>
+    <color name="bg_private_internet_access">#2E3138</color>
     <color name="bg_proton_authenticator">#2E3138</color>
     <color name="bg_proton_calendar">#2E3138</color>
     <color name="bg_proton_drive">#2E3138</color>
@@ -561,6 +582,7 @@
     <color name="bg_proton_pass">#2E3138</color>
     <color name="bg_proton_vpn">#2E3138</color>
     <color name="bg_proton_wallet">#2E3138</color>
+    <color name="bg_psiphon">#2E3138</color>
     <color name="bg_pubg_mobile">#2E3138</color>
     <color name="bg_quipper">#2E3138</color>
     <color name="bg_rabby_wallet">#2E3138</color>
@@ -644,6 +666,8 @@
     <color name="bg_segari">#2E3138</color>
     <color name="bg_sehatq">#2E3138</color>
     <color name="bg_send_files_to_tv">#2E3138</color>
+    <color name="bg_session">#2E3138</color>
+    <color name="bg_shadowsocks">#2E3138</color>
     <color name="bg_share_karo">#2E3138</color>
     <color name="bg_shattered_pixel_dungeon">#2E3138</color>
     <color name="bg_shein">#2E3138</color>
@@ -702,6 +726,7 @@
     <color name="bg_suno">#2E3138</color>
     <color name="bg_super_bear_adventure">#2E3138</color>
     <color name="bg_superbank">#2E3138</color>
+    <color name="bg_surfshark">#2E3138</color>
     <color name="bg_syncthing_fork">#2E3138</color>
     <color name="bg_tailscale">#2E3138</color>
     <color name="bg_taobao">#2E3138</color>
@@ -721,6 +746,7 @@
     <color name="bg_the_sims_free_play">#2E3138</color>
     <color name="bg_theme_park">#2E3138</color>
     <color name="bg_threads">#2E3138</color>
+    <color name="bg_threema">#2E3138</color>
     <color name="bg_tidal">#2E3138</color>
     <color name="bg_tik_tok_lite">#2E3138</color>
     <color name="bg_tik_tok_studio">#2E3138</color>
@@ -738,6 +764,7 @@
     <color name="bg_tribun_x">#2E3138</color>
     <color name="bg_trip_com">#2E3138</color>
     <color name="bg_tubular">#2E3138</color>
+    <color name="bg_tunnel_bear">#2E3138</color>
     <color name="bg_turbo_vpn">#2E3138</color>
     <color name="bg_tusky">#2E3138</color>
     <color name="bg_tuta">#2E3138</color>
@@ -795,8 +822,10 @@
     <color name="bg_wikids">#2E3138</color>
     <color name="bg_wikipedia">#2E3138</color>
     <color name="bg_wild_rift">#2E3138</color>
+    <color name="bg_windscribe">#2E3138</color>
     <color name="bg_wink">#2E3138</color>
     <color name="bg_winlator">#2E3138</color>
+    <color name="bg_wireguard">#2E3138</color>
     <color name="bg_wondr">#2E3138</color>
     <color name="bg_wordcraft">#2E3138</color>
     <color name="bg_worms_zone">#2E3138</color>
