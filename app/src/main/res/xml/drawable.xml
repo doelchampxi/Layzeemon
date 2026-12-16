@@ -7,6 +7,8 @@
     <item drawable="accrescent" />
     <item drawable="acode" />
     <item drawable="activity_launcher" />
+    <item drawable="activity_watch" />
+    <item drawable="adaway" />
     <item drawable="adidas_running" />
     <item drawable="adobe_express" />
     <item drawable="aegis" />
@@ -26,6 +28,7 @@
     <item drawable="aloha_browser" />
     <item drawable="amaze" />
     <item drawable="amazon_shopping" />
+    <item drawable="amnezia" />
     <item drawable="among_us" />
     <item drawable="andropen_office" />
     <item drawable="anicraft" />
@@ -45,6 +48,7 @@
     <item drawable="aster_mail" />
     <item drawable="astrapay" />
     <item drawable="astro" />
+    <item drawable="atlas_vpn" />
     <item drawable="audiomack" />
     <item drawable="aurora_store" />
     <item drawable="auxio" />
@@ -78,6 +82,7 @@
     <item drawable="blibli" />
     <item drawable="block_blast" />
     <item drawable="block_craft3_d" />
+    <item drawable="blokada" />
     <item drawable="blood_strike" />
     <item drawable="blu_bca" />
     <item drawable="bni_mobile_banking" />
@@ -108,6 +113,7 @@
     <item drawable="carlcare" />
     <item drawable="carousell" />
     <item drawable="carsome" />
+    <item drawable="cashew" />
     <item drawable="catatan_tabungan" />
     <item drawable="catchplay" />
     <item drawable="cek_bansos" />
@@ -130,9 +136,11 @@
     <item drawable="concat" />
     <item drawable="conversations" />
     <item drawable="cooking_jam" />
+    <item drawable="cromite" />
     <item drawable="crunchyroll" />
     <item drawable="cryptomator" />
     <category title="D" />
+    <item drawable="cyberghost" />
     <item drawable="dana" />
     <item drawable="dbank_pro" />
     <item drawable="dead_cells" />
@@ -186,6 +194,7 @@
     <item drawable="etar" />
     <item drawable="exness" />
     <item drawable="exodus" />
+    <item drawable="express_vpn" />
     <item drawable="ezviz" />
     <category title="F" />
     <item drawable="f_droid" />
@@ -209,6 +218,7 @@
     <item drawable="fl_studio" />
     <item drawable="flick_reels" />
     <item drawable="flip" />
+    <item drawable="floccus" />
     <item drawable="floris_board" />
     <item drawable="flow" />
     <item drawable="fluffy_chat" />
@@ -302,6 +312,7 @@
     <item drawable="honkai_impact" />
     <item drawable="honkai_star_rail" />
     <item drawable="honor_of_kings" />
+    <item drawable="hotspot_shield" />
     <item drawable="human_body" />
     <item drawable="hypic" />
     <category title="I" />
@@ -338,6 +349,7 @@
     <item drawable="iron_fox" />
     <item drawable="isaku" />
     <category title="J" />
+    <item drawable="ivpn" />
     <item drawable="j2me_loader" />
     <item drawable="j_and_t" />
     <item drawable="jellyfin" />
@@ -356,7 +368,9 @@
     <item drawable="kakao_talk" />
     <item drawable="kalender_saya" />
     <item drawable="kalibrr" />
+    <item drawable="kde_connect" />
     <item drawable="kee_pass_dx" />
+    <item drawable="keepass_droid" />
     <item drawable="kelas_pintar" />
     <item drawable="kesan" />
     <item drawable="kfcku" />
@@ -415,6 +429,7 @@
     <item drawable="lingokids" />
     <item drawable="link_aja" />
     <item drawable="linkedin" />
+    <item drawable="linphone" />
     <item drawable="lion_parcel" />
     <item drawable="liputan6" />
     <item drawable="litmatch" />
@@ -493,6 +508,7 @@
     <item drawable="morphe" />
     <item drawable="mova" />
     <item drawable="mozilla_thunderbird" />
+    <item drawable="mozilla_vpn" />
     <item drawable="mtix" />
     <item drawable="mullvad_vpn" />
     <item drawable="muse" />
@@ -530,6 +546,7 @@
     <item drawable="ninetynine_co" />
     <item drawable="ninja_xpress" />
     <item drawable="noice" />
+    <item drawable="nord_vpn" />
     <item drawable="notesnook" />
     <item drawable="notion" />
     <item drawable="novel_toon" />
@@ -548,6 +565,7 @@
     <item drawable="omi" />
     <item drawable="omnitext" />
     <item drawable="open_camera" />
+    <item drawable="open_vpn" />
     <item drawable="openapk" />
     <item drawable="openlib" />
     <item drawable="opera" />
@@ -569,11 +587,13 @@
     <item drawable="oppo_store" />
     <item drawable="oppo_theme_store" />
     <item drawable="oppo_video" />
+    <item drawable="orbot" />
     <item drawable="order_kuota" />
     <item drawable="organic_maps" />
     <item drawable="orion_store" />
     <item drawable="osm_and" />
     <item drawable="outer_tune" />
+    <item drawable="outline" />
     <item drawable="ovo" />
     <item drawable="oyo" />
     <category title="P" />
@@ -620,6 +640,7 @@
     <item drawable="poweramp_unlocker" />
     <item drawable="ppsspp" />
     <item drawable="prime_video" />
+    <item drawable="private_internet_access" />
     <item drawable="proton_authenticator" />
     <item drawable="proton_calendar" />
     <item drawable="proton_drive" />
@@ -628,6 +649,7 @@
     <item drawable="proton_pass" />
     <item drawable="proton_vpn" />
     <item drawable="proton_wallet" />
+    <item drawable="psiphon" />
     <item drawable="pubg_mobile" />
     <item drawable="purple_tv" />
     <category title="Q" />
@@ -718,6 +740,8 @@
     <item drawable="segari" />
     <item drawable="sehatq" />
     <item drawable="send_files_to_tv" />
+    <item drawable="session" />
+    <item drawable="shadowsocks" />
     <item drawable="share_karo" />
     <item drawable="shattered_pixel_dungeon" />
     <item drawable="shein" />
@@ -778,6 +802,7 @@
     <item drawable="suno" />
     <item drawable="super_bear_adventure" />
     <item drawable="superbank" />
+    <item drawable="surfshark" />
     <item drawable="syncthing" />
     <item drawable="syncthing_fork" />
     <category title="T" />
@@ -799,6 +824,7 @@
     <item drawable="the_sims_free_play" />
     <item drawable="theme_park" />
     <item drawable="threads" />
+    <item drawable="threema" />
     <item drawable="tidal" />
     <item drawable="tik_tok" />
     <item drawable="tik_tok_lite" />
@@ -821,6 +847,7 @@
     <item drawable="trip_com" />
     <item drawable="trust_wallet" />
     <item drawable="tubular" />
+    <item drawable="tunnel_bear" />
     <item drawable="turbo_vpn" />
     <item drawable="tusky" />
     <item drawable="tuta" />
@@ -889,8 +916,10 @@
     <item drawable="wikipedia" />
     <item drawable="wild_rift" />
     <item drawable="winamp" />
+    <item drawable="windscribe" />
     <item drawable="wink" />
     <item drawable="winlator" />
+    <item drawable="wireguard" />
     <item drawable="wondr" />
     <item drawable="wordcraft" />
     <item drawable="worms_zone" />
