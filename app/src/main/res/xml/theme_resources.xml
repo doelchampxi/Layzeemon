@@ -270,6 +270,8 @@
     <AppIcon name="ch.protonvpn.android/com.google.android.archive.ReactivateActivity" image="proton_vpn" />
     <AppIcon name="ch.protonvpn.android/com.protonvpn.android.ui.onboarding.SplashActivity" image="proton_vpn" />
     <AppIcon name="ch.protonvpn.android/ru.protonmod.next.MainActivity" image="proton_vpn" />
+    <AppIcon name="ch.threema.app.libre/ch.threema.app.activities.MainActivity" image="threema" />
+    <AppIcon name="ch.threema.app/ch.threema.app.activities.MainActivity" image="threema" />
     <AppIcon name="chat.fluffy.fluffychat/chat.fluffy.fluffychat.MainActivity" image="fluffy_chat" />
     <AppIcon name="chess.online.offline.real.checkmate.king.ai.board.logic.strategy/com.unity3d.player.UnityPlayerActivity" image="chess" />
     <AppIcon name="chess.prep.app/chess.prep.app.MainActivity" image="chess" />
@@ -736,6 +738,7 @@
     <AppIcon name="com.android.fmradio/com.android.fmradio.InfinixFmMainActivity" image="radio" />
     <AppIcon name="com.android.fmradio/com.android.fmradio.MeituFmMainActivity" image="radio" />
     <AppIcon name="com.android.fmradio/com.android.fmradio.ui.FmMainActivity" image="radio" />
+    <AppIcon name="com.android.keepass/com.android.keepass.KeePass" image="keepass_droid" />
     <AppIcon name="com.android.mms/.ui.BootActivity" image="mi_messages" />
     <AppIcon name="com.android.mms/.ui.ConversationList" image="mi_messages" />
     <AppIcon name="com.android.mms/.ui.MmsTabActivity" image="mi_messages" />
@@ -1162,6 +1165,7 @@
     <AppIcon name="com.asus.camera/com.asus.camera.CameraApp" image="fossify_camera" />
     <AppIcon name="com.asus.camera/com.asus.camera.MirrorApp" image="fossify_camera" />
     <AppIcon name="com.atharok.btremote.gplay/com.atharok.btremote.presentation.activities.MainActivity" image="mi_remote" />
+    <AppIcon name="com.atlasvpn.free.android.proxy.secure/com.atlasvpn.free.android.proxy.secure.view.splash.SplashActivity" image="atlas_vpn" />
     <AppIcon name="com.atomczak.notepat/com.atomczak.notepat.MainActivity" image="samsung_notes" />
     <AppIcon name="com.atrilliongames.chessnew/com.atrilliongames.chessnew.GameActivity" image="chess" />
     <AppIcon name="com.audioaddict.cr/md5256881233f05e1a12873c405322115cb.SplashActivity" image="radio" />
@@ -1326,6 +1330,7 @@
     <AppIcon name="com.bstar.intl/tv.danmaku.bili.ui.splash.SplashActivity" image="bstation" />
     <AppIcon name="com.btpn.dc/com.jenius2.MainActivity" image="jenius" />
     <AppIcon name="com.btpn.dc/pegasus.mobile.android.bundle.mobilebank.SplashActivity" image="jenius" />
+    <AppIcon name="com.budget.tracker_app/com.budget.tracker_app.MainActivity" image="cashew" />
     <AppIcon name="com.bukalapak.android/com.bukalapak.android.HomeActivity_" image="bukalapak" />
     <AppIcon name="com.bumble.app/com.bumble.app.ui.launcher.BumbleLauncherActivity" image="bumble" />
     <AppIcon name="com.bumblebff.app/com.bumble.app.ui.launcher.BumbleLauncherActivity" image="bumble" />
@@ -1799,6 +1804,13 @@
     <AppIcon name="com.exness.android.go/com.exness.features.entry.impl.presentation.EntryActivity" image="exness" />
     <AppIcon name="com.exness.android.pa/com.exness.android.pa.presentation.entry.EntryActivity" image="exness" />
     <AppIcon name="com.exness.android.pa/com.exness.features.entry.impl.presentation.EntryActivity" image="exness" />
+    <AppIcon name="com.expressvpn.vpn/com.expressvpn.splash.SplashActivity" image="express_vpn" />
+    <AppIcon name="com.expressvpn.vpn/com.expressvpn.vpn.splash.ClassicAlias" image="express_vpn" />
+    <AppIcon name="com.expressvpn.vpn/com.expressvpn.vpn.splash.DynamicAlias" image="express_vpn" />
+    <AppIcon name="com.expressvpn.vpn/com.expressvpn.vpn.splash.GreyAlias" image="express_vpn" />
+    <AppIcon name="com.expressvpn.vpn/com.expressvpn.vpn.splash.NeonAlias" image="express_vpn" />
+    <AppIcon name="com.expressvpn.vpn/com.expressvpn.vpn.ui.SplashActivity" image="express_vpn" />
+    <AppIcon name="com.expressvpn.vpn/com.expressvpn.vpo.ui.SplashActivity" image="express_vpn" />
     <AppIcon name="com.ezremote.allremotetv/com.ezremote.allremotetv.activities.SplashActivity" image="mi_remote" />
     <AppIcon name="com.ezviz/com.ezviz.main.LoadingActivity" image="ezviz" />
     <AppIcon name="com.facebook.aura/com.facebook.aura.main.AuraMainActivity" image="muse" />
@@ -2002,6 +2014,8 @@
     <AppIcon name="com.github.libretube/com.github.libretube.MainActivity" image="libre_tube" />
     <AppIcon name="com.github.libretube/com.github.libretube.activities.MainActivity" image="libre_tube" />
     <AppIcon name="com.github.libretube/com.github.libretube.ui.activities.MainActivity" image="libre_tube" />
+    <AppIcon name="com.github.shadowsocks.tv/com.github.shadowsocks.tv.MainActivity" image="shadowsocks" />
+    <AppIcon name="com.github.shadowsocks/com.github.shadowsocks.MainActivity" image="shadowsocks" />
     <AppIcon name="com.givvyradios/com.givvyradios.shared.view.DefaultActivity" image="radio" />
     <AppIcon name="com.gkapps.radio.eighties.pro/com.gkapps.radio.eighties.pro.StartRadio" image="radio" />
     <AppIcon name="com.gkapps.radio.nineties.pro/com.gkapps.radio.nineties.pro.StartRadioApp" image="radio" />
@@ -3115,6 +3129,8 @@
     <AppIcon name="com.nononsenseapps.feeder.play/com.nononsenseapps.feeder.ui.MainActivity" image="feeder" />
     <AppIcon name="com.nononsenseapps.feeder/com.nononsenseapps.feeder.ui.FeedActivity" image="feeder" />
     <AppIcon name="com.nononsenseapps.feeder/com.nononsenseapps.feeder.ui.MainActivity" image="feeder" />
+    <AppIcon name="com.nordvpn.android/com.nordvpn.android.MainActivity" image="nord_vpn" />
+    <AppIcon name="com.nordvpn.android/com.nordvpn.android.mobile.MainActivity" image="nord_vpn" />
     <AppIcon name="com.nothing.camera/com.nothing.camera.activity.CameraActivity" image="fossify_camera" />
     <AppIcon name="com.nova.radionova/com.nova.radionova.MainActivity" image="radio" />
     <AppIcon name="com.ntslive.ntsradio/com.ntslive.ntsradio.UrlModifierLauncherActivity" image="radio" />
@@ -3353,7 +3369,17 @@
     <AppIcon name="com.prisaradio.replicapp.cadenaser/com.prisa.ser.presentation.screens.fakeSplash.FakeSplashActivity" image="radio" />
     <AppIcon name="com.prisaradio.replicapp.radioacktiva/com.thisisaim.templateapp.view.activity.intro.IntroActivity" image="radio" />
     <AppIcon name="com.prisaradio.replicapp.wradiocolombia/com.thisisaim.templateapp.view.activity.intro.IntroActivity" image="radio" />
+    <AppIcon name="com.privateinternetaccess.android/com.kape.vpn.MainActivity" image="private_internet_access" />
+    <AppIcon name="com.privateinternetaccess.android/com.privateinternetaccess.android.ui.LauncherActivity" image="private_internet_access" />
     <AppIcon name="com.promasterchess.open/com.promasterchess.open.MainActivity" image="chess" />
+    <AppIcon name="com.psiphon3.subscription/ca.psiphon.psiphon4.MainActivity" image="psiphon" />
+    <AppIcon name="com.psiphon3.subscription/com.psiphon3.MainActivity" image="psiphon" />
+    <AppIcon name="com.psiphon3.subscription/com.psiphon3.StatusActivity" image="psiphon" />
+    <AppIcon name="com.psiphon3.subscription/com.psiphon3.ads.AppOpenOdManager" image="psiphon" />
+    <AppIcon name="com.psiphon3.subscription/com.qihoo.util.StartActivity" image="psiphon" />
+    <AppIcon name="com.psiphon3/ca.psiphon.psiphon4.MainActivity" image="psiphon" />
+    <AppIcon name="com.psiphon3/com.psiphon3.MainActivity" image="psiphon" />
+    <AppIcon name="com.psiphon3/com.psiphon3.StatusActivity" image="psiphon" />
     <AppIcon name="com.pubg.imobile/CrackMonkey.free.menu.MainActivity" image="pubg_mobile" />
     <AppIcon name="com.pubg.imobile/com.epicgames.ue4.SplashActivity" image="pubg_mobile" />
     <AppIcon name="com.pubg.krmobile/com.epicgames.ue4.SplashActivity" image="pubg_mobile" />
@@ -3940,6 +3966,7 @@
     <AppIcon name="com.supercell.hayday/com.google.android.archive.ReactivateActivity" image="hay_day" />
     <AppIcon name="com.supercell.hayday/com.supercell.hayday.GameApp" image="hay_day" />
     <AppIcon name="com.supertorpe.chessendgametraining/com.supertorpe.chessendgametraining.LauncherActivity" image="chess" />
+    <AppIcon name="com.surfshark.vpnclient.android/com.surfshark.vpnclient.android.StartActivity" image="surfshark" />
     <AppIcon name="com.swordfish.lemuroid/com.google.android.archive.ReactivateActivity" image="lemuroid" />
     <AppIcon name="com.swordfish.lemuroid/com.swordfish.lemuroid.app.mobile.feature.main.MainActivity" image="lemuroid" />
     <AppIcon name="com.sybogames.subway.surfers.game/com.google.android.archive.ReactivateActivity" image="subway_surfers" />
@@ -4107,6 +4134,13 @@
     <AppIcon name="com.trimble.buildings.sketchup/com.trimble.buildings.sketchup.ui.SplashActivity" image="sketch_up" />
     <AppIcon name="com.tsel.telkomselku/com.tsel.telkomselku.presentation.dynamiciframe.DynamicIframeActivity" image="my_telkomsel" />
     <AppIcon name="com.tuneradios.maranhao/com.tuneradios.maranhao.activities.ActivitySplash" image="radio" />
+    <AppIcon name="com.tunnelbear.android/com.tunnelbear.android.MainActivity" image="tunnel_bear" />
+    <AppIcon name="com.tunnelbear.android/com.tunnelbear.android.MainActivityDefault" image="tunnel_bear" />
+    <AppIcon name="com.tunnelbear.android/com.tunnelbear.android.NavGraphActivity" image="tunnel_bear" />
+    <AppIcon name="com.tunnelbear.android/com.tunnelbear.android.TbearMainActivity" image="tunnel_bear" />
+    <AppIcon name="com.tunnelbear.android/com.tunnelbear.android.TbearSplashActivity" image="tunnel_bear" />
+    <AppIcon name="com.tunnelbear.android/com.tunnelbear.android.main.SplashActivity" image="tunnel_bear" />
+    <AppIcon name="com.tunnelbear.android/com.tunnelbear.android.mvvmReDesign.NavGraphActivity" image="tunnel_bear" />
     <AppIcon name="com.turbolabz.instantchess.android.googleplay/com.google.firebase.MessagingUnityPlayerActivity" image="chess" />
     <AppIcon name="com.tuya.smart/com.google.android.archive.ReactivateActivity" image="tuya" />
     <AppIcon name="com.tuya.smart/com.smart.ThingSplashActivity" image="tuya" />
@@ -4549,7 +4583,19 @@
     <AppIcon name="com.winamp.release/com.winamp.winamp.activities.MainActivityLegacyBlue" image="winamp" />
     <AppIcon name="com.winamp.release/com.winamp.winamp.activities.MainActivityWhiteOrange" image="winamp" />
     <AppIcon name="com.winamp.release/com.winamp.winamp_flutter_player.MainActivity" image="winamp" />
+    <AppIcon name="com.windscribe.vpn/com.windscribe.mobile.ui.AppStartActivity" image="windscribe" />
+    <AppIcon name="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.BsActivity" image="windscribe" />
+    <AppIcon name="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.CalculatorActivity" image="windscribe" />
+    <AppIcon name="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.ClockActivity" image="windscribe" />
+    <AppIcon name="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.DickButtActivity" image="windscribe" />
+    <AppIcon name="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.EightyActivity" image="windscribe" />
+    <AppIcon name="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.GlitchScribeActivity" image="windscribe" />
+    <AppIcon name="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.NeonActivity" image="windscribe" />
+    <AppIcon name="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.PassActivity" image="windscribe" />
+    <AppIcon name="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.SixtyActivity" image="windscribe" />
+    <AppIcon name="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.VaporScribeActivity" image="windscribe" />
     <AppIcon name="com.winlator/com.winlator.MainActivity" image="winlator" />
+    <AppIcon name="com.wireguard.android/com.wireguard.android.activity.MainActivity" image="wireguard" />
     <AppIcon name="com.wirelessalien.zipxtract.ps/com.wirelessalien.zipxtract.activity.MainActivity" image="zip_xtract" />
     <AppIcon name="com.wirelessalien.zipxtract/com.wirelessalien.zipxtract.activity.MainActivity" image="zip_xtract" />
     <AppIcon name="com.wkwaplapphfm.finddaily/com.whatsapp.Main" image="whats_app" />
@@ -4717,6 +4763,9 @@
     <AppIcon name="de.melvil.noten/de.melvil.noten.MainActivity" image="apple_music" />
     <AppIcon name="de.mm20.launcher2.release/de.mm20.launcher2.ui.launcher.LauncherActivity" image="kvaesitso" />
     <AppIcon name="de.mm20.launcher2.release/de.mm20.launcher2.ui.legacy.activity.LauncherActivity" image="kvaesitso" />
+    <AppIcon name="de.mobileconcepts.cyberghost/de.mobileconcepts.cyberghost.view.app.AppActivity" image="cyberghost" />
+    <AppIcon name="de.mobileconcepts.cyberghost/de.mobileconcepts.cyberghost.view.home.HomeActivity" image="cyberghost" />
+    <AppIcon name="de.mobileconcepts.cyberghost/de.mobileconcepts.cyberghost.view.launch.LaunchActivity" image="cyberghost" />
     <AppIcon name="de.nulide.findmydevice/de.nulide.findmydevice.MainActivity" image="find_my_device" />
     <AppIcon name="de.nulide.findmydevice/de.nulide.findmydevice.ui.MainActivity" image="find_my_device" />
     <AppIcon name="de.program_co.benclockradioplusplus/de.program_co.benclockradioplusplus.activities.MainActivity" image="radio" />
@@ -4822,6 +4871,8 @@
     <AppIcon name="hk.easyvan.app.client/com.deliverysdk.app.launcherrouter.LauncherRouterActivity" image="lalamove" />
     <AppIcon name="hk.ikea.android/com.bitbox.inspire.inspire_hk_flutter.MainActivity" image="ikea" />
     <AppIcon name="hk.ikea.android/hk.com.ikea.flutter.hong_kong_native_flutter.MainActivity" image="ikea" />
+    <AppIcon name="hotspotshield.android.vpn/com.anchorfree.hotspotshield.ui.HssActivity" image="hotspot_shield" />
+    <AppIcon name="hotspotshield.android.vpn/com.anchorfree.hotspotshield.ui.activity.MainActivity" image="hotspot_shield" />
     <AppIcon name="hr.apps.n162567259/com.goodbarber.v2.core.common.activities.SplashscreenActivity" image="radio" />
     <AppIcon name="hsr.moran.mtheme.pack/hsr.moran.mtheme.pack.MainActivity" image="honkai_star_rail" />
     <AppIcon name="hu.myonlineradio.onlineradioapplication/hu.myonlineradio.onlineradioapplication.activity.SplashActivity_" image="radio" />
@@ -5147,6 +5198,7 @@
     <AppIcon name="mypoin.indomaret.android/mypoin.indomaret.android.ui.splash.SplashActivity" image="indomaret_poinku" />
     <AppIcon name="myradio.radio.fmradio.liveradio.radiostation/radio.fm.onlineradio.views.activity.ActivityMain" image="radio" />
     <AppIcon name="myradio.radio.fmradio.liveradio.radiostation/radio.fm.onlineradio.views.activity.SplashActivity" image="radio" />
+    <AppIcon name="net.activitywatch.android/net.activitywatch.android.MainActivity" image="activity_watch" />
     <AppIcon name="net.amp.era/my.com.astro.radiox.presentation.screens.launch.LaunchActivity" image="radio" />
     <AppIcon name="net.bluespiresoftware.aRadioCat/com.safakge.radyokulesi.activity.MainActivity" image="radio" />
     <AppIcon name="net.cleverbit.SafariPuzzles/com.unity3d.player.UnityPlayerActivity" image="kids_puzzles_2" />
@@ -5159,6 +5211,9 @@
     <AppIcon name="net.gsantner.markor/net.gsantner.markor.activity.openeditor.OpenEditorTodoActivity" image="markor" />
     <AppIcon name="net.gsantner.markor/net.gsantner.markor.activity.openeditor.OpenShareIntoActivity" image="markor" />
     <AppIcon name="net.ilyon.pooltrickshots/com.miniclip.PoolAdventureGameActivity" image="icon_8_ball_pool" />
+    <AppIcon name="net.ivpn.client/net.ivpn.client.MainActivity" image="ivpn" />
+    <AppIcon name="net.ivpn.client/net.ivpn.client.MainActivityWeather" image="ivpn" />
+    <AppIcon name="net.ivpn.client/net.ivpn.core.v2.MainActivity" image="ivpn" />
     <AppIcon name="net.klikfilm.app/net.klikfilm.app.MainActivity" image="klik_film" />
     <AppIcon name="net.kodinerds.maven.kodi22/net.kodinerds.maven.kodi22.Splash" image="kodi" />
     <AppIcon name="net.lrstudios.android.chess_problems/net.lrstudios.android.chess_problems.activities.MainActivity" image="chess" />
@@ -5178,6 +5233,8 @@
     <AppIcon name="net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.ui.obfuscation.MainActivityAltDefault" image="mullvad_vpn" />
     <AppIcon name="net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.ui.obfuscation.MainActivityAltNinja" image="mullvad_vpn" />
     <AppIcon name="net.myinfosys.PermataMobileX/net.myinfosys.PermataMobileX.SplashActivity" image="permata_mobile_x" />
+    <AppIcon name="net.openvpn.openvpn/net.openvpn.openvpn.OpenVPNClient" image="open_vpn" />
+    <AppIcon name="net.openvpn.openvpn/net.openvpn.unified.MainActivity" image="open_vpn" />
     <AppIcon name="net.osmand.dev/net.osmand.plus.activities.MapActivity" image="osm_and" />
     <AppIcon name="net.osmand.huawei/net.osmand.plus.activities.MapActivity" image="osm_and" />
     <AppIcon name="net.osmand.plus/net.osmand.plus.activities.MainMenuActivity" image="osm_and" />
@@ -5212,6 +5269,8 @@
     <AppIcon name="net.waterfox.android.release/net.waterfox.android.release.AppSolidRed" image="waterfox" />
     <AppIcon name="net.waterfox.android.release/net.waterfox.android.release.AppWaterfox2015To2019" image="waterfox" />
     <AppIcon name="net.waterfox.waterfox/net.waterfox.waterfox.App" image="waterfox" />
+    <AppIcon name="network.loki.messenger.fdroid/network.loki.messenger.RoutingActivity" image="session" />
+    <AppIcon name="network.loki.messenger/network.loki.messenger.RoutingActivity" image="session" />
     <AppIcon name="nforza.grandprixradio/nforza.grandprixradio.MainActivity" image="radio" />
     <AppIcon name="nightradio.pixilang/nightradio.pixilang.MyNativeActivity" image="radio" />
     <AppIcon name="nightradio.sunvox/nightradio.sunvox.MyNativeActivity" image="radio" />
@@ -5241,9 +5300,27 @@
     <AppIcon name="omegle.tv/com.omegle.tv.SplashActivity" image="ome_tv" />
     <AppIcon name="omegle.tv/omegle.tv.SplashActivity" image="ome_tv" />
     <AppIcon name="onn.tv.remote.tvremote.roku/onn.tv.remote.tvremote.roku.activities._LogoScreen" image="mi_remote" />
+    <AppIcon name="org.adaway/org.adaway.AdAway" image="adaway" />
+    <AppIcon name="org.adaway/org.adaway.ui.BaseActivity" image="adaway" />
+    <AppIcon name="org.adaway/org.adaway.ui.MainActivity" image="adaway" />
+    <AppIcon name="org.adaway/org.adaway.ui.home.HomeActivity" image="adaway" />
+    <AppIcon name="org.amnezia.vpn/org.amnezia.vpn.AmneziaActivity" image="amnezia" />
+    <AppIcon name="org.amnezia.vpn/org.amnezia.vpn.qt.VPNActivity" image="amnezia" />
     <AppIcon name="org.astermail.android/org.astermail.android.MainActivity" image="aster_mail" />
     <AppIcon name="org.balatro.android/org.love2d.android.GameActivity" image="balatro" />
     <AppIcon name="org.bbnradio.player.english/org.bbnradio.english.SplashActivity" image="radio" />
+    <AppIcon name="org.blokada.alarm.dnschanger/core.MainActivity" image="blokada" />
+    <AppIcon name="org.blokada.alarm.dnschanger/core.PanelActivity" image="blokada" />
+    <AppIcon name="org.blokada.alarm.dnschanger/ui.MainActivity" image="blokada" />
+    <AppIcon name="org.blokada.alarm/core.MainActivity" image="blokada" />
+    <AppIcon name="org.blokada.alarm/core.PanelActivity" image="blokada" />
+    <AppIcon name="org.blokada.fem.fdroid/ui.MainActivity" image="blokada" />
+    <AppIcon name="org.blokada.fyra/core.PanelActivity" image="blokada" />
+    <AppIcon name="org.blokada.origin.alarm/core.MainActivity" image="blokada" />
+    <AppIcon name="org.blokada.origin.alarm/core.PanelActivity" image="blokada" />
+    <AppIcon name="org.blokada.origin.alarm/org.blokada.ui.app.android.MainActivity" image="blokada" />
+    <AppIcon name="org.blokada.origin.alarm/ui.MainActivity" image="blokada" />
+    <AppIcon name="org.blokada.sex/ui.MainActivity" image="blokada" />
     <AppIcon name="org.breezyweather.debug/org.breezyweather.main.MainActivity" image="breezy_weather" />
     <AppIcon name="org.breezyweather/org.breezyweather.main.MainActivity" image="breezy_weather" />
     <AppIcon name="org.breezyweather/org.breezyweather.ui.main.MainActivity" image="breezy_weather" />
@@ -5256,6 +5333,7 @@
     <AppIcon name="org.codeaurora.snapcam/com.android.camera.CameraLauncher" image="fossify_camera" />
     <AppIcon name="org.codeaurora.snapcam/com.android.camera.VideoCamera" image="fossify_camera" />
     <AppIcon name="org.codeaurora.snapcam/com.google.android.apps.cameralite.capture.CaptureActivity" image="fossify_camera" />
+    <AppIcon name="org.cromite.cromite/com.google.android.apps.chrome.Main" image="cromite" />
     <AppIcon name="org.cryptomator.freemium/org.cryptomator.presentation.ui.activity.VaultListActivity" image="cryptomator" />
     <AppIcon name="org.cryptomator.lite/org.cryptomator.presentation.ui.activity.VaultListActivity" image="cryptomator" />
     <AppIcon name="org.cryptomator/org.cryptomator.presentation.ui.activity.SplashActivity" image="cryptomator" />
@@ -5514,6 +5592,7 @@
     <AppIcon name="org.fossify.voicerecorder/org.fossify.voicerecorder.activities.SplashActivity.Yellow" image="fossify_voice_recorder" />
     <AppIcon name="org.framasoft.peertube/org.framasoft.peertube.MainActivity" image="peertube" />
     <AppIcon name="org.freeminer.freeminer/org.freeminer.freeminer.MainActivity" image="luanti" />
+    <AppIcon name="org.handmadeideas.floccus/org.handmadeideas.floccus.MainActivity" image="floccus" />
     <AppIcon name="org.hzontal.tellaFOSS/rs.readahead.washington.mobile.views.activity.AliasFitnessLife" image="my_fitness_pal" />
     <AppIcon name="org.indywidualni.fblite/org.indywidualni.fblite.activity.MainActivity" image="facebook" />
     <AppIcon name="org.indywidualni.fblite/org.indywidualni.fblite.activity.SplashActivity" image="facebook" />
@@ -5570,6 +5649,9 @@
     <AppIcon name="org.jellyfin.mobile/org.jellyfin.mobile.MainActivity" image="jellyfin" />
     <AppIcon name="org.jellyfin.mobile/org.jellyfin.mobile.WebappActivity" image="jellyfin" />
     <AppIcon name="org.joinmastodon.android/org.joinmastodon.android.MainActivity" image="mastodon" />
+    <AppIcon name="org.kde.kdeconnect_tp/org.kde.kdeconnect.UserInterface.MainActivity" image="kde_connect" />
+    <AppIcon name="org.kde.kdeconnect_tp/org.kde.kdeconnect.UserInterface.MaterialActivity" image="kde_connect" />
+    <AppIcon name="org.kde.kdeconnect_tp/org.kde.kdeconnect.ui.MainActivity" image="kde_connect" />
     <AppIcon name="org.kiwix.kiwixmobile.standalone/org.kiwix.kiwixmobile.main.KiwixMainActivity" image="kiwix" />
     <AppIcon name="org.kiwix.kiwixmobile/com.google.android.archive.ReactivateActivity" image="kiwix" />
     <AppIcon name="org.kiwix.kiwixmobile/org.kiwix.kiwixmobile.main.KiwixMainActivity" image="kiwix" />
@@ -5582,6 +5664,10 @@
     <AppIcon name="org.lichess.mobileapp.free/org.lichess.mobileapp.MainActivity" image="lichess" />
     <AppIcon name="org.lichess.mobileapp/org.lichess.mobileapp.MainActivity" image="lichess" />
     <AppIcon name="org.lichess.mobileapp/org.lichess.mobileapp.lichess" image="lichess" />
+    <AppIcon name="org.linphone/org.linphone.LinphoneLauncherActivity" image="linphone" />
+    <AppIcon name="org.linphone/org.linphone.activities.LinphoneLauncherActivity" image="linphone" />
+    <AppIcon name="org.linphone/org.linphone.activities.main.MainActivity" image="linphone" />
+    <AppIcon name="org.linphone/org.linphone.ui.main.MainActivity" image="linphone" />
     <AppIcon name="org.localsend.localsend_app/com.google.android.archive.ReactivateActivity" image="local_send" />
     <AppIcon name="org.localsend.localsend_app/org.localsend.localsend_app.MainActivity" image="local_send" />
     <AppIcon name="org.maintainteam.lastpipebender.extended/org.schabi.newpipe.MainActivity" image="tubular" />
@@ -5612,6 +5698,9 @@
     <AppIcon name="org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.AppSolidPurple" image="fennec" />
     <AppIcon name="org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.AppSolidPurpleDark" image="fennec" />
     <AppIcon name="org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.AppSolidRed" image="fennec" />
+    <AppIcon name="org.mozilla.firefox.vpn/org.mozilla.firefox.vpn.qt.VPNActivity" image="mozilla_vpn" />
+    <AppIcon name="org.mozilla.firefox.vpn/org.mozilla.firefox.vpn.splash.SplashActivity" image="mozilla_vpn" />
+    <AppIcon name="org.mozilla.firefox.vpn/org.qtproject.qt5.android.bindings.QtActivity" image="mozilla_vpn" />
     <AppIcon name="org.mozilla.firefox/com.google.android.archive.ReactivateActivity" image="firefox" />
     <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AlternativeApp" image="firefox" />
     <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.App" image="firefox" />
@@ -5642,6 +5731,8 @@
     <AppIcon name="org.mozilla.klar/org.mozilla.focus.activity.MainActivity" image="firefox" />
     <AppIcon name="org.mytelegram.messenger/org.telegram.messenger.DefaultIcon" image="telegram" />
     <AppIcon name="org.onedroid.radiowave/org.onedroid.radiowave.MainActivity" image="radio" />
+    <AppIcon name="org.outline.android.client/org.outline.android.client.MainActivity" image="outline" />
+    <AppIcon name="org.outline.android.client/org.outline.client.MainActivity" image="outline" />
     <AppIcon name="org.oxycblt.auxio/org.oxycblt.auxio.MainActivity" image="auxio" />
     <AppIcon name="org.polymorphicshade.newpipe/org.schabi.newpipe.MainActivity" image="new_pipe" />
     <AppIcon name="org.polymorphicshade.tubular/org.schabi.newpipe.MainActivity" image="tubular" />
@@ -5848,6 +5939,11 @@
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWhite" image="signal" />
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltYellow" image="signal" />
     <AppIcon name="org.tlauncher.tlauncherpe/org.tlauncher.tlauncherpe.mc.presentationlayer.main.MainActivity" image="minecraft" />
+    <AppIcon name="org.torproject.android/org.torproject.android.OrbotActivity" image="orbot" />
+    <AppIcon name="org.torproject.android/org.torproject.android.main.OrbotAlt1" image="orbot" />
+    <AppIcon name="org.torproject.android/org.torproject.android.main.OrbotAlt2" image="orbot" />
+    <AppIcon name="org.torproject.android/org.torproject.android.main.OrbotAlt3" image="orbot" />
+    <AppIcon name="org.torproject.android/org.torproject.android.main.OrbotAlt4" image="orbot" />
     <AppIcon name="org.torproject.torbrowser/org.torproject.torbrowser.App" image="tor_browser" />
     <AppIcon name="org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.App" image="tor_browser" />
     <AppIcon name="org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.AppMomo" image="tor_browser" />
