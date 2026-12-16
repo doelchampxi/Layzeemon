@@ -270,6 +270,8 @@
     <item class="ch.protonvpn.android/com.google.android.archive.ReactivateActivity" name="proton_vpn" />
     <item class="ch.protonvpn.android/com.protonvpn.android.ui.onboarding.SplashActivity" name="proton_vpn" />
     <item class="ch.protonvpn.android/ru.protonmod.next.MainActivity" name="proton_vpn" />
+    <item class="ch.threema.app.libre/ch.threema.app.activities.MainActivity" name="threema" />
+    <item class="ch.threema.app/ch.threema.app.activities.MainActivity" name="threema" />
     <item class="chat.fluffy.fluffychat/chat.fluffy.fluffychat.MainActivity" name="fluffy_chat" />
     <item class="chess.online.offline.real.checkmate.king.ai.board.logic.strategy/com.unity3d.player.UnityPlayerActivity" name="chess" />
     <item class="chess.prep.app/chess.prep.app.MainActivity" name="chess" />
@@ -736,6 +738,7 @@
     <item class="com.android.fmradio/com.android.fmradio.InfinixFmMainActivity" name="radio" />
     <item class="com.android.fmradio/com.android.fmradio.MeituFmMainActivity" name="radio" />
     <item class="com.android.fmradio/com.android.fmradio.ui.FmMainActivity" name="radio" />
+    <item class="com.android.keepass/com.android.keepass.KeePass" name="keepass_droid" />
     <item class="com.android.mms/.ui.BootActivity" name="mi_messages" />
     <item class="com.android.mms/.ui.ConversationList" name="mi_messages" />
     <item class="com.android.mms/.ui.MmsTabActivity" name="mi_messages" />
@@ -1162,6 +1165,7 @@
     <item class="com.asus.camera/com.asus.camera.CameraApp" name="fossify_camera" />
     <item class="com.asus.camera/com.asus.camera.MirrorApp" name="fossify_camera" />
     <item class="com.atharok.btremote.gplay/com.atharok.btremote.presentation.activities.MainActivity" name="mi_remote" />
+    <item class="com.atlasvpn.free.android.proxy.secure/com.atlasvpn.free.android.proxy.secure.view.splash.SplashActivity" name="atlas_vpn" />
     <item class="com.atomczak.notepat/com.atomczak.notepat.MainActivity" name="samsung_notes" />
     <item class="com.atrilliongames.chessnew/com.atrilliongames.chessnew.GameActivity" name="chess" />
     <item class="com.audioaddict.cr/md5256881233f05e1a12873c405322115cb.SplashActivity" name="radio" />
@@ -1326,6 +1330,7 @@
     <item class="com.bstar.intl/tv.danmaku.bili.ui.splash.SplashActivity" name="bstation" />
     <item class="com.btpn.dc/com.jenius2.MainActivity" name="jenius" />
     <item class="com.btpn.dc/pegasus.mobile.android.bundle.mobilebank.SplashActivity" name="jenius" />
+    <item class="com.budget.tracker_app/com.budget.tracker_app.MainActivity" name="cashew" />
     <item class="com.bukalapak.android/com.bukalapak.android.HomeActivity_" name="bukalapak" />
     <item class="com.bumble.app/com.bumble.app.ui.launcher.BumbleLauncherActivity" name="bumble" />
     <item class="com.bumblebff.app/com.bumble.app.ui.launcher.BumbleLauncherActivity" name="bumble" />
@@ -1799,6 +1804,13 @@
     <item class="com.exness.android.go/com.exness.features.entry.impl.presentation.EntryActivity" name="exness" />
     <item class="com.exness.android.pa/com.exness.android.pa.presentation.entry.EntryActivity" name="exness" />
     <item class="com.exness.android.pa/com.exness.features.entry.impl.presentation.EntryActivity" name="exness" />
+    <item class="com.expressvpn.vpn/com.expressvpn.splash.SplashActivity" name="express_vpn" />
+    <item class="com.expressvpn.vpn/com.expressvpn.vpn.splash.ClassicAlias" name="express_vpn" />
+    <item class="com.expressvpn.vpn/com.expressvpn.vpn.splash.DynamicAlias" name="express_vpn" />
+    <item class="com.expressvpn.vpn/com.expressvpn.vpn.splash.GreyAlias" name="express_vpn" />
+    <item class="com.expressvpn.vpn/com.expressvpn.vpn.splash.NeonAlias" name="express_vpn" />
+    <item class="com.expressvpn.vpn/com.expressvpn.vpn.ui.SplashActivity" name="express_vpn" />
+    <item class="com.expressvpn.vpn/com.expressvpn.vpo.ui.SplashActivity" name="express_vpn" />
     <item class="com.ezremote.allremotetv/com.ezremote.allremotetv.activities.SplashActivity" name="mi_remote" />
     <item class="com.ezviz/com.ezviz.main.LoadingActivity" name="ezviz" />
     <item class="com.facebook.aura/com.facebook.aura.main.AuraMainActivity" name="muse" />
@@ -2002,6 +2014,8 @@
     <item class="com.github.libretube/com.github.libretube.MainActivity" name="libre_tube" />
     <item class="com.github.libretube/com.github.libretube.activities.MainActivity" name="libre_tube" />
     <item class="com.github.libretube/com.github.libretube.ui.activities.MainActivity" name="libre_tube" />
+    <item class="com.github.shadowsocks.tv/com.github.shadowsocks.tv.MainActivity" name="shadowsocks" />
+    <item class="com.github.shadowsocks/com.github.shadowsocks.MainActivity" name="shadowsocks" />
     <item class="com.givvyradios/com.givvyradios.shared.view.DefaultActivity" name="radio" />
     <item class="com.gkapps.radio.eighties.pro/com.gkapps.radio.eighties.pro.StartRadio" name="radio" />
     <item class="com.gkapps.radio.nineties.pro/com.gkapps.radio.nineties.pro.StartRadioApp" name="radio" />
@@ -3115,6 +3129,8 @@
     <item class="com.nononsenseapps.feeder.play/com.nononsenseapps.feeder.ui.MainActivity" name="feeder" />
     <item class="com.nononsenseapps.feeder/com.nononsenseapps.feeder.ui.FeedActivity" name="feeder" />
     <item class="com.nononsenseapps.feeder/com.nononsenseapps.feeder.ui.MainActivity" name="feeder" />
+    <item class="com.nordvpn.android/com.nordvpn.android.MainActivity" name="nord_vpn" />
+    <item class="com.nordvpn.android/com.nordvpn.android.mobile.MainActivity" name="nord_vpn" />
     <item class="com.nothing.camera/com.nothing.camera.activity.CameraActivity" name="fossify_camera" />
     <item class="com.nova.radionova/com.nova.radionova.MainActivity" name="radio" />
     <item class="com.ntslive.ntsradio/com.ntslive.ntsradio.UrlModifierLauncherActivity" name="radio" />
@@ -3353,7 +3369,17 @@
     <item class="com.prisaradio.replicapp.cadenaser/com.prisa.ser.presentation.screens.fakeSplash.FakeSplashActivity" name="radio" />
     <item class="com.prisaradio.replicapp.radioacktiva/com.thisisaim.templateapp.view.activity.intro.IntroActivity" name="radio" />
     <item class="com.prisaradio.replicapp.wradiocolombia/com.thisisaim.templateapp.view.activity.intro.IntroActivity" name="radio" />
+    <item class="com.privateinternetaccess.android/com.kape.vpn.MainActivity" name="private_internet_access" />
+    <item class="com.privateinternetaccess.android/com.privateinternetaccess.android.ui.LauncherActivity" name="private_internet_access" />
     <item class="com.promasterchess.open/com.promasterchess.open.MainActivity" name="chess" />
+    <item class="com.psiphon3.subscription/ca.psiphon.psiphon4.MainActivity" name="psiphon" />
+    <item class="com.psiphon3.subscription/com.psiphon3.MainActivity" name="psiphon" />
+    <item class="com.psiphon3.subscription/com.psiphon3.StatusActivity" name="psiphon" />
+    <item class="com.psiphon3.subscription/com.psiphon3.ads.AppOpenOdManager" name="psiphon" />
+    <item class="com.psiphon3.subscription/com.qihoo.util.StartActivity" name="psiphon" />
+    <item class="com.psiphon3/ca.psiphon.psiphon4.MainActivity" name="psiphon" />
+    <item class="com.psiphon3/com.psiphon3.MainActivity" name="psiphon" />
+    <item class="com.psiphon3/com.psiphon3.StatusActivity" name="psiphon" />
     <item class="com.pubg.imobile/CrackMonkey.free.menu.MainActivity" name="pubg_mobile" />
     <item class="com.pubg.imobile/com.epicgames.ue4.SplashActivity" name="pubg_mobile" />
     <item class="com.pubg.krmobile/com.epicgames.ue4.SplashActivity" name="pubg_mobile" />
@@ -3940,6 +3966,7 @@
     <item class="com.supercell.hayday/com.google.android.archive.ReactivateActivity" name="hay_day" />
     <item class="com.supercell.hayday/com.supercell.hayday.GameApp" name="hay_day" />
     <item class="com.supertorpe.chessendgametraining/com.supertorpe.chessendgametraining.LauncherActivity" name="chess" />
+    <item class="com.surfshark.vpnclient.android/com.surfshark.vpnclient.android.StartActivity" name="surfshark" />
     <item class="com.swordfish.lemuroid/com.google.android.archive.ReactivateActivity" name="lemuroid" />
     <item class="com.swordfish.lemuroid/com.swordfish.lemuroid.app.mobile.feature.main.MainActivity" name="lemuroid" />
     <item class="com.sybogames.subway.surfers.game/com.google.android.archive.ReactivateActivity" name="subway_surfers" />
@@ -4107,6 +4134,13 @@
     <item class="com.trimble.buildings.sketchup/com.trimble.buildings.sketchup.ui.SplashActivity" name="sketch_up" />
     <item class="com.tsel.telkomselku/com.tsel.telkomselku.presentation.dynamiciframe.DynamicIframeActivity" name="my_telkomsel" />
     <item class="com.tuneradios.maranhao/com.tuneradios.maranhao.activities.ActivitySplash" name="radio" />
+    <item class="com.tunnelbear.android/com.tunnelbear.android.MainActivity" name="tunnel_bear" />
+    <item class="com.tunnelbear.android/com.tunnelbear.android.MainActivityDefault" name="tunnel_bear" />
+    <item class="com.tunnelbear.android/com.tunnelbear.android.NavGraphActivity" name="tunnel_bear" />
+    <item class="com.tunnelbear.android/com.tunnelbear.android.TbearMainActivity" name="tunnel_bear" />
+    <item class="com.tunnelbear.android/com.tunnelbear.android.TbearSplashActivity" name="tunnel_bear" />
+    <item class="com.tunnelbear.android/com.tunnelbear.android.main.SplashActivity" name="tunnel_bear" />
+    <item class="com.tunnelbear.android/com.tunnelbear.android.mvvmReDesign.NavGraphActivity" name="tunnel_bear" />
     <item class="com.turbolabz.instantchess.android.googleplay/com.google.firebase.MessagingUnityPlayerActivity" name="chess" />
     <item class="com.tuya.smart/com.google.android.archive.ReactivateActivity" name="tuya" />
     <item class="com.tuya.smart/com.smart.ThingSplashActivity" name="tuya" />
@@ -4549,7 +4583,19 @@
     <item class="com.winamp.release/com.winamp.winamp.activities.MainActivityLegacyBlue" name="winamp" />
     <item class="com.winamp.release/com.winamp.winamp.activities.MainActivityWhiteOrange" name="winamp" />
     <item class="com.winamp.release/com.winamp.winamp_flutter_player.MainActivity" name="winamp" />
+    <item class="com.windscribe.vpn/com.windscribe.mobile.ui.AppStartActivity" name="windscribe" />
+    <item class="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.BsActivity" name="windscribe" />
+    <item class="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.CalculatorActivity" name="windscribe" />
+    <item class="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.ClockActivity" name="windscribe" />
+    <item class="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.DickButtActivity" name="windscribe" />
+    <item class="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.EightyActivity" name="windscribe" />
+    <item class="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.GlitchScribeActivity" name="windscribe" />
+    <item class="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.NeonActivity" name="windscribe" />
+    <item class="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.PassActivity" name="windscribe" />
+    <item class="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.SixtyActivity" name="windscribe" />
+    <item class="com.windscribe.vpn/com.windscribe.mobile.ui.preferences.icons.VaporScribeActivity" name="windscribe" />
     <item class="com.winlator/com.winlator.MainActivity" name="winlator" />
+    <item class="com.wireguard.android/com.wireguard.android.activity.MainActivity" name="wireguard" />
     <item class="com.wirelessalien.zipxtract.ps/com.wirelessalien.zipxtract.activity.MainActivity" name="zip_xtract" />
     <item class="com.wirelessalien.zipxtract/com.wirelessalien.zipxtract.activity.MainActivity" name="zip_xtract" />
     <item class="com.wkwaplapphfm.finddaily/com.whatsapp.Main" name="whats_app" />
@@ -4717,6 +4763,9 @@
     <item class="de.melvil.noten/de.melvil.noten.MainActivity" name="apple_music" />
     <item class="de.mm20.launcher2.release/de.mm20.launcher2.ui.launcher.LauncherActivity" name="kvaesitso" />
     <item class="de.mm20.launcher2.release/de.mm20.launcher2.ui.legacy.activity.LauncherActivity" name="kvaesitso" />
+    <item class="de.mobileconcepts.cyberghost/de.mobileconcepts.cyberghost.view.app.AppActivity" name="cyberghost" />
+    <item class="de.mobileconcepts.cyberghost/de.mobileconcepts.cyberghost.view.home.HomeActivity" name="cyberghost" />
+    <item class="de.mobileconcepts.cyberghost/de.mobileconcepts.cyberghost.view.launch.LaunchActivity" name="cyberghost" />
     <item class="de.nulide.findmydevice/de.nulide.findmydevice.MainActivity" name="find_my_device" />
     <item class="de.nulide.findmydevice/de.nulide.findmydevice.ui.MainActivity" name="find_my_device" />
     <item class="de.program_co.benclockradioplusplus/de.program_co.benclockradioplusplus.activities.MainActivity" name="radio" />
@@ -4822,6 +4871,8 @@
     <item class="hk.easyvan.app.client/com.deliverysdk.app.launcherrouter.LauncherRouterActivity" name="lalamove" />
     <item class="hk.ikea.android/com.bitbox.inspire.inspire_hk_flutter.MainActivity" name="ikea" />
     <item class="hk.ikea.android/hk.com.ikea.flutter.hong_kong_native_flutter.MainActivity" name="ikea" />
+    <item class="hotspotshield.android.vpn/com.anchorfree.hotspotshield.ui.HssActivity" name="hotspot_shield" />
+    <item class="hotspotshield.android.vpn/com.anchorfree.hotspotshield.ui.activity.MainActivity" name="hotspot_shield" />
     <item class="hr.apps.n162567259/com.goodbarber.v2.core.common.activities.SplashscreenActivity" name="radio" />
     <item class="hsr.moran.mtheme.pack/hsr.moran.mtheme.pack.MainActivity" name="honkai_star_rail" />
     <item class="hu.myonlineradio.onlineradioapplication/hu.myonlineradio.onlineradioapplication.activity.SplashActivity_" name="radio" />
@@ -5147,6 +5198,7 @@
     <item class="mypoin.indomaret.android/mypoin.indomaret.android.ui.splash.SplashActivity" name="indomaret_poinku" />
     <item class="myradio.radio.fmradio.liveradio.radiostation/radio.fm.onlineradio.views.activity.ActivityMain" name="radio" />
     <item class="myradio.radio.fmradio.liveradio.radiostation/radio.fm.onlineradio.views.activity.SplashActivity" name="radio" />
+    <item class="net.activitywatch.android/net.activitywatch.android.MainActivity" name="activity_watch" />
     <item class="net.amp.era/my.com.astro.radiox.presentation.screens.launch.LaunchActivity" name="radio" />
     <item class="net.bluespiresoftware.aRadioCat/com.safakge.radyokulesi.activity.MainActivity" name="radio" />
     <item class="net.cleverbit.SafariPuzzles/com.unity3d.player.UnityPlayerActivity" name="kids_puzzles_2" />
@@ -5159,6 +5211,9 @@
     <item class="net.gsantner.markor/net.gsantner.markor.activity.openeditor.OpenEditorTodoActivity" name="markor" />
     <item class="net.gsantner.markor/net.gsantner.markor.activity.openeditor.OpenShareIntoActivity" name="markor" />
     <item class="net.ilyon.pooltrickshots/com.miniclip.PoolAdventureGameActivity" name="icon_8_ball_pool" />
+    <item class="net.ivpn.client/net.ivpn.client.MainActivity" name="ivpn" />
+    <item class="net.ivpn.client/net.ivpn.client.MainActivityWeather" name="ivpn" />
+    <item class="net.ivpn.client/net.ivpn.core.v2.MainActivity" name="ivpn" />
     <item class="net.klikfilm.app/net.klikfilm.app.MainActivity" name="klik_film" />
     <item class="net.kodinerds.maven.kodi22/net.kodinerds.maven.kodi22.Splash" name="kodi" />
     <item class="net.lrstudios.android.chess_problems/net.lrstudios.android.chess_problems.activities.MainActivity" name="chess" />
@@ -5178,6 +5233,8 @@
     <item class="net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.ui.obfuscation.MainActivityAltDefault" name="mullvad_vpn" />
     <item class="net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.ui.obfuscation.MainActivityAltNinja" name="mullvad_vpn" />
     <item class="net.myinfosys.PermataMobileX/net.myinfosys.PermataMobileX.SplashActivity" name="permata_mobile_x" />
+    <item class="net.openvpn.openvpn/net.openvpn.openvpn.OpenVPNClient" name="open_vpn" />
+    <item class="net.openvpn.openvpn/net.openvpn.unified.MainActivity" name="open_vpn" />
     <item class="net.osmand.dev/net.osmand.plus.activities.MapActivity" name="osm_and" />
     <item class="net.osmand.huawei/net.osmand.plus.activities.MapActivity" name="osm_and" />
     <item class="net.osmand.plus/net.osmand.plus.activities.MainMenuActivity" name="osm_and" />
@@ -5212,6 +5269,8 @@
     <item class="net.waterfox.android.release/net.waterfox.android.release.AppSolidRed" name="waterfox" />
     <item class="net.waterfox.android.release/net.waterfox.android.release.AppWaterfox2015To2019" name="waterfox" />
     <item class="net.waterfox.waterfox/net.waterfox.waterfox.App" name="waterfox" />
+    <item class="network.loki.messenger.fdroid/network.loki.messenger.RoutingActivity" name="session" />
+    <item class="network.loki.messenger/network.loki.messenger.RoutingActivity" name="session" />
     <item class="nforza.grandprixradio/nforza.grandprixradio.MainActivity" name="radio" />
     <item class="nightradio.pixilang/nightradio.pixilang.MyNativeActivity" name="radio" />
     <item class="nightradio.sunvox/nightradio.sunvox.MyNativeActivity" name="radio" />
@@ -5241,9 +5300,27 @@
     <item class="omegle.tv/com.omegle.tv.SplashActivity" name="ome_tv" />
     <item class="omegle.tv/omegle.tv.SplashActivity" name="ome_tv" />
     <item class="onn.tv.remote.tvremote.roku/onn.tv.remote.tvremote.roku.activities._LogoScreen" name="mi_remote" />
+    <item class="org.adaway/org.adaway.AdAway" name="adaway" />
+    <item class="org.adaway/org.adaway.ui.BaseActivity" name="adaway" />
+    <item class="org.adaway/org.adaway.ui.MainActivity" name="adaway" />
+    <item class="org.adaway/org.adaway.ui.home.HomeActivity" name="adaway" />
+    <item class="org.amnezia.vpn/org.amnezia.vpn.AmneziaActivity" name="amnezia" />
+    <item class="org.amnezia.vpn/org.amnezia.vpn.qt.VPNActivity" name="amnezia" />
     <item class="org.astermail.android/org.astermail.android.MainActivity" name="aster_mail" />
     <item class="org.balatro.android/org.love2d.android.GameActivity" name="balatro" />
     <item class="org.bbnradio.player.english/org.bbnradio.english.SplashActivity" name="radio" />
+    <item class="org.blokada.alarm.dnschanger/core.MainActivity" name="blokada" />
+    <item class="org.blokada.alarm.dnschanger/core.PanelActivity" name="blokada" />
+    <item class="org.blokada.alarm.dnschanger/ui.MainActivity" name="blokada" />
+    <item class="org.blokada.alarm/core.MainActivity" name="blokada" />
+    <item class="org.blokada.alarm/core.PanelActivity" name="blokada" />
+    <item class="org.blokada.fem.fdroid/ui.MainActivity" name="blokada" />
+    <item class="org.blokada.fyra/core.PanelActivity" name="blokada" />
+    <item class="org.blokada.origin.alarm/core.MainActivity" name="blokada" />
+    <item class="org.blokada.origin.alarm/core.PanelActivity" name="blokada" />
+    <item class="org.blokada.origin.alarm/org.blokada.ui.app.android.MainActivity" name="blokada" />
+    <item class="org.blokada.origin.alarm/ui.MainActivity" name="blokada" />
+    <item class="org.blokada.sex/ui.MainActivity" name="blokada" />
     <item class="org.breezyweather.debug/org.breezyweather.main.MainActivity" name="breezy_weather" />
     <item class="org.breezyweather/org.breezyweather.main.MainActivity" name="breezy_weather" />
     <item class="org.breezyweather/org.breezyweather.ui.main.MainActivity" name="breezy_weather" />
@@ -5256,6 +5333,7 @@
     <item class="org.codeaurora.snapcam/com.android.camera.CameraLauncher" name="fossify_camera" />
     <item class="org.codeaurora.snapcam/com.android.camera.VideoCamera" name="fossify_camera" />
     <item class="org.codeaurora.snapcam/com.google.android.apps.cameralite.capture.CaptureActivity" name="fossify_camera" />
+    <item class="org.cromite.cromite/com.google.android.apps.chrome.Main" name="cromite" />
     <item class="org.cryptomator.freemium/org.cryptomator.presentation.ui.activity.VaultListActivity" name="cryptomator" />
     <item class="org.cryptomator.lite/org.cryptomator.presentation.ui.activity.VaultListActivity" name="cryptomator" />
     <item class="org.cryptomator/org.cryptomator.presentation.ui.activity.SplashActivity" name="cryptomator" />
@@ -5514,6 +5592,7 @@
     <item class="org.fossify.voicerecorder/org.fossify.voicerecorder.activities.SplashActivity.Yellow" name="fossify_voice_recorder" />
     <item class="org.framasoft.peertube/org.framasoft.peertube.MainActivity" name="peertube" />
     <item class="org.freeminer.freeminer/org.freeminer.freeminer.MainActivity" name="luanti" />
+    <item class="org.handmadeideas.floccus/org.handmadeideas.floccus.MainActivity" name="floccus" />
     <item class="org.hzontal.tellaFOSS/rs.readahead.washington.mobile.views.activity.AliasFitnessLife" name="my_fitness_pal" />
     <item class="org.indywidualni.fblite/org.indywidualni.fblite.activity.MainActivity" name="facebook" />
     <item class="org.indywidualni.fblite/org.indywidualni.fblite.activity.SplashActivity" name="facebook" />
@@ -5570,6 +5649,9 @@
     <item class="org.jellyfin.mobile/org.jellyfin.mobile.MainActivity" name="jellyfin" />
     <item class="org.jellyfin.mobile/org.jellyfin.mobile.WebappActivity" name="jellyfin" />
     <item class="org.joinmastodon.android/org.joinmastodon.android.MainActivity" name="mastodon" />
+    <item class="org.kde.kdeconnect_tp/org.kde.kdeconnect.UserInterface.MainActivity" name="kde_connect" />
+    <item class="org.kde.kdeconnect_tp/org.kde.kdeconnect.UserInterface.MaterialActivity" name="kde_connect" />
+    <item class="org.kde.kdeconnect_tp/org.kde.kdeconnect.ui.MainActivity" name="kde_connect" />
     <item class="org.kiwix.kiwixmobile.standalone/org.kiwix.kiwixmobile.main.KiwixMainActivity" name="kiwix" />
     <item class="org.kiwix.kiwixmobile/com.google.android.archive.ReactivateActivity" name="kiwix" />
     <item class="org.kiwix.kiwixmobile/org.kiwix.kiwixmobile.main.KiwixMainActivity" name="kiwix" />
@@ -5582,6 +5664,10 @@
     <item class="org.lichess.mobileapp.free/org.lichess.mobileapp.MainActivity" name="lichess" />
     <item class="org.lichess.mobileapp/org.lichess.mobileapp.MainActivity" name="lichess" />
     <item class="org.lichess.mobileapp/org.lichess.mobileapp.lichess" name="lichess" />
+    <item class="org.linphone/org.linphone.LinphoneLauncherActivity" name="linphone" />
+    <item class="org.linphone/org.linphone.activities.LinphoneLauncherActivity" name="linphone" />
+    <item class="org.linphone/org.linphone.activities.main.MainActivity" name="linphone" />
+    <item class="org.linphone/org.linphone.ui.main.MainActivity" name="linphone" />
     <item class="org.localsend.localsend_app/com.google.android.archive.ReactivateActivity" name="local_send" />
     <item class="org.localsend.localsend_app/org.localsend.localsend_app.MainActivity" name="local_send" />
     <item class="org.maintainteam.lastpipebender.extended/org.schabi.newpipe.MainActivity" name="tubular" />
@@ -5612,6 +5698,9 @@
     <item class="org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.AppSolidPurple" name="fennec" />
     <item class="org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.AppSolidPurpleDark" name="fennec" />
     <item class="org.mozilla.fennec_fdroid/org.mozilla.fennec_fdroid.AppSolidRed" name="fennec" />
+    <item class="org.mozilla.firefox.vpn/org.mozilla.firefox.vpn.qt.VPNActivity" name="mozilla_vpn" />
+    <item class="org.mozilla.firefox.vpn/org.mozilla.firefox.vpn.splash.SplashActivity" name="mozilla_vpn" />
+    <item class="org.mozilla.firefox.vpn/org.qtproject.qt5.android.bindings.QtActivity" name="mozilla_vpn" />
     <item class="org.mozilla.firefox/com.google.android.archive.ReactivateActivity" name="firefox" />
     <item class="org.mozilla.firefox/org.mozilla.firefox.AlternativeApp" name="firefox" />
     <item class="org.mozilla.firefox/org.mozilla.firefox.App" name="firefox" />
@@ -5642,6 +5731,8 @@
     <item class="org.mozilla.klar/org.mozilla.focus.activity.MainActivity" name="firefox" />
     <item class="org.mytelegram.messenger/org.telegram.messenger.DefaultIcon" name="telegram" />
     <item class="org.onedroid.radiowave/org.onedroid.radiowave.MainActivity" name="radio" />
+    <item class="org.outline.android.client/org.outline.android.client.MainActivity" name="outline" />
+    <item class="org.outline.android.client/org.outline.client.MainActivity" name="outline" />
     <item class="org.oxycblt.auxio/org.oxycblt.auxio.MainActivity" name="auxio" />
     <item class="org.polymorphicshade.newpipe/org.schabi.newpipe.MainActivity" name="new_pipe" />
     <item class="org.polymorphicshade.tubular/org.schabi.newpipe.MainActivity" name="tubular" />
@@ -5848,6 +5939,11 @@
     <item class="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWhite" name="signal" />
     <item class="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltYellow" name="signal" />
     <item class="org.tlauncher.tlauncherpe/org.tlauncher.tlauncherpe.mc.presentationlayer.main.MainActivity" name="minecraft" />
+    <item class="org.torproject.android/org.torproject.android.OrbotActivity" name="orbot" />
+    <item class="org.torproject.android/org.torproject.android.main.OrbotAlt1" name="orbot" />
+    <item class="org.torproject.android/org.torproject.android.main.OrbotAlt2" name="orbot" />
+    <item class="org.torproject.android/org.torproject.android.main.OrbotAlt3" name="orbot" />
+    <item class="org.torproject.android/org.torproject.android.main.OrbotAlt4" name="orbot" />
     <item class="org.torproject.torbrowser/org.torproject.torbrowser.App" name="tor_browser" />
     <item class="org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.App" name="tor_browser" />
     <item class="org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.AppMomo" name="tor_browser" />
