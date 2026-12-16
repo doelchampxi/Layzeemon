@@ -25,7 +25,7 @@
     <string name="muzei_art_source_name">Layzeemon</string>
 
     <!-- Muzei art source description -->
-    <string name="muzei_art_source_desc">Monochrome edition of Layzeecon: all 870+ icons on a uniform dark slate tile with a clean white glyph.</string>
+    <string name="muzei_art_source_desc">Monochrome edition of Layzeecon: all 920+ icons on a uniform dark slate tile with a clean white glyph.</string>
 
     <!-- Muzei base color -->
     <color name="muzei_color">#2E3138</color>
@@ -38,7 +38,7 @@
     <string name="kustom_pack_title">@string/app_name</string>
 
     <!-- Description that would be shown in Kustom apps -->
-    <string name="kustom_pack_description">Monochrome edition of Layzeecon: all 870+ icons on a uniform dark slate tile with a clean white glyph.</string>
+    <string name="kustom_pack_description">Monochrome edition of Layzeecon: all 920+ icons on a uniform dark slate tile with a clean white glyph.</string>
 
 
     <!--
@@ -86,13 +86,13 @@
         If you don't want to show any description, just leave this empty
         ex: <string name="home_description">
         <![CDATA[
-            Flat two-color icon pack with 870+ icons. One tile color and a clean white glyph for every app. Fully offline, no internet permission.
+            Flat two-color icon pack with 920+ icons. One tile color and a clean white glyph for every app. Fully offline, no internet permission.
         ]]>
     </string>
         -->
     <string name="home_description">
         <![CDATA[
-            Flat two-color icon pack with 870+ icons. One tile color and a clean white glyph for every app. Fully offline, no internet permission.
+            Flat two-color icon pack with 920+ icons. One tile color and a clean white glyph for every app. Fully offline, no internet permission.
         ]]>
     </string>
 
@@ -294,7 +294,7 @@
         ex: `<![CDATA[ There are - <b>Bold</b> <i>Italic</i> <u>Underline</u> <a href="url">Link</a> ]]>` -->
     <string name="about_desc">
         <![CDATA[
-            Monochrome edition of Layzeecon: all 870+ icons on a uniform dark slate tile with a clean white glyph.
+            Monochrome edition of Layzeecon: all 920+ icons on a uniform dark slate tile with a clean white glyph.
         ]]>
     </string>
 
