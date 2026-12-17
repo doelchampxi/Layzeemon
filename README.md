@@ -13,6 +13,7 @@
   <a href="https://github.com/doelchampxi/Layzeemon/releases"><img src="https://img.shields.io/github/v/release/doelchampxi/Layzeemon" alt="Latest release"></a>
   <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="License: Apache 2.0"></a>
   <a href="https://github.com/doelchampxi/Layzeemon/actions/workflows/ci.yml"><img src="https://github.com/doelchampxi/Layzeemon/actions/workflows/ci.yml/badge.svg" alt="Build status"></a>
+  <a href="https://github.com/doelchampxi/Layzeemon/releases"><img src="https://img.shields.io/github/downloads/doelchampxi/Layzeemon/total.svg?label=GitHub%20Downloads&logo=github" alt="GitHub Downloads"></a>
 </p>
 
 <p align="center">
