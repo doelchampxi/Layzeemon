@@ -3731,6 +3731,7 @@
     <item class="com.shopeepay.my/com.shopee.app.ui.home.HomeActivity_" name="shopee_pay" />
     <item class="com.shredderchess.android/com.shredderchess.android.SplashController" name="chess" />
     <item class="com.shutterstock.contributor/com.shutterstock.contributor.activities.LauncherStartActivity" name="shutterstock" />
+    <item class="com.simadamri.damriapps/com.simadamri.damriapps.MainActivity" name="damri" />
     <item class="com.simpledelightfulapps.chessEye/com.simpledelightfulapps.chessEye.MainActivity" name="chess" />
     <item class="com.simplemobiletools.gallery/com.onyx.gallery.activities.NewMainActivity" name="fossify_gallery" />
     <item class="com.simplemobiletools.gallery/com.simplemobiletools.gallery.activities.MainActivity" name="fossify_gallery" />
