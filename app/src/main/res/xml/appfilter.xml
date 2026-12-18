@@ -3731,6 +3731,7 @@
     <item component="ComponentInfo{com.shopeepay.my/com.shopee.app.ui.home.HomeActivity_}" drawable="shopee_pay" />
     <item component="ComponentInfo{com.shredderchess.android/com.shredderchess.android.SplashController}" drawable="chess" />
     <item component="ComponentInfo{com.shutterstock.contributor/com.shutterstock.contributor.activities.LauncherStartActivity}" drawable="shutterstock" />
+    <item component="ComponentInfo{com.simadamri.damriapps/com.simadamri.damriapps.MainActivity}" drawable="damri" />
     <item component="ComponentInfo{com.simpledelightfulapps.chessEye/com.simpledelightfulapps.chessEye.MainActivity}" drawable="chess" />
     <item component="ComponentInfo{com.simplemobiletools.gallery/com.onyx.gallery.activities.NewMainActivity}" drawable="fossify_gallery" />
     <item component="ComponentInfo{com.simplemobiletools.gallery/com.simplemobiletools.gallery.activities.MainActivity}" drawable="fossify_gallery" />
