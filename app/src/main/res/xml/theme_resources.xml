@@ -3731,6 +3731,7 @@
     <AppIcon name="com.shopeepay.my/com.shopee.app.ui.home.HomeActivity_" image="shopee_pay" />
     <AppIcon name="com.shredderchess.android/com.shredderchess.android.SplashController" image="chess" />
     <AppIcon name="com.shutterstock.contributor/com.shutterstock.contributor.activities.LauncherStartActivity" image="shutterstock" />
+    <AppIcon name="com.simadamri.damriapps/com.simadamri.damriapps.MainActivity" image="damri" />
     <AppIcon name="com.simpledelightfulapps.chessEye/com.simpledelightfulapps.chessEye.MainActivity" image="chess" />
     <AppIcon name="com.simplemobiletools.gallery/com.onyx.gallery.activities.NewMainActivity" image="fossify_gallery" />
     <AppIcon name="com.simplemobiletools.gallery/com.simplemobiletools.gallery.activities.MainActivity" image="fossify_gallery" />
