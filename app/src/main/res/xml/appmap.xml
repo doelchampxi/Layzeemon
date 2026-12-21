@@ -2584,6 +2584,7 @@
     <item class="com.layzee.finance/com.layzee.finance.MainActivity" name="layzee_finance" />
     <item class="com.layzee.iconpack.mono/com.layzee.iconpack.mono.activities.MainActivity" name="layzee_icon_mono" />
     <item class="com.layzee.iconpack/com.layzee.iconpack.activities.MainActivity" name="layzee_icon" />
+    <item class="com.layzee.note/com.layzee.note.MainActivity" name="layzeenot" />
     <item class="com.lazada.android/com.google.android.archive.ReactivateActivity" name="lazada" />
     <item class="com.lazada.android/com.lazada.activities.EnterActivity" name="lazada" />
     <item class="com.lazada.android/pt.rocket.view.SplashScreenActivity" name="lazada" />
